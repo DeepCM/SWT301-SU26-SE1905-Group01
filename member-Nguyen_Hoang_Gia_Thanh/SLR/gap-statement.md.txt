@@ -1,0 +1,65 @@
+# Gap Statement - LLM-Based BDD/Acceptance Test Generation
+**Thành viên:** Nguyễn Hoàng Gia Thanh
+**Ngày cập nhật:** 2026-06-10
+Evidence table: N = 14 papers
+
+## Các khoảng trống phát hiện
+
+### GAP-T (Technology): Chưa có nghiên cứu nào kết hợp đồng thời DeepSeek-R1 làm generator BDD/Gherkin scenario từ user stories, cơ chế giảm hallucination dựa trên abstract-class filtering, và LLM-as-evaluator có tương quan được validate với human judgment
+
+**Bằng chứng:** Rathnayake et al. (2026) dùng DeepSeek-R1 chỉ làm evaluator (ρ=0.72 với human judgment) — không phải generator, không có hallucination mitigation. Fonseca et al. (2025) dùng DeepSeek-R1 để generate Gherkin nhưng không có hallucination mitigation và không có LLM evaluator với Spearman ρ được validate. Barathidass & Namburu (2026) có abstract-class hallucination mitigation nhưng domain Oracle/MAUI (không phải BDD từ user stories), dùng Llama 3 không phải DeepSeek-R1, không có LLM evaluator. Almeyda et al. (2025) có schema-aware prompting giảm hallucination nhưng cơ chế khác (database-grounded chứ không phải requirement-grounded abstract-class filtering), không có LLM evaluator với human correlation. Karpurapu (2024), Mendoza (2024), Kavuri (2022), Al-Azzoni (2025), Camilo et al. (2025), Brito et al. (2025), Tiwari (2025), Franzosi et al. (2025), Wang et al. (2020) không đáp ứng bất kỳ điều kiện nào trong ba yếu tố trên. Không có paper nào trong N=14 kết hợp đồng thời: (1) DeepSeek-R1 làm generator BDD từ user stories, (2) abstract-class-based hallucination mitigation kiểm tra mỗi Gherkin step có trỏ về requirement input không, (3) LLM evaluator với Spearman ρ được validate so với human judgment.
+
+### GAP-M (Metric): Không có bộ metric chuẩn nào đánh giá chất lượng BDD/acceptance test artifact vừa đo semantic alignment với requirements, vừa có tương quan cao với human judgment, vừa được validate cross-paper
+
+**Bằng chứng:** Rathnayake et al. (2026) chứng minh BLEU/METEOR/ROUGE-L có tương quan yếu với human evaluation (Spearman ρ < 0.30); BERTScore chỉ đạt mức trung bình (ρ = 0.40–0.48); chỉ DeepSeek-as-evaluator đạt ρ = 0.72 nhưng chưa được paper nào khác áp dụng hoặc validate độc lập. Kavuri (2022) tường minh chỉ ra rằng literature hiện tại đánh giá bằng static benchmarks như BLEU mà không tích hợp runtime execution success — xác nhận trực tiếp GAP-M từ góc độ practitioner. Almeyda et al. (2025) chỉ đo functional correctness binary (pass/fail trên TestRigor) — không đo semantic quality hay business relevance. Mendoza et al. (2024) dùng Likert scale chủ quan (0–4) không có inter-rater reliability statistics hay correlation với automated metric. Fonseca et al. (2025) và Karpurapu (2024) chỉ đo syntactic correctness và executability, bỏ qua semantic alignment với business requirements. Tiwari (2025) và Barathidass & Namburu (2026) chỉ dùng KPI kỹ thuật (thời gian, defect count). Al-Azzoni et al. (2025) và Wang et al. (2020) dùng correctness % và precision/recall domain-specific không generalise sang BDD user story generation. Không có paper nào trong N=14 đề xuất bộ metric đa chiều có tương quan được validate (Spearman ρ ≥ 0.60) với human judgment cho BDD scenario quality đồng thời đo syntactic correctness, semantic similarity, và business relevance.
+
+### GAP-D (Dataset): Thiếu dataset BDD scenario công khai, đa domain, có cặp (user story → ground-truth Gherkin) đủ lớn để làm benchmark so sánh giữa các phương pháp
+
+**Bằng chứng:** Rathnayake et al. (2026) là paper duy nhất trong N=14 có dataset BDD công khai (500 samples, GitHub: amilarathnayake1/LLM-BDDGeneration) nhưng single-company (IntelligenceBank), single-domain (Digital Asset Management). Fonseca et al. (2025) chỉ dùng 13 JIRA issues từ BMW. Almeyda et al. (2025) dùng 50 user stories không công khai, không có ground-truth Gherkin kèm theo. Karpurapu (2024) dùng ~50 user stories không công khai. Mendoza et al. (2024) chỉ có 5 BDD scenarios. Al-Azzoni et al. (2025) dùng smart contract domain đặc thù không tổng quát hoá. Barathidass & Namburu (2026) không công khai do Oracle proprietary. Wang et al. (2020) dùng hệ thống nhúng ô tô không công khai. Không có paper nào trong N=14 dùng chung một benchmark dataset, khiến so sánh trực tiếp giữa các phương pháp là không khả thi.
+
+### GAP-S (Shared Limitation): Quy mô dataset nhỏ, phạm vi domain hẹp, và thiếu validation độc lập là hạn chế được thừa nhận bởi đa số các nghiên cứu
+
+**Bằng chứng:** Ít nhất 10/14 paper thừa nhận một trong các hạn chế sau: single-domain/company dataset (Rathnayake et al. 2026, Fonseca et al. 2025, Barathidass & Namburu 2026, Al-Azzoni et al. 2025, Wang et al. 2020 — 5/14); sample size quá nhỏ để statistical testing (Mendoza et al. 2024 n=5, Camilo et al. 2025 n=13, Franzosi et al. 2025 n=12, Brito et al. 2025 n=12, Karpurapu 2024 ~50 — 5/14); thiếu LLM evaluator với human correlation validation (Fonseca et al. 2025, Almeyda et al. 2025, Kavuri 2022, Brito et al. 2025, Camilo et al. 2025 — 5/14). Đây là hạn chế có tính hệ thống trong toàn bộ literature, không phải của riêng một nhóm nghiên cứu.
+
+## GAP Chính: GAP-T (Technology)
+
+Chưa tồn tại nghiên cứu nào kết hợp đồng thời DeepSeek-R1 làm generator BDD Gherkin scenario từ user stories và requirement descriptions, cơ chế giảm hallucination dựa trên abstract-class filtering kiểm tra từng step sinh ra có trỏ về requirement input không, và LLM-as-evaluator với Spearman ρ được validate so với human judgment — ba yếu tố này xuất hiện rời rạc ở các paper riêng lẻ nhưng chưa được tích hợp và đánh giá trong một nghiên cứu thống nhất trên dataset công khai có thể tái lập.
+
+## GAP Secondary: GAP-M (Metric)
+
+Không có bộ metric đánh giá BDD scenario nào được cộng đồng chốt và validate cross-paper, vừa đo được syntactic correctness, semantic similarity với ground-truth, và business relevance, vừa có tương quan cao (ρ ≥ 0.60) với human judgment — khoảng trống này có thể giải quyết song song với GAP-T trong cùng một experiment bằng cách validate DeepSeek-as-evaluator như proxy thay thế human eval ở scale lớn, không tăng thêm workload đáng kể.
+
+## Phát biểu GAP tổng hợp
+
+Mặc dù 14 nghiên cứu được review đã chứng minh LLM có khả năng sinh BDD/acceptance test artifact với tỷ lệ syntactic correctness cao, vẫn chưa tồn tại một framework thống nhất nào đồng thời giải quyết ba vấn đề cốt lõi: áp dụng DeepSeek-R1 — một LLM mạnh chưa được dùng làm generator BDD trong literature — với cơ chế kiểm soát hallucination dựa trên abstract-class filtering, đánh giá chất lượng đa chiều với metric có tương quan được validate với human judgment (Spearman ρ ≥ 0.60), và thực nghiệm trên dataset benchmark công khai có thể tái lập — ba khoảng trống này cùng nhau tạo ra rào cản lớn cho việc áp dụng LLM vào BDD automation ở quy mô công nghiệp.
+
+
+
+
+# Gap statement - LLM for Acceptance
+Test Automation (BDD/Gherkin)
+** Thành viên :** Nguyễn Hoàng Gia Thanh
+** Ngày thực hiện: ** 2026-06-04
+
+# Gap Statement - LLM-Based BDD/Acceptance Test Generation
+
+Evidence table: N = 5 papers
+
+## Các khoảng trống phát hiện
+
+### GAP-T (Technology): Chưa có nghiên cứu nào áp dụng LLM vào sinh BDD scenario kết hợp đồng thời với kiểm soát ảo giác (hallucination mitigation) và đánh giá chất lượng tự động trong một pipeline thống nhất
+
+**Bằng chứng:** Rathnayake et al. (2026) dùng GPT-4 / Claude 3 / Gemini để sinh BDD scenario nhưng không có cơ chế hallucination mitigation; Barathidass & Namburu (2026) có hallucination mitigation (abstract-class-based DOM referencing) nhưng sinh E2E test cho CRUD UI, không phải BDD/Gherkin scenario từ yêu cầu nghiệp vụ; Fonseca et al. (2025) dùng DeepSeek-R1 + DeepSeek-Coder-V2 + Gemma3:1b theo pipeline đa mô hình nhưng chỉ áp dụng cho Flutter mobile, không tổng quát hoá; Tiwari (2025) và Franzosi et al. (2025) không đề xuất mô hình LLM cụ thể hay cơ chế kiểm soát đầu ra. Không có paper nào kết hợp cả ba yếu tố: sinh BDD Gherkin + hallucination mitigation + LLM-based quality evaluation trong một hệ thống duy nhất.
+
+### GAP-M (Metric): Các metric đánh giá chất lượng BDD scenario hiện tại hoặc quá phụ thuộc vào text similarity (tương quan yếu với human judgment) hoặc chỉ đo executability mà bỏ qua chất lượng ngữ nghĩa và nghiệp vụ
+
+**Bằng chứng:** Rathnayake et al. (2026) chứng minh BLEU/METEOR/ROUGE-L có tương quan yếu với human evaluation (Spearman ρ < 0.30), BERTScore chỉ đạt mức trung bình (ρ = 0.40–0.48); chỉ DeepSeek-as-evaluator đạt ρ = 0.72 nhưng chưa được các paper khác áp dụng. Fonseca et al. (2025) chỉ đo syntactic correctness (93.3%) và executability (100%) mà không đo semantic alignment với business requirements. Tiwari (2025) chỉ dùng KPI kỹ thuật (thời gian, số lỗi, coverage %) không có metric chất lượng ngôn ngữ. Franzosi et al. (2025) dùng cosine distance giữa embeddings nhưng chỉ áp dụng cho test report labelling, không cho BDD scenario. Barathidass & Namburu (2026) đo test accuracy theo tỷ lệ cần sửa tay (<10%), không đánh giá chất lượng nội dung scenario. Không có paper nào đề xuất một bộ metric chuẩn, đa chiều, có tương quan cao với human judgment đồng thời đo được cả syntactic correctness, semantic alignment và business relevance của BDD scenario.
+
+### GAP-D (Dataset): Thiếu dataset BDD scenario công khai, đa domain, đủ lớn để làm benchmark so sánh giữa các phương pháp
+
+**Bằng chứng:** Rathnayake et al. (2026) xây dựng dataset 500 user stories từ duy nhất một công ty (IntelligenceBank, domain: Digital Asset Management) và tự nhận đây là dataset BDD đầu tiên được công bố; Fonseca et al. (2025) chỉ dùng 13 JIRA issues từ một ứng dụng BMW duy nhất; Tiwari (2025) không công bố dataset cụ thể; Barathidass & Namburu (2026) dữ liệu không công khai do ràng buộc sở hữu của Oracle; Franzosi et al. (2025) chỉ dùng một test case trên một trang web. Không có paper nào dùng chung một benchmark dataset, khiến việc so sánh trực tiếp giữa các phương pháp là không khả thi.
+
+## Phát biểu GAP tổng hợp
+
+Mặc dù các nghiên cứu gần đây đã chứng minh tính khả thi của LLM trong việc sinh BDD/acceptance test artifact, vẫn chưa tồn tại một framework thống nhất nào đồng thời giải quyết ba vấn đề cốt lõi: kiểm soát hallucination trong quá trình sinh Gherkin scenario từ yêu cầu nghiệp vụ, đánh giá chất lượng đa chiều với metric có tương quan cao với human judgment, và tổng quát hoá trên nhiều domain phần mềm khác nhau — ba khoảng trống này cùng nhau tạo ra rào cản lớn cho việc áp dụng LLM vào BDD automation ở quy mô công nghiệp.
+

@@ -1,0 +1,257 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 24 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 24 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 23 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Invalid email format                                                                                                        [90m# src/test/resources/features/US-002.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"invalid-email"[0m[32m, password [0m[32m[1m"SecurePass123"[0m[32m, and confirmation [0m[32m[1m"SecurePass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe system should display the message [0m[32m[1m"Invalid email format."[0m                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Password does not meet complexity requirements                                                                    [90m# src/test/resources/features/US-002.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@example.com"[0m[32m, password [0m[32m[1m"short"[0m[32m, and confirmation [0m[32m[1m"short"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe system should display the message [0m[32m[1m"Password must be at least 8 characters long."[0m                                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.086 sec
+
+Results :
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mpitest-maven:1.9.0:mutationCoverage[m [1m(default-cli)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Root dir is : /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project
+[[1;34mINFO[m] Found plugin : Default csv report plugin
+[[1;34mINFO[m] Found plugin : Default xml report plugin
+[[1;34mINFO[m] Found plugin : Default html report plugin
+[[1;34mINFO[m] Found plugin : Implicit null check filter
+[[1;34mINFO[m] Found plugin : Kotlin junk mutations filter
+[[1;34mINFO[m] Found plugin : Infinite for loop filter
+[[1;34mINFO[m] Found plugin : Max mutations per class limit
+[[1;34mINFO[m] Found plugin : Logging calls filter
+[[1;34mINFO[m] Found plugin : Assertions filter
+[[1;34mINFO[m] Found plugin : Method reference null check filter
+[[1;34mINFO[m] Found plugin : Try with resources filter
+[[1;34mINFO[m] Found plugin : Enum constructor filter
+[[1;34mINFO[m] Found plugin : Trivial return vals equivalence filter
+[[1;34mINFO[m] Found plugin : Long running iterator loop filter
+[[1;34mINFO[m] Found plugin : Inlined finally block filter plugin
+[[1;34mINFO[m] Found plugin : Record junk mutation filter
+[[1;34mINFO[m] Found plugin : String switch filter
+[[1;34mINFO[m] Found plugin : Excluded annotations plugin
+[[1;34mINFO[m] Found plugin : Equals shortcut equivalent mutant filter
+[[1;34mINFO[m] Found plugin : Static initializer code detector plugin
+[[1;34mINFO[m] Found plugin : Mutant export plugin
+[[1;34mINFO[m] Found plugin : Enum switch filter
+[[1;34mINFO[m] Found plugin : For each loop filter
+[[1;34mINFO[m] Found plugin : For loop counter filter
+[[1;34mINFO[m] Plugin available : Git integration
+[[1;34mINFO[m] Plugin available : Support for mutating kotlin bytecode
+[[1;34mINFO[m] Found shared classpath plugin : Default mutation engine
+[[1;34mINFO[m] Found shared classpath plugin : JUnit plugin
+[[1;34mINFO[m] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,RETURN_VALS,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_RETURN_VALUES_MUTATOR,EXPERIMENTAL_SWITCH,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER
+[[1;34mINFO[m] Adding org.pitest:pitest to SUT classpath
+[[1;34mINFO[m] Mutating from /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 28 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 28 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 17 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 17 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator
+>> Generated 1 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 1 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+>> Generated 407 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 407 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+>> Generated 13 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 13 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 10 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 10 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 8 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 8 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 60 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 60 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+>> Generated 10 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 10 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 197 Killed 0 (0%)
+> KILLED 0 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 197 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 5 seconds
+> build mutation tests : 1 seconds
+> run mutation analysis : 3 seconds
+--------------------------------------------------------------------------------
+> Total  : 12 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage: 0/1721 (0%)
+>> Generated 751 mutations Killed 0 (0%)
+>> Mutations with no coverage 751. Test strength 0%
+>> Ran 0 tests (0 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  39.898 s
+[[1;34mINFO[m] Finished at: 2026-07-15T07:32:49Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m
+7:32:36 AM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+7:32:37 AM PIT >> INFO : Incremental analysis reduced number of mutations by 0
+7:32:37 AM PIT >> INFO : Created  30 mutation test units in pre scan
+7:32:38 AM PIT >> INFO : Sending 6 test classes to minion
+7:32:38 AM PIT >> INFO : Sent tests to minion
+7:32:43 AM PIT >> INFO : Calculated coverage in 5 seconds.
+7:32:45 AM PIT >> INFO : Incremental analysis reduced number of mutations by 0
+7:32:45 AM PIT >> INFO : Created  29 mutation test units
+7:32:49 AM PIT >> INFO : Completed in 12 seconds

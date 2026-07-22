@@ -1,0 +1,104 @@
+============================================
+REFINED MODULE / UI MAP
+============================================
+#Module: None
+//the most important jsp, the main hub of the UI
+JSP File: header.jsp
+-> Submits/Links to: index.jsp, login.jsp, register.jsp, userHome.jsp, cartDetails.jsp, orderDetails.jsp, userProfile.jsp, adminViewProduct.jsp, adminStock.jsp, shippedItems.jsp, unshippedItems.jsp, addProduct.jsp, removeProduct.jsp, updateProductById.jsp, LogoutSrv
+
+Servlet/Service File: LogoutSrv.java
+============================================
+#Module: User Authentication
+JSP File: index.jsp
+  -> Submits/Links to: AddtoCart
+JSP File: login.jsp
+  -> Submits/Links to: LoginSrv
+JSP File: register.jsp
+  -> Submits/Links to: RegisterSrv
+JSP File: userHome.jsp
+  -> Submits/Links to: AddtoCart
+JSP File: userProfile.jsp
+  -> Submits/Links to: None
+
+Servlet/Service File: LoginSrv.java
+
+Servlet/Service File: LogoutSrv.java
+
+Servlet/Service File: RegisterSrv.java
+============================================
+#Module: Product Management
+JSP File: addProduct.jsp
+  -> Submits/Links to: AddProductSrv
+JSP File: adminViewProduct.jsp
+  -> Submits/Links to: RemoveProductSrv
+JSP File: removeProduct.jsp
+  -> Submits/Links to: RemoveProductSrv
+JSP File: updateProduct.jsp
+  -> Submits/Links to: UpdateProductSrv
+JSP File: updateProductById.jsp
+  -> Submits/Links to: None
+
+Servlet/Service File: AddProductSrv.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userType == null || !userType.equals("admin"))
+  -> Routes to: login.jsp
+     - Branch Condition: else if (userName == null || password == null)
+
+Servlet/Service File: RemoveProductSrv.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userType == null || !userType.equals("admin"))
+  -> Routes to: login.jsp
+     - Branch Condition: else if (userName == null || password == null)
+
+Servlet/Service File: UpdateProductSrv.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userType == null || !userType.equals("admin"))
+  -> Routes to: login.jsp
+     - Branch Condition: if (userType == null || !userType.equals("admin"))
+============================================
+#Module: Inventory Management
+JSP File: adminStock.jsp
+  -> Submits/Links to: RemoveProductSrv
+============================================
+#Module: Admin
+JSP File: adminHome.jsp
+  -> Submits/Links to: None
+============================================
+#Module: Cart
+JSP File: cartDetails.jsp
+  -> Submits/Links to: AddtoCart
+
+Servlet/Service File: AddtoCart.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userName == null || password == null || usertype == null || !usertype.equalsIgnoreCase("customer"))
+
+Servlet/Service File: UpdateToCart.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userName == null || password == null)
+============================================
+#Module: Order/Checkout
+JSP File: orderDetails.jsp
+  -> Submits/Links to: None
+JSP File: payment.jsp
+  -> Submits/Links to: OrderServlet
+JSP File: shippedItems.jsp
+  -> Submits/Links to: None
+JSP File: unshippedItems.jsp
+  -> Submits/Links to: ShipmentServlet
+
+Servlet/Service File: OrderServlet.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userName == null || password == null)
+
+Servlet/Service File: ShipmentServlet.java
+  -> Routes to: login.jsp
+     - Branch Condition: if (userType == null)
+============================================
+#Module: Demand
+
+Servlet/Service File: DemandServiceImpl.java
+============================================
+#Module: Communication
+
+Servlet/Service File: FansMessage.java
+============================================

@@ -1,0 +1,4 @@
+--- Pilot Executable Rate Report ---
+Zero-shot: 10/10 executable (100.0%)
+Few-shot: 10/10 executable (100.0%)
+Cot: 10/10 executable (100.0%)

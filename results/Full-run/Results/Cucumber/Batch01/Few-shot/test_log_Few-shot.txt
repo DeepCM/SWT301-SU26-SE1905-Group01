@@ -1,0 +1,2045 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 24 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 24 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 23 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Successful login with valid credentials                                [90m# src/test/resources/features/US-001.feature:3[0m
+  [33mGiven [0m[33mthe customer is registered[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with incorrect password                                     [90m# src/test/resources/features/US-001.feature:8[0m
+  [33mGiven [0m[33mthe customer is registered[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"wrongpassword"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with unregistered email                                       [90m# src/test/resources/features/US-001.feature:13[0m
+  [33mGiven [0m[33mthe customer is not registered[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"unregistered@gmail.com"[0m[36m and password [0m[36m[1m"password"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with empty fields                                    [90m# src/test/resources/features/US-001.feature:18[0m
+  [33mGiven [0m[33mthe customer is registered[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m""[0m[36m and password [0m[36m[1m""[0m                      [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Please fill in all required fields"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful account creation                                                                                                       [90m# src/test/resources/features/US-002.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@example.com"[0m[32m, password [0m[32m[1m"SecurePass123"[0m[32m, and confirmation [0m[32m[1m"SecurePass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"login"[0m[31m page[0m                                                                                   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<login> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "login" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-002.feature:6)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Account created successfully."[0m                                                                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Invalid email format                                                                                                        [90m# src/test/resources/features/US-002.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"invalid-email"[0m[32m, password [0m[32m[1m"SecurePass123"[0m[32m, and confirmation [0m[32m[1m"SecurePass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe system should display the message [0m[32m[1m"Invalid email format."[0m                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Password does not meet complexity requirements                                                                    [90m# src/test/resources/features/US-002.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@example.com"[0m[32m, password [0m[32m[1m"short"[0m[32m, and confirmation [0m[32m[1m"short"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe system should display the message [0m[32m[1m"Password must be at least 8 characters long."[0m                                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update profile with valid information                                                                                                                [90m# src/test/resources/features/US-015.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode "123456"[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Profile updated successfully"[0m                                                                                    [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe customer’s profile should have email "john.doe@example.com"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update profile with invalid email format                                                                                                      [90m# src/test/resources/features/US-015.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", email "john.doe@.com", mobile "9876543210", address "123 Main St", and pincode "123456"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid email format"[0m                                                                                     [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update profile with required fields left blank                                                                                    [90m# src/test/resources/features/US-015.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "", email "john.doe@example.com", mobile "9876543210", address "", and pincode "123456"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Required fields cannot be left blank"[0m                                                         [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin updates a user's profile successfully                                     [90m# src/test/resources/features/US-016.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                         [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:5)
+[0m
+  [36mWhen [0m[36mthe admin accesses the user's profile[0m
+  [36mWhen [0m[36mthe admin updates the "name" of "user" with ID "guest@gmail.com" to "Updated User"[0m
+  [36mThen [0m[36mthe "user" with ID "guest@gmail.com" should have "name" of "Updated User"[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                           [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"User profile updated successfully"[0m          [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin tries to access a profile that does not exist        [90m# src/test/resources/features/US-016.feature:12[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"nonexistent@gmail.com"[0m[31m does not exist[0m      [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "nonexistent@gmail.com" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:14)
+[0m
+  [36mWhen [0m[36mthe admin accesses the user's profile[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"User cannot be found"[0m  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin attempts to modify accounts without permission [90m# src/test/resources/features/US-016.feature:19[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe admin does not have permission to modify accounts[0m
+  [36mWhen [0m[36mthe admin accesses a user's profile[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Access denied"[0m   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminHome"[0m[36m page[0m  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration                                                                                                       [90m# src/test/resources/features/US-021.feature:3[0m
+  [33mGiven [0m[33mthe guest is on the registration page[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"newuser@gmail.com"[0m[36m, password [0m[36m[1m"ValidPass123"[0m[36m, and confirmation [0m[36m[1m"ValidPass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                                                                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Registration successful"[0m                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an already registered email                                                                               [90m# src/test/resources/features/US-021.feature:9[0m
+  [33mGiven [0m[33mthe guest is on the registration page[0m
+  [36mAnd [0m[36ma [0m[36m[1m"user"[0m[36m with ID [0m[36m[1m"guest@gmail.com"[0m[36m exists[0m                                                                                       [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"ValidPass123"[0m[36m, and confirmation [0m[36m[1m"ValidPass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"registration"[0m[36m page[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email already in use"[0m                                                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with empty required fields                                              [90m# src/test/resources/features/US-021.feature:16[0m
+  [33mGiven [0m[33mthe guest is on the registration page[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m""[0m[36m, password [0m[36m[1m""[0m[36m, and confirmation [0m[36m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"registration"[0m[36m page[0m                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Please fill in all fields"[0m                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login                                                       [90m# src/test/resources/features/US-022.feature:3[0m
+  [33mGiven [0m[33mthe customer is on the login page[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Login with unregistered email                                               [90m# src/test/resources/features/US-022.feature:8[0m
+  [33mGiven [0m[33mthe customer is on the login page[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"unknown@gmail.com"[0m[36m and password [0m[36m[1m"password"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email not found"[0m                        [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Login with empty password                                         [90m# src/test/resources/features/US-022.feature:13[0m
+  [33mGiven [0m[33mthe customer is on the login page[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Password is required"[0m         [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful update of personal details                                          [90m# src/test/resources/features/US-032.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                        [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on my profile page[0m
+  [36mWhen [0m[36mthe customer updates their name to "John Doe" and email to "john.doe@example.com"[0m
+  [36mThen [0m[36mthe customer should see a success message confirming my updates[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                       [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to submit with empty fields                                             [90m# src/test/resources/features/US-032.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on my profile page[0m
+  [36mWhen [0m[36mthe customer updates their name to "" and email to ""[0m
+  [36mThen [0m[36mthe customer should see an error message indicating that 'Fields cannot be empty.'[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update with an already registered email            [90m# src/test/resources/features/US-032.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on my profile page[0m
+  [36mWhen [0m[36mthe customer updates their email to "admin@gmail.com"[0m
+  [36mThen [0m[36mthe customer should see an error stating 'Email already in use.'[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful account deletion                                                      [90m# src/test/resources/features/US-033.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer initiates the deletion process and confirms[0m
+  [36mThen [0m[36mthe customer should be redirected to the index page[0m
+  [36mAnd [0m[36mthe [0m[36m[1m"customer"[0m[36m with ID [0m[36m[1m"guest@gmail.com"[0m[36m should not exist[0m                            [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Your account has been deleted successfully."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to delete a non-existent account                             [90m# src/test/resources/features/US-033.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer tries to delete an account with ID "nonexistent@gmail.com"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Account not found."[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Cancel account deletion process                                  [90m# src/test/resources/features/US-033.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer initiates the deletion process and cancels[0m
+  [36mThen [0m[36mthe customer should be redirected to the userProfile page[0m
+  [36mAnd [0m[36mthe [0m[36m[1m"customer"[0m[36m with ID [0m[36m[1m"guest@gmail.com"[0m[36m should exist[0m                [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Account deletion cancelled."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration with valid details                                                                                  [90m# src/test/resources/features/US-035.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Registration complete."[0m                                                                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration complete."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:6)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an already registered email                                                                             [90m# src/test/resources/features/US-035.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [31mAnd [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:11)
+[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email is already registered."[0m                                                         [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with empty required fields                                                                          [90m# src/test/resources/features/US-035.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                         [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m""[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m       [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Email cannot be empty."[0m                                                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Email cannot be empty."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:19)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"newuser@gmail.com"[0m[36m, password [0m[36m[1m""[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Password cannot be empty."[0m                                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"newuser@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Confirmation cannot be empty."[0m                                               [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login with valid credentials                                [90m# src/test/resources/features/US-036.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                            [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs in with username [0m[32m[1m"guest@gmail.com"[0m[32m and password [0m[32m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe [0m[32m[1mcustomer[0m[32m should be redirected to the [0m[32m[1m"userHome"[0m[32m page[0m                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with incorrect password                                     [90m# src/test/resources/features/US-036.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs in with username [0m[32m[1m"guest@gmail.com"[0m[32m and password [0m[32m[1m"wrongpassword"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe system should display the message [0m[32m[1m"Invalid credentials"[0m                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [32mThen [0m[32mthe [0m[32m[1mcustomer[0m[32m should be redirected to the [0m[32m[1m"login"[0m[32m page[0m                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with unregistered email                                    [90m# src/test/resources/features/US-036.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                                   [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs in with username [0m[32m[1m"unregistered@gmail.com"[0m[32m and password [0m[32m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Invalid credentials"[0m                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Invalid credentials"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:17)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                            [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with empty password                            [90m# src/test/resources/features/US-036.feature:20[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                       [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs in with username [0m[32m[1m"guest@gmail.com"[0m[32m and password [0m[32m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Password cannot be blank"[0m     [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password cannot be blank"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:23)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update profile information successfully                                                                                                            [90m# src/test/resources/features/US-044.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                                                           [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Profile updated successfully"[0m                                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update profile with empty fields                                                   [90m# src/test/resources/features/US-044.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "", email "", mobile "", address "", and pincode ""[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                      [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Fields cannot be blank"[0m                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update email to an already registered address                                                                                      [90m# src/test/resources/features/US-044.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                                       [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-044.feature:17)
+[0m
+  [36mWhen [0m[36mthe customer updates their profile with name "John Doe", email "guest@gmail.com", mobile "9876543210", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                                                      [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email is already in use"[0m                                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User session remains active during activity         [90m# src/test/resources/features/US-048.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer performs actions on the site[0m
+  [36mThen [0m[36mthe customer should be redirected to the userHome page[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Welcome back!"[0m   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User session expires due to inactivity                                             [90m# src/test/resources/features/US-048.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer remains idle for a prolonged period[0m
+  [36mThen [0m[36mthe customer should be redirected to the index page[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Your session has expired. Please log in again."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User logs out manually                                                     [90m# src/test/resources/features/US-048.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                    [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs out[0m                                                         [90m# com.shashi.test.StepDefinitions.theActorLogsOut(java.lang.String)[0m
+  [33mThen [0m[33mthe customer should be redirected to the index page[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"You have been logged out successfully."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Accepting a strong password during registration                                                                                  [90m# src/test/resources/features/US-050.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                         [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"test@example.com"[0m[32m, password [0m[32m[1m"StrongPass123!"[0m[32m, and confirmation [0m[32m[1m"StrongPass123!"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"userHome"[0m[31m page[0m                                                                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:6)
+[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Registration successful"[0m                                                                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guiding user to create a stronger password                                                                   [90m# src/test/resources/features/US-050.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                     [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"test@example.com"[0m[32m, password [0m[32m[1m"weak"[0m[32m, and confirmation [0m[32m[1m"weak"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"register"[0m[31m page[0m                                                           [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:12)
+[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Please create a stronger password"[0m                                        [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Accepting a password at the minimum length                                                                         [90m# src/test/resources/features/US-050.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                           [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"test@example.com"[0m[32m, password [0m[32m[1m"Min123!"[0m[32m, and confirmation [0m[32m[1m"Min123!"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"userHome"[0m[31m page[0m                                                                 [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:18)
+[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Registration successful"[0m                                                        [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration with valid credentials                                                                              [90m# src/test/resources/features/US-051.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Registration successful. Please check your email to confirm your account."[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration successful. Please check your email to confirm your account."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:6)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an already registered email                                                                             [90m# src/test/resources/features/US-051.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [31mAnd [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:11)
+[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email already registered."[0m                                                            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration attempt with missing password                                                            [90m# src/test/resources/features/US-051.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                              [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m""[0m[32m, and confirmation [0m[32m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Password is required."[0m                                            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password is required."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:19)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                    [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login with valid credentials                                [90m# src/test/resources/features/US-052.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                            [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33ma user with ID "guest@gmail.com" exists[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with incorrect password                                     [90m# src/test/resources/features/US-052.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33ma user with ID "guest@gmail.com" exists[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"wrongpassword"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with empty login fields                          [90m# src/test/resources/features/US-052.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mcustomer[0m[32m logs in with username [0m[32m[1m""[0m[32m and password [0m[32m[1m""[0m                  [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Please fill in required fields"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Please fill in required fields"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-052.feature:18)
+[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration                                                                                                     [90m# src/test/resources/features/US-064.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe guest provides valid registration data[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"newuser@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                                                                          [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Registration successful!"[0m                                                               [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with already registered email                                                                                [90m# src/test/resources/features/US-064.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                   [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:12)
+[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email already registered!"[0m                                                            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with password not matching confirmation                                                                        [90m# src/test/resources/features/US-064.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password456"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"register"[0m[31m page[0m                                                                          [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:20)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Password not matching!"[0m                                                                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with empty required fields                                              [90m# src/test/resources/features/US-064.feature:23[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m""[0m[32m, password [0m[32m[1m""[0m[32m, and confirmation [0m[32m[1m""[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"register"[0m[31m page[0m                                   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:26)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email is required!"[0m                              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Password is required!"[0m                           [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Confirmation is required!"[0m                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login with valid credentials                                    [90m# src/test/resources/features/US-065.feature:3[0m
+  [33mGiven [0m[33mthe customer is registered with email "guest@gmail.com" and password "guest"[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m     [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with incorrect credentials                                  [90m# src/test/resources/features/US-065.feature:8[0m
+  [33mGiven [0m[33mthe customer is registered with email "guest@gmail.com" and password "guest"[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"wrongpassword"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with unregistered email                                    [90m# src/test/resources/features/US-065.feature:13[0m
+  [33mGiven [0m[33mthe customer is not registered with email "unregistered@gmail.com"[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"unregistered@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m             [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with empty password                                     [90m# src/test/resources/features/US-065.feature:18[0m
+  [33mGiven [0m[33mthe customer is registered with email "guest@gmail.com" and password "guest"[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m""[0m          [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Password cannot be empty"[0m              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully update profile information                                                                              [90m# src/test/resources/features/US-078.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Profile updated successfully."[0m                                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update profile with empty required fields                                                         [90m# src/test/resources/features/US-078.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "", mobile "9876543210", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Name is required."[0m                                                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update profile with unverified email format                                                                  [90m# src/test/resources/features/US-078.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode "invalid"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid pincode format."[0m                                                            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login with valid credentials                             [90m# src/test/resources/features/US-079.feature:3[0m
+  [33mGiven [0m[33ma registered user with ID "guest@gmail.com" exists[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with incorrect password                                  [90m# src/test/resources/features/US-079.feature:8[0m
+  [33mGiven [0m[33ma registered user with ID "guest@gmail.com" exists[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m logs in with username [0m[36m[1m"guest@gmail.com"[0m[36m and password [0m[36m[1m"wrongpassword"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid username or password"[0m           [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Unsuccessful login with empty credentials                                  [90m# src/test/resources/features/US-079.feature:13[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                   [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m logs in with username [0m[32m[1m""[0m[32m and password [0m[32m[1m""[0m                            [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Username and password cannot be empty"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Username and password cannot be empty"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-079.feature:16)
+[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration of a guest user                                                                                     [90m# src/test/resources/features/US-080.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"userHome"[0m[31m page[0m                                                                          [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:6)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Account created successfully."[0m                                                          [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an existing email                                                                                       [90m# src/test/resources/features/US-080.feature:9[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                   [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:10)
+[0m
+  [36mGiven [0m[36mthe [0m[36m[1mguest[0m[36m is not logged in[0m                                                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"password123"[0m[36m, and confirmation [0m[36m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email already exists."[0m                                                                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with a malformed email address                                                                             [90m# src/test/resources/features/US-080.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"invalid-email"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"register"[0m[31m page[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:19)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid email address."[0m                                                             [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with a name exceeding character limit                                                                             [90m# src/test/resources/features/US-080.feature:22[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"uniqueuser@gmail.com"[0m[32m, password [0m[32m[1m"password123"[0m[32m, and confirmation [0m[32m[1m"password123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [33mAnd [0m[33mthe name is "ThisNameIsWayTooLongToBeAcceptedByTheSystem"[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Name exceeds character limit."[0m                                                             [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful login with valid credentials                             [90m# src/test/resources/features/US-090.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                            [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m logs in with username [0m[32m[1m"guest@gmail.com"[0m[32m and password [0m[32m[1m"guest"[0m [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [32mThen [0m[32mthe [0m[32m[1mguest[0m[32m should be redirected to the [0m[32m[1m"userHome"[0m[32m page[0m                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Login attempt with incorrect password                                                       [90m# src/test/resources/features/US-090.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m logs in with username [0m[32m[1m"guest@gmail.com"[0m[32m and password [0m[32m[1m"wrongpassword"[0m                 [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Login failed. Please check your username and password."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Login failed. Please check your username and password."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:11)
+[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Login attempt with suspended account                                                    [90m# src/test/resources/features/US-090.feature:13[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m logs in with username [0m[32m[1m"suspendedUser@gmail.com"[0m[32m and password [0m[32m[1m"password"[0m          [90m# com.shashi.test.StepDefinitions.theActorLogsInWith(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Your account is suspended. Please contact support."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Your account is suspended. Please contact support."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:16)
+[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Happy path for updating profile information                                                                          [90m# src/test/resources/features/US-095.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Profile updated successfully."[0m                                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe "user" with email "guest@gmail.com" should have "mobile" of 9876543210[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Negative path for updating profile with blank fields                                [90m# src/test/resources/features/US-095.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "", mobile "", address "", and pincode ""[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                            [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"All fields are required."[0m                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Boundary case for invalid phone number format                                                                           [90m# src/test/resources/features/US-095.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer updates their profile with name "John Doe", mobile "invalid_phone", address "123 Main St", and pincode 123456[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userProfile"[0m[36m page[0m                                                                [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid phone number format."[0m                                                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful registration                                                                                                         [90m# src/test/resources/features/US-097.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                        [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+[DEBUG] Attempting DB Connection...
+[DEBUG] DB Connected! Preparing Statement...
+Connected Successfully!
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m"newuser@gmail.com"[0m[32m, password [0m[32m[1m"StrongPass123"[0m[32m, and confirmation [0m[32m[1m"StrongPass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"login"[0m[31m page[0m                                                                                 [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<login> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "login" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:6)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Registration successful. Please check your email for confirmation."[0m                         [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an existing email                                                                                             [90m# src/test/resources/features/US-097.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                                        [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [31mAnd [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                                                                                           [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:11)
+[0m
+  [36mWhen [0m[36mthe [0m[36m[1mguest[0m[36m submits the registration form with email [0m[36m[1m"guest@gmail.com"[0m[36m, password [0m[36m[1m"AnotherPass123"[0m[36m, and confirmation [0m[36m[1m"AnotherPass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"register"[0m[36m page[0m                                                                              [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email already registered."[0m                                                                  [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Registration with an empty email field                                                                         [90m# src/test/resources/features/US-097.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [32mWhen [0m[32mthe [0m[32m[1mguest[0m[32m submits the registration form with email [0m[32m[1m""[0m[32m, password [0m[32m[1m"StrongPass123"[0m[32m, and confirmation [0m[32m[1m"StrongPass123"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe [0m[31m[1mguest[0m[31m should be redirected to the [0m[31m[1m"register"[0m[31m page[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:19)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Email field cannot be empty."[0m                                              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 74, Failures: 20, Errors: 49, Skipped: 0, Time elapsed: 109.968 sec <<< FAILURE!
+Successful login with valid credentials(User Authentication Login #1)  Time elapsed: 2.175 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered")
+public void the_customer_is_registered() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with incorrect password(User Authentication Login #1)  Time elapsed: 1.679 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered")
+public void the_customer_is_registered() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with unregistered email(User Authentication Login #1)  Time elapsed: 1.803 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is not registered' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is not registered")
+public void the_customer_is_not_registered() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with empty fields(User Authentication Login #1)  Time elapsed: 1.618 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered")
+public void the_customer_is_registered() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful account creation(User Registration #1)  Time elapsed: 2.541 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<login> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "login" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-002.feature:6)
+
+Update profile with valid information(User Profile Update #1)  Time elapsed: 1.462 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode "123456"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, String string5) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s profile should have email {string}")
+public void the_customer_s_profile_should_have_email(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update profile with invalid email format(User Profile Update #1)  Time elapsed: 1.486 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", email "john.doe@.com", mobile "9876543210", address "123 Main St", and pincode "123456"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, String string5) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update profile with required fields left blank(User Profile Update #1)  Time elapsed: 1.537 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "", email "john.doe@example.com", mobile "9876543210", address "", and pincode "123456"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, String string5) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin updates a user's profile successfully(User Profile Management #1)  Time elapsed: 1.613 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:5)
+
+Admin tries to access a profile that does not exist(User Profile Management #1)  Time elapsed: 1.522 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "nonexistent@gmail.com" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:14)
+
+Admin attempts to modify accounts without permission(User Profile Management #1)  Time elapsed: 1.601 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin does not have permission to modify accounts' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin does not have permission to modify accounts")
+public void the_admin_does_not_have_permission_to_modify_accounts() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin accesses a user's profile")
+public void the_admin_accesses_a_user_s_profile() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration(User Registration #2)  Time elapsed: 1.629 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest is on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest is on the registration page")
+public void the_guest_is_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with an already registered email(User Registration #2)  Time elapsed: 1.641 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest is on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest is on the registration page")
+public void the_guest_is_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with empty required fields(User Registration #2)  Time elapsed: 1.668 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest is on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest is on the registration page")
+public void the_guest_is_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful login(User Authentication #1)  Time elapsed: 1.681 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on the login page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is on the login page")
+public void the_customer_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Login with unregistered email(User Authentication #1)  Time elapsed: 1.575 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on the login page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is on the login page")
+public void the_customer_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Login with empty password(User Authentication #1)  Time elapsed: 1.463 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on the login page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is on the login page")
+public void the_customer_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful update of personal details(User Profile Update #2)  Time elapsed: 1.531 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on my profile page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on my profile page")
+public void i_am_on_my_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates their name to {string} and email to {string}")
+public void the_customer_updates_their_name_to_and_email_to(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see a success message confirming my updates")
+public void the_customer_should_see_a_success_message_confirming_my_updates() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to submit with empty fields(User Profile Update #2)  Time elapsed: 1.559 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on my profile page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on my profile page")
+public void i_am_on_my_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates their name to {string} and email to {string}")
+public void the_customer_updates_their_name_to_and_email_to(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see an error message indicating that {string}")
+public void the_customer_should_see_an_error_message_indicating_that(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update with an already registered email(User Profile Update #2)  Time elapsed: 1.428 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on my profile page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on my profile page")
+public void i_am_on_my_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates their email to {string}")
+public void the_customer_updates_their_email_to(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see an error stating {string}")
+public void the_customer_should_see_an_error_stating(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful account deletion(User Account Deletion)  Time elapsed: 1.331 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer initiates the deletion process and confirms' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer initiates the deletion process and confirms")
+public void the_customer_initiates_the_deletion_process_and_confirms() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be redirected to the index page")
+public void the_customer_should_be_redirected_to_the_index_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to delete a non-existent account(User Account Deletion)  Time elapsed: 1.594 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer tries to delete an account with ID "nonexistent@gmail.com"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer tries to delete an account with ID {string}")
+public void the_customer_tries_to_delete_an_account_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Cancel account deletion process(User Account Deletion)  Time elapsed: 1.484 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer initiates the deletion process and cancels' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer initiates the deletion process and cancels")
+public void the_customer_initiates_the_deletion_process_and_cancels() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be redirected to the userProfile page")
+public void the_customer_should_be_redirected_to_the_user_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration with valid details(User Registration #3)  Time elapsed: 1.545 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration complete."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:6)
+
+Registration with an already registered email(User Registration #3)  Time elapsed: 1.745 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:11)
+
+Registration with empty required fields(User Registration #3)  Time elapsed: 1.45 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Email cannot be empty."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:19)
+
+Unsuccessful login with unregistered email(User Authentication #2)  Time elapsed: 1.384 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Invalid credentials"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:17)
+
+Unsuccessful login with empty password(User Authentication #2)  Time elapsed: 1.314 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password cannot be blank"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:23)
+
+Update profile information successfully(User Profile Management #2)  Time elapsed: 1.478 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update profile with empty fields(User Profile Management #2)  Time elapsed: 1.372 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "", email "", mobile "", address "", and pincode ""' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, String string5) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update email to an already registered address(User Profile Management #2)  Time elapsed: 1.373 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-044.feature:17)
+
+User session remains active during activity(User Session Management)  Time elapsed: 1.381 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer performs actions on the site' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer performs actions on the site")
+public void the_customer_performs_actions_on_the_site() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be redirected to the userHome page")
+public void the_customer_should_be_redirected_to_the_user_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User session expires due to inactivity(User Session Management)  Time elapsed: 1.416 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer remains idle for a prolonged period' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer remains idle for a prolonged period")
+public void the_customer_remains_idle_for_a_prolonged_period() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be redirected to the index page")
+public void the_customer_should_be_redirected_to_the_index_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User logs out manually(User Session Management)  Time elapsed: 1.406 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer should be redirected to the index page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("the customer should be redirected to the index page")
+public void the_customer_should_be_redirected_to_the_index_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Accepting a strong password during registration(Strong Password Policy Enforcement)  Time elapsed: 1.39 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:6)
+
+Guiding user to create a stronger password(Strong Password Policy Enforcement)  Time elapsed: 1.392 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:12)
+
+Accepting a password at the minimum length(Strong Password Policy Enforcement)  Time elapsed: 1.506 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:18)
+
+Successful registration with valid credentials(User Registration #4)  Time elapsed: 1.444 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration successful. Please check your email to confirm your account."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:6)
+
+Registration with an already registered email(User Registration #4)  Time elapsed: 1.333 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:11)
+
+Registration attempt with missing password(User Registration #4)  Time elapsed: 1.452 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password is required."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:19)
+
+Successful login with valid credentials(User Authentication Login #2)  Time elapsed: 1.355 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user with ID "guest@gmail.com" exists' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a user with ID {string} exists")
+public void a_user_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with incorrect password(User Authentication Login #2)  Time elapsed: 1.45 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user with ID "guest@gmail.com" exists' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a user with ID {string} exists")
+public void a_user_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with empty login fields(User Authentication Login #2)  Time elapsed: 1.41 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Please fill in required fields"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-052.feature:18)
+
+Successful registration(User Registration #5)  Time elapsed: 1.345 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest provides valid registration data' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest provides valid registration data")
+public void the_guest_provides_valid_registration_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with already registered email(User Registration #5)  Time elapsed: 1.26 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:12)
+
+Registration with password not matching confirmation(User Registration #5)  Time elapsed: 1.277 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:20)
+
+Registration with empty required fields(User Registration #5)  Time elapsed: 1.271 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-064.feature:26)
+
+Successful login with valid credentials(User Authentication #3)  Time elapsed: 1.327 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with incorrect credentials(User Authentication #3)  Time elapsed: 1.38 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with unregistered email(User Authentication #3)  Time elapsed: 1.298 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is not registered with email "unregistered@gmail.com"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is not registered with email {string}")
+public void the_customer_is_not_registered_with_email(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with empty password(User Authentication #3)  Time elapsed: 1.255 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully update profile information(User Profile Update #3)  Time elapsed: 1.321 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update profile with empty required fields(User Profile Update #3)  Time elapsed: 1.389 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update profile with unverified email format(User Profile Update #3)  Time elapsed: 1.36 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode "invalid"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful login with valid credentials(User Authentication Login #3)  Time elapsed: 1.359 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a registered user with ID "guest@gmail.com" exists' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a registered user with ID {string} exists")
+public void a_registered_user_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with incorrect password(User Authentication Login #3)  Time elapsed: 1.264 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a registered user with ID "guest@gmail.com" exists' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a registered user with ID {string} exists")
+public void a_registered_user_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Unsuccessful login with empty credentials(User Authentication Login #3)  Time elapsed: 1.26 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Username and password cannot be empty"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-079.feature:16)
+
+Successful registration of a guest user(User Registration #6)  Time elapsed: 1.377 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:6)
+
+Registration with an existing email(User Registration #6)  Time elapsed: 1.322 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:10)
+
+Registration with a malformed email address(User Registration #6)  Time elapsed: 1.357 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:19)
+
+Registration with a name exceeding character limit(User Registration #6)  Time elapsed: 1.394 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the name is "ThisNameIsWayTooLongToBeAcceptedByTheSystem"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the name is {string}")
+public void the_name_is(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Login attempt with incorrect password(User Authentication Login Failure Notifications)  Time elapsed: 1.249 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Login failed. Please check your username and password."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:11)
+
+Login attempt with suspended account(User Authentication Login Failure Notifications)  Time elapsed: 1.399 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Your account is suspended. Please contact support."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:16)
+
+Happy path for updating profile information(User Profile Update #4)  Time elapsed: 1.317 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the {string} with email {string} should have {string} of {int}")
+public void the_with_email_should_have_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative path for updating profile with blank fields(User Profile Update #4)  Time elapsed: 1.368 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "", mobile "", address "", and pincode ""' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {string}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary case for invalid phone number format(User Profile Update #4)  Time elapsed: 1.258 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", mobile "invalid_phone", address "123 Main St", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_mobile_address_and_pincode(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration(User Registration #7)  Time elapsed: 1.428 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<login> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "login" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:6)
+
+Registration with an existing email(User Registration #7)  Time elapsed: 1.354 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:11)
+
+Registration with an empty email field(User Registration #7)  Time elapsed: 1.368 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:19)
+
+
+Results :
+
+Failed tests:   Successful account creation(User Registration #1): expected:<login> but was:<null>
+  Successful registration with valid details(User Registration #3)
+  Registration with empty required fields(User Registration #3)
+  Unsuccessful login with unregistered email(User Authentication #2)
+  Unsuccessful login with empty password(User Authentication #2)
+  Accepting a strong password during registration(Strong Password Policy Enforcement): expected:<userHome> but was:<null>
+  Guiding user to create a stronger password(Strong Password Policy Enforcement): expected:<register> but was:<null>
+  Accepting a password at the minimum length(Strong Password Policy Enforcement): expected:<userHome> but was:<null>
+  Successful registration with valid credentials(User Registration #4)
+  Registration attempt with missing password(User Registration #4)
+  Unsuccessful login with empty login fields(User Authentication Login #2)
+  Registration with password not matching confirmation(User Registration #5): expected:<register> but was:<null>
+  Registration with empty required fields(User Registration #5): expected:<register> but was:<null>
+  Unsuccessful login with empty credentials(User Authentication Login #3)
+  Successful registration of a guest user(User Registration #6): expected:<userHome> but was:<null>
+  Registration with a malformed email address(User Registration #6): expected:<register> but was:<null>
+  Login attempt with incorrect password(User Authentication Login Failure Notifications)
+  Login attempt with suspended account(User Authentication Login Failure Notifications)
+  Successful registration(User Registration #7): expected:<login> but was:<null>
+  Registration with an empty email field(User Registration #7): expected:<register> but was:<null>
+
+Tests in error: 
+  Successful login with valid credentials(User Authentication Login #1): The step 'the customer is registered' is undefined.(..)
+  Unsuccessful login with incorrect password(User Authentication Login #1): The step 'the customer is registered' is undefined.(..)
+  Unsuccessful login with unregistered email(User Authentication Login #1): The step 'the customer is not registered' is undefined.(..)
+  Unsuccessful login with empty fields(User Authentication Login #1): The step 'the customer is registered' is undefined.(..)
+  Update profile with valid information(User Profile Update #1): The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode "123456"' and 1 other step(s) are undefined.(..)
+  Update profile with invalid email format(User Profile Update #1): The step 'the customer updates their profile with name "John Doe", email "john.doe@.com", mobile "9876543210", address "123 Main St", and pincode "123456"' is undefined.(..)
+  Update profile with required fields left blank(User Profile Update #1): The step 'the customer updates their profile with name "", email "john.doe@example.com", mobile "9876543210", address "", and pincode "123456"' is undefined.(..)
+  Admin updates a user's profile successfully(User Profile Management #1): Unknown entity type: user
+  Admin tries to access a profile that does not exist(User Profile Management #1): Unknown entity type: user
+  Admin attempts to modify accounts without permission(User Profile Management #1): The step 'the admin does not have permission to modify accounts' and 1 other step(s) are undefined.(..)
+  Successful registration(User Registration #2): The step 'the guest is on the registration page' is undefined.(..)
+  Registration with an already registered email(User Registration #2): The step 'the guest is on the registration page' is undefined.(..)
+  Registration with empty required fields(User Registration #2): The step 'the guest is on the registration page' is undefined.(..)
+  Successful login(User Authentication #1): The step 'the customer is on the login page' is undefined.(..)
+  Login with unregistered email(User Authentication #1): The step 'the customer is on the login page' is undefined.(..)
+  Login with empty password(User Authentication #1): The step 'the customer is on the login page' is undefined.(..)
+  Successful update of personal details(User Profile Update #2): The step 'I am on my profile page' and 2 other step(s) are undefined.(..)
+  Attempt to submit with empty fields(User Profile Update #2): The step 'I am on my profile page' and 2 other step(s) are undefined.(..)
+  Attempt to update with an already registered email(User Profile Update #2): The step 'I am on my profile page' and 2 other step(s) are undefined.(..)
+  Successful account deletion(User Account Deletion): The step 'the customer initiates the deletion process and confirms' and 1 other step(s) are undefined.(..)
+  Attempt to delete a non-existent account(User Account Deletion): The step 'the customer tries to delete an account with ID "nonexistent@gmail.com"' is undefined.(..)
+  Cancel account deletion process(User Account Deletion): The step 'the customer initiates the deletion process and cancels' and 1 other step(s) are undefined.(..)
+  Registration with an already registered email(User Registration #3): Unknown entity type: user
+  Update profile information successfully(User Profile Management #2): The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.(..)
+  Attempt to update profile with empty fields(User Profile Management #2): The step 'the customer updates their profile with name "", email "", mobile "", address "", and pincode ""' is undefined.(..)
+  Attempt to update email to an already registered address(User Profile Management #2): Unknown entity type: user
+  User session remains active during activity(User Session Management): The step 'the customer performs actions on the site' and 1 other step(s) are undefined.(..)
+  User session expires due to inactivity(User Session Management): The step 'the customer remains idle for a prolonged period' and 1 other step(s) are undefined.(..)
+  User logs out manually(User Session Management): The step 'the customer should be redirected to the index page' is undefined.(..)
+  Registration with an already registered email(User Registration #4): Unknown entity type: user
+  Successful login with valid credentials(User Authentication Login #2): The step 'a user with ID "guest@gmail.com" exists' is undefined.(..)
+  Unsuccessful login with incorrect password(User Authentication Login #2): The step 'a user with ID "guest@gmail.com" exists' is undefined.(..)
+  Successful registration(User Registration #5): The step 'the guest provides valid registration data' is undefined.(..)
+  Registration with already registered email(User Registration #5): Unknown entity type: user
+  Successful login with valid credentials(User Authentication #3): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  Unsuccessful login with incorrect credentials(User Authentication #3): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  Unsuccessful login with unregistered email(User Authentication #3): The step 'the customer is not registered with email "unregistered@gmail.com"' is undefined.(..)
+  Unsuccessful login with empty password(User Authentication #3): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  Successfully update profile information(User Profile Update #3): The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.(..)
+  Attempt to update profile with empty required fields(User Profile Update #3): The step 'the customer updates their profile with name "", mobile "9876543210", address "123 Main St", and pincode 123456' is undefined.(..)
+  Attempt to update profile with unverified email format(User Profile Update #3): The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode "invalid"' is undefined.(..)
+  Successful login with valid credentials(User Authentication Login #3): The step 'a registered user with ID "guest@gmail.com" exists' is undefined.(..)
+  Unsuccessful login with incorrect password(User Authentication Login #3): The step 'a registered user with ID "guest@gmail.com" exists' is undefined.(..)
+  Registration with an existing email(User Registration #6): Unknown entity type: user
+  Registration with a name exceeding character limit(User Registration #6): The step 'the name is "ThisNameIsWayTooLongToBeAcceptedByTheSystem"' is undefined.(..)
+  Happy path for updating profile information(User Profile Update #4): The step 'the customer updates their profile with name "John Doe", mobile "9876543210", address "123 Main St", and pincode 123456' and 1 other step(s) are undefined.(..)
+  Negative path for updating profile with blank fields(User Profile Update #4): The step 'the customer updates their profile with name "", mobile "", address "", and pincode ""' is undefined.(..)
+  Boundary case for invalid phone number format(User Profile Update #4): The step 'the customer updates their profile with name "John Doe", mobile "invalid_phone", address "123 Main St", and pincode 123456' is undefined.(..)
+  Registration with an existing email(User Registration #7): Unknown entity type: user
+
+Tests run: 74, Failures: 20, Errors: 49, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  02:04 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:32:04Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

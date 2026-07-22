@@ -1,0 +1,74 @@
+\section{Empirical Results}
+\label{sec:results}
+
+This section presents the quantitative findings from our continuous automated two-pass pipeline, evaluating 100 User Stories across three prompting strategies: Zero-shot, Few-shot, and Chain-of-Thought (CoT). We structure our analysis around two primary research questions addressing execution reliability (RQ1) and failure taxonomy (RQ2).
+
+\subsection{Execution Reliability and Executable Rate (RQ1)}
+To answer RQ1, we measured the execution performance of the generated BDD feature files across all nine experimental batches. Evaluation occurs over two automated passes: Pass 1 captures initial scenario execution and identifies broken tests, while Pass 2 executes the quarantined suite to measure baseline stability.
+
+Table below summarizes the execution metrics aggregated across all experimental batches for each prompting strategy.
+
+\begin{table}[htbp]
+\centering
+\caption{Quantitative Execution Metrics Across Prompting Strategies (RQ1)}
+\label{tab:rq1_metrics}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Prompt} & \textbf{Test} & \textbf{Passes} & \textbf{Failures} & \textbf{Errors} & \textbf{Execute Rate} \\ \hline
+Zero-shot & 306 & 6 & 25 & 275 & 1.96\% \\ \hline
+Few-shot & 306 & 5 & 26 & 275 & 1.63\% \\ \hline
+CoT & 308 & 3 & 11 & 292 & 0.98\% \\ \hline
+\textbf{Analytics} & \textbf{920} & \textbf{14} & \textbf{62} & \textbf{842} & \textbf{1.53\%} \\ \hline
+\end{tabular}
+\end{table}
+
+Across the 918 total scenario executions, overall test success remained severely constrained. The Zero-shot strategy achieved the highest absolute executable rate at 1.96\% (6 passing scenarios out of 306), followed closely by Few-shot at 1.63\% (5 passing scenarios). Chain-of-Thought prompting yielded a 0.98\% executable rate (3 passing scenarios out of 306).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_distribution.png}
+\caption{Execution Outcome Distribution Across Prompt Strategies.}
+\label{fig:execution_distribution}
+\end{figure}
+
+Figure~\ref{fig:execution_distribution} illustrates the overall distribution of passing, failing, and error execution outcomes across each strategy. The overwhelming majority of test executions collapsed at the setup or execution phase prior to assertion validation.
+
+To test whether the choice of prompting strategy significantly alters the proportion of executable scenarios versus execution failures, we conducted a Pearson's Chi-Square ($\chi^2$) test of independence on the aggregated execution outcomes. The resulting test statistic was $\chi^2 = 2.41$ ($p = 0.299$, $df = 2$). Because the $p$-value exceeds the standard significance threshold ($\alpha = 0.05$), we find no statistically significant difference in raw executable rates among Zero-shot, Few-shot, and CoT prompting strategies. 
+
+This statistical equivalence highlights a critical insight: simply expanding prompt complexity or providing step-by-step reasoning instructions does not overcome underlying integration mismatches between generated Gherkin steps and existing Java step definitions.
+
+\subsection{Failure Taxonomy Analysis (RQ2)}
+To address RQ2, we categorized all non-passing execution events across the three prompting strategies. Execution failures fall into two broad categories: runtime assertion failures (where the application state contradicted test expectations) and system execution errors (where the test runner failed to resolve or complete a step).
+
+Table below breaks down the classified error and failure logs collected during Pass 1 execution.
+
+\begin{table}[htbp]
+\centering
+\caption{Taxonomy of Execution Failures and Errors Across Prompt Strategies (RQ2)}
+\label{tab:rq2_taxonomy}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Error / Failure Category} & \textbf{Zero-shot} & \textbf{Few-shot} & \textbf{CoT} & \textbf{Total} \\ \hline
+StepDefinitionNotFound & 235 & 245 & 261 & 741 \\ \hline
+AssertionError & 22 & 24 & 10 & 56 \\ \hline
+Compilation / Syntax Error & 13 & 4 & 22 & 39 \\ \hline
+NullPointerException & 5 & 5 & 1 & 11 \\ \hline
+Database / System Error & 0 & 0 & 0 & 0 \\ \hline
+\textbf{Total Classified Events} & \textbf{275} & \textbf{278} & \textbf{294} & \textbf{847} \\ \hline
+\end{tabular}
+\end{table}
+
+The failure taxonomy reveals that \texttt{StepDefinitionNotFound} errors represent the overwhelming majority of execution blockages, accounting for 87.5\% (741 out of 847) of all classified error and failure events. This dominant failure mode occurs when the LLM invokes phrasing or vocabulary in Gherkin steps that lacks an exact matching annotation in the target project's Cucumber step definition glue code.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_comparison.png}
+\caption{Comparison of Failure Taxonomies Between Prompting Strategies.}
+\label{fig:failure_comparison}
+\end{figure}
+
+As shown in Figure~\ref{fig:failure_comparison}, compilation and syntax errors formed another notable category ($n = 39$), stemming from malformed Gherkin constructs or invalid table headers. Runtime assertion errors accounted for 56 instances, primarily occurring in Batch 01 where test steps executed but failed state validations. Null pointer exceptions were rare ($n = 11$), and no direct database or unexpected system crashes occurred.
+
+Comparing prompt strategies demonstrates that CoT prompting generated the highest number of unmapped steps (261 \texttt{StepDefinitionNotFound} instances), whereas Zero-shot generated slightly higher compilation and syntax errors (13 instances). Context injection through Few-shot examples marginally reduced syntactic syntax errors from 13 to 4, but it did not resolve the broader step-mapping vocabulary gap.
+
+In summary, empirical results demonstrate that surface executable rates remain below 2\% across all prompt techniques. This stands in contrast to tool-focused comparisons \cite{Mendoza2024} which found high user satisfaction. The primary bottleneck in LLM-driven BDD script generation is not syntactic invalidity, but rather semantic alignment with underlying test automation glue code.

@@ -1,0 +1,152 @@
+[
+  {
+    "US_ID": "US-001",
+    "Module": "User Authentication & Registration",
+    "UserStory": "As a user, I want to be able to log in using my email and password, so that I can access my account.",
+    "Preconditions": "User must have an existing account.",
+    "EdgeCases": [
+      "Incorrect password provided",
+      "Email not registered"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given the user enters valid credentials, when they submit the login form, then they should be redirected to their account dashboard.",
+      "NegativePath": "Given the user enters an incorrect password, when they submit the login form, then an error message should be displayed.",
+      "BoundaryCase": "Given the user leaves both fields empty, when they attempt to submit the form, then an error should prompt them to fill in the required fields."
+    }
+  },
+  {
+    "US_ID": "US-011",
+    "Module": "Viewing Order History",
+    "UserStory": "As a customer, I want to check the status of my orders, so that I know when to expect my products.",
+    "Preconditions": "User must have legitimate orders.",
+    "EdgeCases": [
+      "Order not found in the history",
+      "Status retrieval fails due to server issue"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given the user requests to view order statuses, when they are displayed, then the user should see the current status of each order.",
+      "NegativePath": "Given there are no orders to view, when the user accesses order history, then a message indicating no orders are found should appear.",
+      "BoundaryCase": "Given a server error occurs while retrieving order statuses, when the user attempts to check status, then an error message should inform them."
+    }
+  },
+  {
+    "US_ID": "US-021",
+    "Module": "User Authentication",
+    "UserStory": "As a guest, I want to register a new account so that I can log in and access additional features.",
+    "Preconditions": "The registration page is accessible.",
+    "EdgeCases": [
+      "User submits a form with an already registered email.",
+      "User tries to register with an invalid password format."
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given I am on the registration page, when I fill in valid details and submit the form, then I should see a success message.",
+      "NegativePath": "Given I am on the registration page, when I fill in a registered email and submit, then I should see an 'Email already in use' message.",
+      "BoundaryCase": "Given I am on the registration page, when I submit the form with empty required fields, then I should see a message prompting me to fill in all fields."
+    }
+  },
+  {
+    "US_ID": "US-031",
+    "Module": "Shipping Management",
+    "UserStory": "As an admin, I want to ship pending orders so that customers receive their purchases.",
+    "Preconditions": "There are orders that have not been shipped.",
+    "EdgeCases": [
+      "Admin tries to ship already shipped orders.",
+      "Admin attempts to ship an invalid order ID."
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given there are pending orders, when I click 'Ship', then the order status should update to shipped.",
+      "NegativePath": "Given I try to ship an already shipped order, I should see an error indicating the order is already processed.",
+      "BoundaryCase": "Give the admin attempts to ship an order with an invalid ID, then they should see an order not found error."
+    }
+  },
+  {
+    "US_ID": "US-041",
+    "Module": "Admin Dashboard",
+    "UserStory": "As an admin, I want to review inventory levels so that I can manage stock effectively.",
+    "Preconditions": "The admin must be logged in to the admin dashboard.",
+    "EdgeCases": [
+      "No products listed in inventory",
+      "Accessing dashboard without admin privileges"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "When I access the inventory section, I should see a list of all products and their quantities.",
+      "NegativePath": "When I access the inventory without being logged in as an admin, I should receive an error message about insufficient privileges.",
+      "BoundaryCase": "When there are no products in inventory, I should see a message indicating that the inventory is currently empty."
+    }
+  },
+  {
+    "US_ID": "US-051",
+    "Module": "User Authentication",
+    "UserStory": "As a guest, I want to register with valid credentials so that I can create an account.",
+    "Preconditions": "User provides valid email, name, mobile number, address, pincode, and password.",
+    "EdgeCases": [
+      "Email already registered",
+      "Missing required fields"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given valid registration information, when I register, then I should see a confirmation message.",
+      "NegativePath": "Given an already registered email, when I register, then I should see an error message.",
+      "BoundaryCase": "Given missing password, when I attempt to register, then I should see a field validation error."
+    }
+  },
+  {
+    "US_ID": "US-061",
+    "Module": "Demand Service",
+    "UserStory": "As a customer, I want to express demand for out-of-stock products so that I can be notified when they are available.",
+    "Preconditions": "Product is currently out of stock.",
+    "EdgeCases": [
+      "Already expressing demand for the same product",
+      "Invalid product ID"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given an out-of-stock product, when I express my demand, then I should receive confirmation that I will be notified upon restock.",
+      "NegativePath": "Given I already expressed my demand, when I try again, then I should see an error indicating demand already exists.",
+      "BoundaryCase": "Given an invalid product ID, when I express demand, then I should be notified of the invalid entry."
+    }
+  },
+  {
+    "US_ID": "US-071",
+    "Module": "Inventory Management",
+    "UserStory": "As an Admin, I want to update product information in the inventory to keep details current.",
+    "Preconditions": "Admin is logged in with an existing product ID.",
+    "EdgeCases": [
+      "Admin attempts to update with an invalid product ID.",
+      "Admin leaves crucial fields unedited."
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given the admin enters valid updated details for a product, When submitted, Then the product information is updated.",
+      "NegativePath": "Given the product ID does not exist, When the admin tries to update, Then an error message is displayed.",
+      "BoundaryCase": "Given the admin submits without changing any details, When processed, Then the system prompts no changes made."
+    }
+  },
+  {
+    "US_ID": "US-081",
+    "Module": "Cart Management",
+    "UserStory": "As a registered user, I want to add products to my cart to prepare for purchase.",
+    "Preconditions": "User must be logged in and product must exist.",
+    "EdgeCases": [
+      "User adds more products than available in stock",
+      "User attempts to add an empty product"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given a user logged into their account, When they add a product to the cart, Then the product is successfully added.",
+      "NegativePath": "Given a user tries to add a product with insufficient stock, When they attempt to add it, Then an error message is displayed.",
+      "BoundaryCase": "Given a user tries to add a product with zero quantity, When they attempt to add it, Then an appropriate error message is displayed."
+    }
+  },
+  {
+    "US_ID": "US-091",
+    "Module": "Order Processing",
+    "UserStory": "As a registered user, I want to cancel an order to change my mind about a purchase after placing the order.",
+    "Preconditions": "User must have an order that can be canceled.",
+    "EdgeCases": [
+      "User attempts to cancel an order that has already shipped",
+      "User tries to cancel an order that doesn't exist"
+    ],
+    "BDD_Scenarios": {
+      "HappyPath": "Given a user has an order that can be canceled, When they choose to cancel it, Then the order is successfully canceled.",
+      "NegativePath": "Given a user tries to cancel a shipped order, When they attempt this, Then an error message is displayed.",
+      "BoundaryCase": "Given a user tries to cancel an order that does not exist, When they attempt this, Then an error message indicating the order is invalid is shown."
+    }
+  }
+]

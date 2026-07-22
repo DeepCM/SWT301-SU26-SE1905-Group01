@@ -1,0 +1,918 @@
+Happy Path - Adding a product to the cart(Cart Management #1)  Time elapsed: 2.656 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 1 unit of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-005.feature:6)
+
+Negative Path - Adding a product that is out of stock(Cart Management #1)  Time elapsed: 1.387 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a "product" with ID "P20230423084144" has "quantity" of 0' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a {string} with ID {string} has {string} of {int}")
+public void a_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Adding a negative quantity(Cart Management #1)  Time elapsed: 1.435 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds -1 unit of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-005.feature:19)
+
+Happy Path - Remove product from cart(Cart Management #2)  Time elapsed: 1.482 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempt to remove a product not in cart(Cart Management #2)  Time elapsed: 1.299 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove {string} from their cart")
+public void the_customer_attempts_to_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Attempt to remove a product that has already been removed(Cart Management #2)  Time elapsed: 1.307 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 0 unit(s) of "MOTOROLA G32 Mobile"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer clicks remove {string} from their cart")
+public void the_customer_clicks_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should remain unchanged")
+public void the_customer_s_cart_should_remain_unchanged() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Add product to cart successfully(Cart Management #3)  Time elapsed: 1.47 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 1 unit of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-025.feature:7)
+
+Attempt to add out-of-stock product(Cart Management #3)  Time elapsed: 1.398 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 1 unit of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-025.feature:14)
+
+Attempt to add quantity exceeding cart limit(Cart Management #3)  Time elapsed: 1.41 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's "cart" contains 10 unit(s) of "product"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer's {string} contains {int} unit\\(s) of {string}")
+public void the_customer_s_contains_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Remove a product from the cart(Cart Management #4)  Time elapsed: 1.437 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempt to remove a product not in the cart(Cart Management #4)  Time elapsed: 1.231 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove {string} from their cart")
+public void the_customer_attempts_to_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Remove the last quantity of an item in the cart(Cart Management #4)  Time elapsed: 1.214 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "LED Smart Google TV"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Add a valid product to the cart(Cart Management #5)  Time elapsed: 1.342 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a product with ID "P20230423082243" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a product with ID {string} exists")
+public void a_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit of {string} to their cart")
+public void the_customer_adds_unit_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s {string} should contain {int} unit\\(s) of {string}")
+public void the_customer_s_should_contain_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product quantity greater than available stock(Cart Management #5)  Time elapsed: 1.297 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a product with ID "P20230423084144" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a product with ID {string} exists")
+public void a_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} units of {string} to their cart")
+public void the_customer_adds_units_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add zero quantity of a product(Cart Management #5)  Time elapsed: 1.3 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a product with ID "P20230423082243" exists' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a product with ID {string} exists")
+public void a_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} units of {string} to their cart")
+public void the_customer_adds_units_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest user browses products(Guest User Product Browsing)  Time elapsed: 1.345 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest browses products' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest browses products")
+public void the_guest_browses_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest user tries to add item to cart(Guest User Product Browsing)  Time elapsed: 1.285 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest adds 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)" to their cart' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest adds {int} unit of {string} to their cart")
+public void the_guest_adds_unit_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest user tries to view account-related features(Guest User Product Browsing)  Time elapsed: 1.321 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest navigates to the "userProfile" page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest navigates to the {string} page")
+public void the_guest_navigates_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Add product to cart successfully(Cart Management #6)  Time elapsed: 1.409 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s {string} should contain {int} unit\\(s) of {string}")
+public void the_customer_s_should_contain_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add product with insufficient stock(Cart Management #6)  Time elapsed: 1.309 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add more items than are available(Cart Management #6)  Time elapsed: 1.388 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 1' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Remove a product from the cart(Cart Management #7)  Time elapsed: 1.5 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.thenCollectionShouldBeEmpty(StepDefinitions.java:540)
+	at ✽.the customer's "cart" should be empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-058.feature:7)
+
+Negative Path - Attempt to remove a product not in the cart(Cart Management #7)  Time elapsed: 1.242 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer attempts to remove "HP Intel Core i5 11th Gen" from their "cart"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer attempts to remove {string} from their {string}")
+public void the_customer_attempts_to_remove_from_their(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Remove the last item from the cart(Cart Management #7)  Time elapsed: 1.322 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.thenCollectionShouldBeEmpty(StepDefinitions.java:540)
+	at ✽.the customer's "cart" should be empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-058.feature:20)
+
+Add product to cart successfully(Shopping Cart Management)  Time elapsed: 1.253 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit of {string} with ID {string} to their {string}")
+public void the_customer_adds_unit_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s {string} should contain {int} unit\\(s) of {string} with ID {string}")
+public void the_customer_s_should_contain_unit_s_of_with_id(String string, Integer int1, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add out of stock product to cart(Shopping Cart Management)  Time elapsed: 1.304 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} unit of {string} with ID {string} to their {string}")
+public void the_customer_tries_to_add_unit_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add more items than available stock(Shopping Cart Management)  Time elapsed: 1.418 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} units of {string} with ID {string} to their {string}")
+public void the_customer_tries_to_add_units_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s {string} should contain {int} unit\\(s) of {string} with ID {string}")
+public void the_customer_s_should_contain_unit_s_of_with_id(String string, Integer int1, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View shopping cart with items(Shopping Cart Functionality)  Time elapsed: 1.311 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's "cart" contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's {string} contains {int} unit\\(s) of {string}")
+public void the_customer_s_contains_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses the cart page")
+public void the_customer_accesses_the_cart_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the items in the cart")
+public void the_customer_should_see_the_items_in_the_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View empty shopping cart(Shopping Cart Functionality)  Time elapsed: 1.318 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses the cart page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer accesses the cart page")
+public void the_customer_accesses_the_cart_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Access cart while logged out(Shopping Cart Functionality)  Time elapsed: 1.289 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses the cart page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer accesses the cart page")
+public void the_customer_accesses_the_cart_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove an item from the cart(Cart Item Removal)  Time elapsed: 1.534 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's "cart" contains 1 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer's {string} contains {int} unit\\(s) of {string}")
+public void the_customer_s_contains_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove an item not in the cart(Cart Item Removal)  Time elapsed: 1.319 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's "cart" contains 1 unit(s) of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's {string} contains {int} unit\\(s) of {string}")
+public void the_customer_s_contains_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to remove {string} from their {string}")
+public void the_customer_tries_to_remove_from_their(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove an item from an empty cart(Cart Item Removal)  Time elapsed: 1.533 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer attempts to remove "APPLE iPhone 13 Pro (Graphite, 512 GB)" from their "cart"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer attempts to remove {string} from their {string}")
+public void the_customer_attempts_to_remove_from_their(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully adding a product to the cart(Cart Management #8)  Time elapsed: 1.413 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 1 unit of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-081.feature:6)
+
+Attempting to add a product with insufficient stock(Cart Management #8)  Time elapsed: 1.602 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with zero quantity(Cart Management #8)  Time elapsed: 1.489 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer adds 0 unit(s) of "product" to their "cart"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove an item from the cart(Cart Management #9)  Time elapsed: 1.509 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product not in the cart(Cart Management #9)  Time elapsed: 1.406 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully empty the cart(Cart Management #9)  Time elapsed: 1.613 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 3 units of "LED Smart Google TV"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove all items from their cart")
+public void the_customer_attempts_to_remove_all_items_from_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update quantity to a valid number(Update Product Quantity in Cart)  Time elapsed: 1.564 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Remove item from cart when quantity is set to zero(Update Product Quantity in Cart)  Time elapsed: 1.501 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Display error message when quantity exceeds available stock(Update Product Quantity in Cart)  Time elapsed: 1.494 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User successfully updates the quantity of products in the cart(Update Cart Quantities)  Time elapsed: 1.713 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives an error message when attempting to set a negative quantity(Update Cart Quantities)  Time elapsed: 1.536 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User sets the quantity to the maximum allowable limit of the product(Update Cart Quantities)  Time elapsed: 1.268 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} has a stock quantity of {int}")
+public void the_has_a_stock_quantity_of(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Failed tests:   Happy Path - Remove a product from the cart(Cart Management #7)
+  Boundary Case - Remove the last item from the cart(Cart Management #7)
+
+Tests in error: 
+  Happy Path - Adding a product to the cart(Cart Management #1)
+  Negative Path - Adding a product that is out of stock(Cart Management #1): The step 'a "product" with ID "P20230423084144" has "quantity" of 0' is undefined.(..)
+  Boundary Case - Adding a negative quantity(Cart Management #1)
+  Happy Path - Remove product from cart(Cart Management #2): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Negative Path - Attempt to remove a product not in cart(Cart Management #2): The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.(..)
+  Boundary Case - Attempt to remove a product that has already been removed(Cart Management #2): The step 'the customer's cart contains 0 unit(s) of "MOTOROLA G32 Mobile"' and 2 other step(s) are undefined.(..)
+  Add product to cart successfully(Cart Management #3)
+  Attempt to add out-of-stock product(Cart Management #3)
+  Attempt to add quantity exceeding cart limit(Cart Management #3): The step 'the customer's "cart" contains 10 unit(s) of "product"' is undefined.(..)
+  Happy Path - Remove a product from the cart(Cart Management #4): The step 'the customer's cart contains 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Negative Path - Attempt to remove a product not in the cart(Cart Management #4): The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.(..)
+  Boundary Case - Remove the last quantity of an item in the cart(Cart Management #4): The step 'the customer's cart contains 1 unit of "LED Smart Google TV"' and 2 other step(s) are undefined.(..)
+  Add a valid product to the cart(Cart Management #5): The step 'a product with ID "P20230423082243" exists' and 2 other step(s) are undefined.(..)
+  Attempt to add a product quantity greater than available stock(Cart Management #5): The step 'a product with ID "P20230423084144" exists' and 2 other step(s) are undefined.(..)
+  Attempt to add zero quantity of a product(Cart Management #5): The step 'a product with ID "P20230423082243" exists' and 1 other step(s) are undefined.(..)
+  Guest user browses products(Guest User Product Browsing): The step 'the guest browses products' is undefined.(..)
+  Guest user tries to add item to cart(Guest User Product Browsing): The step 'the guest adds 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)" to their cart' is undefined.(..)
+  Guest user tries to view account-related features(Guest User Product Browsing): The step 'the guest navigates to the "userProfile" page' is undefined.(..)
+  Add product to cart successfully(Cart Management #6): The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 2 other step(s) are undefined.(..)
+  Attempt to add product with insufficient stock(Cart Management #6): The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 1 other step(s) are undefined.(..)
+  Attempt to add more items than are available(Cart Management #6): The step 'the "product" with ID "P20230423084144" has "pquantity" of 1' and 1 other step(s) are undefined.(..)
+  Negative Path - Attempt to remove a product not in the cart(Cart Management #7): The step 'the customer attempts to remove "HP Intel Core i5 11th Gen" from their "cart"' is undefined.(..)
+  Add product to cart successfully(Shopping Cart Management): The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.(..)
+  Attempt to add out of stock product to cart(Shopping Cart Management): The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 2 other step(s) are undefined.(..)
+  Attempt to add more items than available stock(Shopping Cart Management): The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.(..)
+  View shopping cart with items(Shopping Cart Functionality): The step 'the customer's "cart" contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  View empty shopping cart(Shopping Cart Functionality): The step 'the customer accesses the cart page' is undefined.(..)
+  Access cart while logged out(Shopping Cart Functionality): The step 'the customer accesses the cart page' is undefined.(..)
+  Successfully remove an item from the cart(Cart Item Removal): The step 'the customer's "cart" contains 1 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' is undefined.(..)
+  Attempt to remove an item not in the cart(Cart Item Removal): The step 'the customer's "cart" contains 1 unit(s) of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.(..)
+  Attempt to remove an item from an empty cart(Cart Item Removal): The step 'the customer attempts to remove "APPLE iPhone 13 Pro (Graphite, 512 GB)" from their "cart"' is undefined.(..)
+  Successfully adding a product to the cart(Cart Management #8)
+  Attempting to add a product with insufficient stock(Cart Management #8): The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' is undefined.(..)
+  Attempting to add a product with zero quantity(Cart Management #8): The step 'the customer adds 0 unit(s) of "product" to their "cart"' is undefined.(..)
+  Successfully remove an item from the cart(Cart Management #9): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempt to remove a product not in the cart(Cart Management #9): The step 'the customer's cart contains 1 unit of "HP Intel Core i5 11th Gen"' and 1 other step(s) are undefined.(..)
+  Successfully empty the cart(Cart Management #9): The step 'the customer's cart contains 3 units of "LED Smart Google TV"' and 2 other step(s) are undefined.(..)
+  Update quantity to a valid number(Update Product Quantity in Cart): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Remove item from cart when quantity is set to zero(Update Product Quantity in Cart): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Display error message when quantity exceeds available stock(Update Product Quantity in Cart): The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 1 other step(s) are undefined.(..)
+  User successfully updates the quantity of products in the cart(Update Cart Quantities): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  User receives an error message when attempting to set a negative quantity(Update Cart Quantities): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  User sets the quantity to the maximum allowable limit of the product(Update Cart Quantities): The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.(..)
+
+Tests run: 45, Failures: 2, Errors: 43, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:18 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:51:56Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.CartServiceImpl.updateProductToCart(CartServiceImpl.java:316)
+	at com.shashi.test.StepDefinitions.givenCollectionContainsUnits(StepDefinitions.java:182)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.CartServiceImpl.updateProductToCart(CartServiceImpl.java:316)
+	at com.shashi.test.StepDefinitions.givenCollectionContainsUnits(StepDefinitions.java:182)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

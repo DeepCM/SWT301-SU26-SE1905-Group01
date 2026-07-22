@@ -1,0 +1,651 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 7 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 7 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 6 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Customer receives notification about order status change             [90m# src/test/resources/features/US-019.feature:3[0m
+  [31mGiven [0m[31ma [0m[31m[1m"order"[0m[31m with ID [0m[31m[1m"TR10001"[0m[31m exists[0m                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:4)
+[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mThen [0m[36mthe transaction for "order" with ID "TR10001" should be "successful"[0m
+  [36mGiven [0m[36mthe order status changes[0m
+  [36mWhen [0m[36mthe notification is sent[0m
+  [36mThen [0m[36mthe customer should receive the message concerning their order[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Notification service is down                                         [90m# src/test/resources/features/US-019.feature:11[0m
+  [31mGiven [0m[31ma [0m[31m[1m"order"[0m[31m with ID [0m[31m[1m"TR10001"[0m[31m exists[0m                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:12)
+[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mThen [0m[36mthe transaction for "order" with ID "TR10001" should be "successful"[0m
+  [36mGiven [0m[36mthere is an issue with the notification service[0m
+  [36mWhen [0m[36mthe order status changes[0m
+  [36mThen [0m[36mthe notification should fail to send[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User has opted out of order notifications                            [90m# src/test/resources/features/US-019.feature:19[0m
+  [31mGiven [0m[31ma [0m[31m[1m"order"[0m[31m with ID [0m[31m[1m"TR10001"[0m[31m exists[0m                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:20)
+[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mThen [0m[36mthe transaction for "order" with ID "TR10001" should be "successful"[0m
+  [36mGiven [0m[36mthe user has opted out of order notifications[0m
+  [36mThen [0m[36mthey should not receive any alert regarding status changes[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin receives notifications for system events      [90m# src/test/resources/features/US-020.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33msystem events occur that require admin attention[0m
+  [36mWhen [0m[36mthe admin is notified[0m
+  [36mThen [0m[36mthe admin should see all relevant details[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminHome"[0m[36m page[0m [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin misses critical order event alerts due to notification failure [90m# src/test/resources/features/US-020.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthere is a failure in the notification system[0m
+  [36mWhen [0m[36mthe admin checks for notifications[0m
+  [36mThen [0m[36mthe admin should not see alerts about critical order events[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"No new notifications"[0m            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin is overloaded with notifications                               [90m# src/test/resources/features/US-020.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe admin's notification threshold is exceeded[0m
+  [36mWhen [0m[36mthe admin receives notifications[0m
+  [36mThen [0m[36mthe delivery of important alerts may be compromised[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"You have too many notifications"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User receives notification when order status changes         [90m# src/test/resources/features/US-047.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has opted in for notifications[0m
+  [36mAnd [0m[36mthe customer has placed an order with ID "TR10001"[0m
+  [36mWhen [0m[36mthe order status of "TR10001" changes[0m
+  [36mThen [0m[36mthe customer should receive a notification regarding the update[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User does not receive notifications when there are no orders [90m# src/test/resources/features/US-047.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has opted in for notifications[0m
+  [36mAnd [0m[36mthe customer has no orders[0m
+  [36mWhen [0m[36mthe order status changes[0m
+  [36mThen [0m[36mthe customer should not receive any notifications[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User is prompted to update notification preferences when not set      [90m# src/test/resources/features/US-047.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                               [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has placed an order with ID "TR10001"[0m
+  [36mAnd [0m[36mthe customer has not set notification preferences[0m
+  [36mWhen [0m[36mthe order status of "TR10001" changes[0m
+  [36mThen [0m[36mthe customer should be prompted to update their notification preferences[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User receives email update on order status change [90m# src/test/resources/features/US-075.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer is opted-in to receive emails[0m
+  [36mAnd [0m[36mthe customer's email address is valid[0m
+  [36mWhen [0m[36mthe order status changes[0m
+  [36mThen [0m[36mthe customer should receive an email update[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User does not receive email after unsubscribing    [90m# src/test/resources/features/US-075.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has unsubscribed from email notifications[0m
+  [36mWhen [0m[36mthe order status changes[0m
+  [36mThen [0m[36mno email is sent[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Email service is down during order status update [90m# src/test/resources/features/US-075.feature:16[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer is opted-in to receive emails[0m
+  [36mAnd [0m[36mthe customer's email address is valid[0m
+  [36mWhen [0m[36mthe email service is down[0m
+  [36mAnd [0m[36mthe order status changes[0m
+  [36mThen [0m[36mthe customer should not receive the notification[0m
+  [36mAnd [0m[36man error should be logged[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User receives an email notification after placing an order successfully         [90m# src/test/resources/features/US-087.feature:3[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma [0m[36m[1m"transaction"[0m[36m with ID [0m[36m[1m"TR10001"[0m[36m exists[0m                                            [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mthe order confirmation email is sent[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                           [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Order confirmation email sent successfully."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Error when attempting to send an order confirmation email to an invalid email address [90m# src/test/resources/features/US-087.feature:10[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma [0m[36m[1m"transaction"[0m[36m with ID [0m[36m[1m"TR10001"[0m[36m exists[0m                                                  [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe customer's email address is invalid[0m
+  [36mWhen [0m[36mthe order confirmation is attempted to be sent[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error: Invalid email address."[0m                    [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mAnd [0m[36mthe HTTP response code should be [0m[36m[1m400[0m                                                      [90m# com.shashi.test.StepDefinitions.theHttpResponseCodeShouldBe(int)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Notification issues due to email server being down                                          [90m# src/test/resources/features/US-087.feature:18[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma [0m[36m[1m"transaction"[0m[36m with ID [0m[36m[1m"TR10001"[0m[36m exists[0m                                                        [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mthe email server is down[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"userHome"[0m[36m page[0m                                       [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Notification issues: Unable to send confirmation email."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User receives promotional email after opting in [90m# src/test/resources/features/US-092.feature:3[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m         [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:4)
+[0m
+  [36mAnd [0m[36mthe "user" has opted in for promotional emails[0m
+  [36mWhen [0m[36ma campaign is sent[0m
+  [36mThen [0m[36mthe "user" should receive the promotional email[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User does not receive promotional email after opting out [90m# src/test/resources/features/US-092.feature:9[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                  [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:10)
+[0m
+  [36mAnd [0m[36mthe "user" has opted out of promotional emails[0m
+  [36mWhen [0m[36ma campaign is sent[0m
+  [36mThen [0m[36mthe "user" should not receive the promotional email[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Error logged due to delivery failure for invalid email [90m# src/test/resources/features/US-092.feature:15[0m
+  [31mGiven [0m[31ma [0m[31m[1m"user"[0m[31m with ID [0m[31m[1m"invalid_email"[0m[31m does not exist[0m          [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "invalid_email" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:16)
+[0m
+  [36mWhen [0m[36ma promotional email is sent[0m
+  [36mThen [0m[36mthe error is logged due to delivery failure[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 18, Failures: 0, Errors: 18, Skipped: 0, Time elapsed: 28.852 sec <<< FAILURE!
+Customer receives notification about order status change(Order Notification)  Time elapsed: 2.921 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:4)
+
+Notification service is down(Order Notification)  Time elapsed: 1.441 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:12)
+
+User has opted out of order notifications(Order Notification)  Time elapsed: 1.426 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-019.feature:20)
+
+Admin receives notifications for system events(Admin Notification of System Events)  Time elapsed: 1.3 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'system events occur that require admin attention' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("system events occur that require admin attention")
+public void system_events_occur_that_require_admin_attention() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin is notified")
+public void the_admin_is_notified() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should see all relevant details")
+public void the_admin_should_see_all_relevant_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin misses critical order event alerts due to notification failure(Admin Notification of System Events)  Time elapsed: 1.337 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there is a failure in the notification system' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there is a failure in the notification system")
+public void there_is_a_failure_in_the_notification_system() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin checks for notifications")
+public void the_admin_checks_for_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should not see alerts about critical order events")
+public void the_admin_should_not_see_alerts_about_critical_order_events() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin is overloaded with notifications(Admin Notification of System Events)  Time elapsed: 1.381 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin's notification threshold is exceeded' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin's notification threshold is exceeded")
+public void the_admin_s_notification_threshold_is_exceeded() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin receives notifications")
+public void the_admin_receives_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the delivery of important alerts may be compromised")
+public void the_delivery_of_important_alerts_may_be_compromised() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives notification when order status changes(Order Status Notifications)  Time elapsed: 1.445 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has opted in for notifications")
+public void the_customer_has_opted_in_for_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has placed an order with ID {string}")
+public void the_customer_has_placed_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status of {string} changes")
+public void the_order_status_of_changes(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should receive a notification regarding the update")
+public void the_customer_should_receive_a_notification_regarding_the_update() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User does not receive notifications when there are no orders(Order Status Notifications)  Time elapsed: 1.37 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has opted in for notifications")
+public void the_customer_has_opted_in_for_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has no orders")
+public void the_customer_has_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should not receive any notifications")
+public void the_customer_should_not_receive_any_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User is prompted to update notification preferences when not set(Order Status Notifications)  Time elapsed: 1.321 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has placed an order with ID "TR10001"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has placed an order with ID {string}")
+public void the_customer_has_placed_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has not set notification preferences")
+public void the_customer_has_not_set_notification_preferences() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status of {string} changes")
+public void the_order_status_of_changes(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be prompted to update their notification preferences")
+public void the_customer_should_be_prompted_to_update_their_notification_preferences() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives email update on order status change(Email Notifications for Order Status Updates)  Time elapsed: 1.451 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is opted-in to receive emails' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer is opted-in to receive emails")
+public void the_customer_is_opted_in_to_receive_emails() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's email address is valid")
+public void the_customer_s_email_address_is_valid() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should receive an email update")
+public void the_customer_should_receive_an_email_update() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User does not receive email after unsubscribing(Email Notifications for Order Status Updates)  Time elapsed: 1.223 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has unsubscribed from email notifications' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has unsubscribed from email notifications")
+public void the_customer_has_unsubscribed_from_email_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("no email is sent")
+public void no_email_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Email service is down during order status update(Email Notifications for Order Status Updates)  Time elapsed: 1.419 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is opted-in to receive emails' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer is opted-in to receive emails")
+public void the_customer_is_opted_in_to_receive_emails() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's email address is valid")
+public void the_customer_s_email_address_is_valid() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the email service is down")
+public void the_email_service_is_down() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should not receive the notification")
+public void the_customer_should_not_receive_the_notification() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("an error should be logged")
+public void an_error_should_be_logged() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives an email notification after placing an order successfully(Email Notifications for Order Confirmations)  Time elapsed: 1.359 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order confirmation email is sent")
+public void the_order_confirmation_email_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Error when attempting to send an order confirmation email to an invalid email address(Email Notifications for Order Confirmations)  Time elapsed: 1.438 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's email address is invalid")
+public void the_customer_s_email_address_is_invalid() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order confirmation is attempted to be sent")
+public void the_order_confirmation_is_attempted_to_be_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Notification issues due to email server being down(Email Notifications for Order Confirmations)  Time elapsed: 1.536 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the email server is down")
+public void the_email_server_is_down() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives promotional email after opting in(Promotional Email Subscription)  Time elapsed: 1.606 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:4)
+
+User does not receive promotional email after opting out(Promotional Email Subscription)  Time elapsed: 1.512 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:10)
+
+Error logged due to delivery failure for invalid email(Promotional Email Subscription)  Time elapsed: 1.446 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "invalid_email" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-092.feature:16)
+
+
+Results :
+
+Tests in error: 
+  Customer receives notification about order status change(Order Notification): Unknown entity type: order
+  Notification service is down(Order Notification): Unknown entity type: order
+  User has opted out of order notifications(Order Notification): Unknown entity type: order
+  Admin receives notifications for system events(Admin Notification of System Events): The step 'system events occur that require admin attention' and 2 other step(s) are undefined.(..)
+  Admin misses critical order event alerts due to notification failure(Admin Notification of System Events): The step 'there is a failure in the notification system' and 2 other step(s) are undefined.(..)
+  Admin is overloaded with notifications(Admin Notification of System Events): The step 'the admin's notification threshold is exceeded' and 2 other step(s) are undefined.(..)
+  User receives notification when order status changes(Order Status Notifications): The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.(..)
+  User does not receive notifications when there are no orders(Order Status Notifications): The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.(..)
+  User is prompted to update notification preferences when not set(Order Status Notifications): The step 'the customer has placed an order with ID "TR10001"' and 3 other step(s) are undefined.(..)
+  User receives email update on order status change(Email Notifications for Order Status Updates): The step 'the customer is opted-in to receive emails' and 3 other step(s) are undefined.(..)
+  User does not receive email after unsubscribing(Email Notifications for Order Status Updates): The step 'the customer has unsubscribed from email notifications' and 2 other step(s) are undefined.(..)
+  Email service is down during order status update(Email Notifications for Order Status Updates): The step 'the customer is opted-in to receive emails' and 5 other step(s) are undefined.(..)
+  User receives an email notification after placing an order successfully(Email Notifications for Order Confirmations): The step 'a customer is logged in' and 1 other step(s) are undefined.(..)
+  Error when attempting to send an order confirmation email to an invalid email address(Email Notifications for Order Confirmations): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Notification issues due to email server being down(Email Notifications for Order Confirmations): The step 'a customer is logged in' and 1 other step(s) are undefined.(..)
+  User receives promotional email after opting in(Promotional Email Subscription): Unknown entity type: user
+  User does not receive promotional email after opting out(Promotional Email Subscription): Unknown entity type: user
+  Error logged due to delivery failure for invalid email(Promotional Email Subscription): Unknown entity type: user
+
+Tests run: 18, Failures: 0, Errors: 18, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  39.831 s
+[[1;34mINFO[m] Finished at: 2026-07-15T08:09:07Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

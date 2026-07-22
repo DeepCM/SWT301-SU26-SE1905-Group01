@@ -1,0 +1,349 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 4 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 4 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 3 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Successful payment submission                                                  [90m# src/test/resources/features/US-013.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                        [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mThen [0m[36mthe transaction for "order" with ID "TR10001" should be "successful"[0m
+  [36mAnd [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"orderDetails"[0m[36m page[0m                       [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Order placed successfully."[0m                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Invalid payment details                                                        [90m# src/test/resources/features/US-013.feature:11[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                        [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mAnd [0m[36mthe customer enters invalid credit card information[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Please correct your payment details."[0m      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Payment processing timeout                                                           [90m# src/test/resources/features/US-013.feature:18[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe customer submits payment of 125999.00 for "order" with ID "TR10001"[0m
+  [36mAnd [0m[36ma timeout occurs during payment processing[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Payment processing timed out. Please try again."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin views payment transaction history   [90m# src/test/resources/features/US-014.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin views the transaction history[0m
+  [36mThen [0m[36mall transactions should be displayed clearly[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: No payment transactions available                              [90m# src/test/resources/features/US-014.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthere are no transactions in the database[0m
+  [36mWhen [0m[36mthe admin checks the history[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"No transactions available"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Transaction retrieval fails                                                                             [90m# src/test/resources/features/US-014.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33ma retrieval error occurs[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error retrieving transactions, please reload or check the database"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: View transaction history successfully                               [90m# src/test/resources/features/US-046.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has made at least one transaction[0m
+  [36mWhen [0m[36mthe customer accesses their transaction history[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"transactionHistory.jsp"[0m[36m page[0m [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display a list of the customer's transactions[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: No transactions found                                               [90m# src/test/resources/features/US-046.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has not made any transactions[0m
+  [36mWhen [0m[36mthe customer accesses their transaction history[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"transactionHistory.jsp"[0m[36m page[0m [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"No transaction history found."[0m   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Access transaction history without being logged in                                  [90m# src/test/resources/features/US-046.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                                         [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer accesses their transaction history[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"login.jsp"[0m[36m page[0m                              [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Please log in to view your transaction history."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 9, Failures: 0, Errors: 9, Skipped: 0, Time elapsed: 14.086 sec <<< FAILURE!
+Successful payment submission(Transaction Management #1)  Time elapsed: 1.857 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Invalid payment details(Transaction Management #1)  Time elapsed: 1.403 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer enters invalid credit card information")
+public void the_customer_enters_invalid_credit_card_information() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment processing timeout(Transaction Management #1)  Time elapsed: 1.49 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a timeout occurs during payment processing")
+public void a_timeout_occurs_during_payment_processing() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin views payment transaction history(Transaction Management #2)  Time elapsed: 1.44 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin views the transaction history' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin views the transaction history")
+public void the_admin_views_the_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("all transactions should be displayed clearly")
+public void all_transactions_should_be_displayed_clearly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No payment transactions available(Transaction Management #2)  Time elapsed: 1.327 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are no transactions in the database' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are no transactions in the database")
+public void there_are_no_transactions_in_the_database() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin checks the history")
+public void the_admin_checks_the_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Transaction retrieval fails(Transaction Management #2)  Time elapsed: 1.314 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a retrieval error occurs' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("a retrieval error occurs")
+public void a_retrieval_error_occurs() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View transaction history successfully(Transaction History Management)  Time elapsed: 1.479 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has made at least one transaction' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has made at least one transaction")
+public void the_customer_has_made_at_least_one_transaction() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses their transaction history")
+public void the_customer_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the system should display a list of the customer's transactions")
+public void the_system_should_display_a_list_of_the_customer_s_transactions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No transactions found(Transaction History Management)  Time elapsed: 1.479 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has not made any transactions' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has not made any transactions")
+public void the_customer_has_not_made_any_transactions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses their transaction history")
+public void the_customer_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Access transaction history without being logged in(Transaction History Management)  Time elapsed: 1.28 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses their transaction history' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer accesses their transaction history")
+public void the_customer_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Successful payment submission(Transaction Management #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Invalid payment details(Transaction Management #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Payment processing timeout(Transaction Management #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Admin views payment transaction history(Transaction Management #2): The step 'the admin views the transaction history' and 1 other step(s) are undefined.(..)
+  No payment transactions available(Transaction Management #2): The step 'there are no transactions in the database' and 1 other step(s) are undefined.(..)
+  Transaction retrieval fails(Transaction Management #2): The step 'a retrieval error occurs' is undefined.(..)
+  View transaction history successfully(Transaction History Management): The step 'the customer has made at least one transaction' and 2 other step(s) are undefined.(..)
+  No transactions found(Transaction History Management): The step 'the customer has not made any transactions' and 1 other step(s) are undefined.(..)
+  Access transaction history without being logged in(Transaction History Management): The step 'the customer accesses their transaction history' is undefined.(..)
+
+Tests run: 9, Failures: 0, Errors: 9, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  25.013 s
+[[1;34mINFO[m] Finished at: 2026-07-15T08:05:53Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

@@ -1,0 +1,33 @@
+# Prisma Flow - LLM for Acceptance
+Test Automation (BDD/Gherkin)
+** Thành viên :** Nguyễn Hoàng Gia Thanh
+** Ngày thực hiện: ** 2026-06-03
+
+[Records từ database searching (N = 384)] ← Tổng từ search-log.md
+
+↓
+
+[Sau khi xóa duplicate (N = 374)] ← = dòng trong 01_all_records.csv
+
+↓
+
+┌───────────────────────────────┐
+│ Screened title + abstract (N = 374) │
+│ └─ Excluded (N = 330): EC-0=239, EC-D=27,│
+│    EC-S=11, IC-Y(before 2020)=53 │
+└───────────────────────────────┘
+
+↓
+
+44 papers pass ← = INCLUDE + Unsure trong 02
+
+↓
+
+┌───────────────────────────────┐
+│ Full-text assessed (N = 44) │
+│ └─ Excluded (N = 39): EC-A=39│
+└───────────────────────────────┘
+
+↓
+
+[Final included (N = 5)] ← = Include trong 03_final_included.csv

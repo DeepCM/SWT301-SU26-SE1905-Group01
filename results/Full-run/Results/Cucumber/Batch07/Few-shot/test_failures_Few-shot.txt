@@ -1,0 +1,1380 @@
+Complete purchase with valid payment details(Order Checkout #1)  Time elapsed: 1.718 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment fails due to incorrect card information(Order Checkout #1)  Time elapsed: 1.367 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Transaction exceeds available credit limit(Order Checkout #1)  Time elapsed: 1.406 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history successfully(Order History #1)  Time elapsed: 1.344 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer requests their order history' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer requests their order history")
+public void the_customer_requests_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No past orders(Order History #1)  Time elapsed: 1.485 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no past orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no past orders")
+public void the_customer_has_no_past_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer requests their order history")
+public void the_customer_requests_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Database error while fetching order details(Order History #1)  Time elapsed: 1.326 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a database error occurs while fetching the order details' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("a database error occurs while fetching the order details")
+public void a_database_error_occurs_while_fetching_the_order_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer requests their order history")
+public void the_customer_requests_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order statuses successfully(Order Status Retrieval)  Time elapsed: 1.334 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has legitimate orders' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has legitimate orders")
+public void the_customer_has_legitimate_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer requests to view order statuses")
+public void the_customer_requests_to_view_order_statuses() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the current status of each order")
+public void the_customer_should_see_the_current_status_of_each_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No orders to view(Order Status Retrieval)  Time elapsed: 1.397 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no orders to view' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no orders to view")
+public void the_customer_has_no_orders_to_view() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses order history")
+public void the_customer_accesses_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Server error while retrieving order statuses(Order Status Retrieval)  Time elapsed: 1.369 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has legitimate orders' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has legitimate orders")
+public void the_customer_has_legitimate_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a server error occurs while retrieving order statuses")
+public void a_server_error_occurs_while_retrieving_order_statuses() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Accessing order history with available orders(Order History Access for Admin)  Time elapsed: 1.227 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin accesses the order history' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin accesses the order history")
+public void the_admin_accesses_the_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("all customers' orders should show with their details")
+public void all_customers_orders_should_show_with_their_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Accessing order history with no orders available(Order History Access for Admin)  Time elapsed: 1.267 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are zero orders in the system' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are zero orders in the system")
+public void there_are_zero_orders_in_the_system() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin accesses the order history")
+public void the_admin_accesses_the_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Accessing order history with a database connection error(Order History Access for Admin)  Time elapsed: 1.342 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a database connection error occurs' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("a database connection error occurs")
+public void a_database_connection_error_occurs() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin accesses the order history")
+public void the_admin_accesses_the_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful order placement with items in cart(Order Checkout #2)  Time elapsed: 1.344 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment failure due to invalid payment details(Order Checkout #2)  Time elapsed: 1.432 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to checkout with an empty cart(Order Checkout #2)  Time elapsed: 1.39 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart is empty' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart is empty")
+public void the_customer_s_cart_is_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to checkout")
+public void the_customer_attempts_to_checkout() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history as a registered user(Order History #2)  Time elapsed: 1.417 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer navigates to the orderDetails page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer navigates to the orderDetails page")
+public void the_customer_navigates_to_the_order_details_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see a list of their previous orders")
+public void the_customer_should_see_a_list_of_their_previous_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No order history available(Order History #2)  Time elapsed: 1.5 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has not placed any orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has not placed any orders")
+public void the_customer_has_not_placed_any_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer navigates to the orderDetails page")
+public void the_customer_navigates_to_the_order_details_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Session expiration while viewing order history(Order History #2)  Time elapsed: 1.228 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer refreshes the orderDetails page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer refreshes the orderDetails page")
+public void the_customer_refreshes_the_order_details_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be redirected to the login page")
+public void the_customer_should_be_redirected_to_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View all shipped orders as an admin(View Shipped Orders)  Time elapsed: 1.378 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the shipped orders page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the shipped orders page")
+public void i_am_on_the_shipped_orders_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I request to view the list")
+public void i_request_to_view_the_list() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see all shipped orders")
+public void i_should_see_all_shipped_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No shipped orders available(View Shipped Orders)  Time elapsed: 1.422 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are no shipped orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are no shipped orders")
+public void there_are_no_shipped_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I refresh the content")
+public void i_refresh_the_content() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No matching orders after applying filters(View Shipped Orders)  Time elapsed: 1.461 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the shipped orders page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the shipped orders page")
+public void i_am_on_the_shipped_orders_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("I apply filters and there are no matching orders")
+public void i_apply_filters_and_there_are_no_matching_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Ship pending orders(Order Shipping #1)  Time elapsed: 1.604 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are pending orders' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are pending orders")
+public void there_are_pending_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin clicks {string}")
+public void the_admin_clicks(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the order status should update to shipped")
+public void the_order_status_should_update_to_shipped() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to ship already shipped order(Order Shipping #1)  Time elapsed: 1.373 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there is an order with ID "TR10001" that has been shipped' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there is an order with ID {string} that has been shipped")
+public void there_is_an_order_with_id_that_has_been_shipped(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin clicks {string} for order ID {string}")
+public void the_admin_clicks_for_order_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to ship an order with an invalid ID(Order Shipping #1)  Time elapsed: 1.318 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to ship an order with ID "INVALID_ID"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin attempts to ship an order with ID {string}")
+public void the_admin_attempts_to_ship_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin clicks {string} for order ID {string}")
+public void the_admin_clicks_for_order_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Reordering items from past order(Reorder Past Items)  Time elapsed: 1.341 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has a past order' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has a past order")
+public void the_customer_has_a_past_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer clicks {string}")
+public void the_customer_clicks(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's {string} should contain {int} unit\\(s) of {string}")
+public void the_customer_s_should_contain_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempting to reorder with no items in order history(Reorder Past Items)  Time elapsed: 1.34 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has an order history but no items' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has an order history but no items")
+public void the_customer_has_an_order_history_but_no_items() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to reorder")
+public void the_customer_tries_to_reorder() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Attempting to reorder items from a canceled order(Reorder Past Items)  Time elapsed: 1.581 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has a past order that has been canceled' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has a past order that has been canceled")
+public void the_customer_has_a_past_order_that_has_been_canceled() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to reorder items from the canceled order")
+public void the_customer_tries_to_reorder_items_from_the_canceled_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful order placement with valid payment information(Order Placement #1)  Time elapsed: 1.319 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Order placement with invalid payment information(Order Placement #1)  Time elapsed: 1.34 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Order placement with out of stock product(Order Placement #1)  Time elapsed: 1.417 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit(s) of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with existing orders(Order History #3)  Time elapsed: 1.377 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has an order with ID "TR10001"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has an order with ID {string}")
+public void the_customer_has_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses their order history")
+public void the_customer_accesses_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with no previous orders(Order History #3)  Time elapsed: 1.518 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no orders")
+public void the_customer_has_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses their order history")
+public void the_customer_accesses_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Access order history without authentication(Order History #3)  Time elapsed: 1.525 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses their order history' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer accesses their order history")
+public void the_customer_accesses_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Mark an order as shipped successfully(Order Shipping #2)  Time elapsed: 1.462 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an "order" with ID "TR10001" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an {string} with ID {string} exists")
+public void an_with_id_exists(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin marks the {string} with ID {string} as {string}")
+public void the_admin_marks_the_with_id_as(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the {string} with ID {string} should have status {string}")
+public void the_with_id_should_have_status(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to ship a non-existent order(Order Shipping #2)  Time elapsed: 1.412 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an "order" with ID "TR99999" does not exist' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an {string} with ID {string} does not exist")
+public void an_with_id_does_not_exist(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin marks the {string} with ID {string} as {string}")
+public void the_admin_marks_the_with_id_as(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to ship an already shipped order(Order Shipping #2)  Time elapsed: 1.247 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an "order" with ID "TR10001" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an {string} with ID {string} exists")
+public void an_with_id_exists(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has status {string}")
+public void the_with_id_has_status(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin marks the {string} with ID {string} as {string}")
+public void the_admin_marks_the_with_id_as(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Place an order with items in the cart(Order Placement #2)  Time elapsed: 1.406 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment fails when placing an order(Order Placement #2)  Time elapsed: 1.35 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to place an order with an empty cart(Order Placement #2)  Time elapsed: 1.324 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart is empty' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart is empty")
+public void the_customer_s_cart_is_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to place an order")
+public void the_customer_attempts_to_place_an_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with previous orders(Order History #4)  Time elapsed: 1.385 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has previous orders' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has previous orders")
+public void the_customer_has_previous_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer navigates to order history")
+public void the_customer_navigates_to_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see a list of their past orders")
+public void the_customer_should_see_a_list_of_their_past_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with no previous orders(Order History #4)  Time elapsed: 1.334 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no previous orders' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no previous orders")
+public void the_customer_has_no_previous_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer checks their order history")
+public void the_customer_checks_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be informed that they have not placed any orders")
+public void the_customer_should_be_informed_that_they_have_not_placed_any_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history during network disruption(Order History #4)  Time elapsed: 1.369 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there is a network disruption' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there is a network disruption")
+public void there_is_a_network_disruption() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to access their order history")
+public void the_customer_tries_to_access_their_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see an error message indicating the inability to fetch data")
+public void the_customer_should_see_an_error_message_indicating_the_inability_to_fetch_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin views all current orders(View Orders Overview)  Time elapsed: 1.356 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are orders")
+public void there_are_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views the orders overview")
+public void the_admin_views_the_orders_overview() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin views orders when no orders are placed(View Orders Overview)  Time elapsed: 1.255 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'no orders are placed' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("no orders are placed")
+public void no_orders_are_placed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views the orders overview")
+public void the_admin_views_the_orders_overview() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to retrieve orders with a database issue(View Orders Overview)  Time elapsed: 1.281 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a database issue' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a database issue")
+public void a_database_issue() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin attempts to retrieve orders")
+public void the_admin_attempts_to_retrieve_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully update the shipping status of an order(Update Shipping Status of Orders)  Time elapsed: 1.381 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-063.feature:5)
+
+Attempt to update a non-existent order ID(Update Shipping Status of Orders)  Time elapsed: 1.277 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-063.feature:5)
+
+Attempt to update the shipping status of an already shipped order(Update Shipping Status of Orders)  Time elapsed: 1.43 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: order
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "order" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-063.feature:5)
+
+Successfully placing an order(Order Placement #3)  Time elapsed: 1.38 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment method is invalid(Order Placement #3)  Time elapsed: 1.439 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to place an order with an empty cart(Order Placement #3)  Time elapsed: 1.432 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart is empty' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart is empty")
+public void the_customer_s_cart_is_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits the order")
+public void the_customer_submits_the_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View past orders as a logged-in user(Order History #5)  Time elapsed: 1.295 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses order history' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer accesses order history")
+public void the_customer_accesses_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("past orders are displayed")
+public void past_orders_are_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No orders available for the logged-in user(Order History #5)  Time elapsed: 1.352 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no orders")
+public void the_customer_has_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses order history")
+public void the_customer_accesses_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Access order history while logged out(Order History #5)  Time elapsed: 1.377 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer requests order history' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer requests order history")
+public void the_customer_requests_order_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Admin ships a valid order(Order Shipping #3)  Time elapsed: 1.377 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the order with ID "TR10001" exists' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the order with ID {string} exists")
+public void the_order_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the order with ID {string} has {string} of {int}")
+public void the_order_with_id_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin ships the order with ID {string}")
+public void the_admin_ships_the_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Admin tries to ship an already shipped order(Order Shipping #3)  Time elapsed: 1.465 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the order with ID "TR10001" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the order with ID {string} exists")
+public void the_order_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the order with ID {string} has {string} of {int}")
+public void the_order_with_id_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin tries to ship the order with ID {string}")
+public void the_admin_tries_to_ship_the_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Admin is logged out and tries to ship orders(Order Shipping #3)  Time elapsed: 1.372 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to ship the order with ID "TR10001"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to ship the order with ID {string}")
+public void the_admin_tries_to_ship_the_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful order placement(Order Placement #4)  Time elapsed: 1.484 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Order placement with invalid payment details(Order Placement #4)  Time elapsed: 1.405 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's cart contains {int} unit\\(s) of {string}")
+public void the_customer_s_cart_contains_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Order placement with an empty cart(Order Placement #4)  Time elapsed: 1.37 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's cart is empty")
+public void the_customer_s_cart_is_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with prior orders(Order History #6)  Time elapsed: 1.321 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has orders")
+public void the_customer_has_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer navigates to orderDetails")
+public void the_customer_navigates_to_order_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history with no prior orders(Order History #6)  Time elapsed: 1.248 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has no orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has no orders")
+public void the_customer_has_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer navigates to orderDetails")
+public void the_customer_navigates_to_order_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View order history exceeding available orders(Order History #6)  Time elapsed: 1.33 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has orders")
+public void the_customer_has_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to view more orders than available")
+public void the_customer_attempts_to_view_more_orders_than_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully canceling an order(Order Cancellation)  Time elapsed: 1.339 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer cancels the {string} with ID {string}")
+public void the_customer_cancels_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to cancel a shipped order(Order Cancellation)  Time elapsed: 1.557 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to cancel the {string} with ID {string}")
+public void the_customer_attempts_to_cancel_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to cancel a non-existent order(Order Cancellation)  Time elapsed: 1.378 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to cancel the {string} with ID {string}")
+public void the_customer_attempts_to_cancel_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives order confirmation after successful payment(Order Confirmation)  Time elapsed: 1.511 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User is informed of failed transaction due to insufficient payment authorization(Order Confirmation)  Time elapsed: 1.499 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User tries to place an order for an out-of-stock product(Order Confirmation)  Time elapsed: 1.418 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} unit of {string}")
+public void the_customer_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} does not exist")
+public void the_with_id_does_not_exist(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User views their past orders successfully(View Past Orders)  Time elapsed: 1.749 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: orders
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "orders" with ID "TR10001" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-100.feature:5)
+
+User receives a message indicating no orders exist(View Past Orders)  Time elapsed: 1.337 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: orders
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "orders" with ID "TR10001" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-100.feature:12)
+
+User accesses the order history with an expired session(View Past Orders)  Time elapsed: 1.335 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer navigates to the order details page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer navigates to the order details page")
+public void the_customer_navigates_to_the_order_details_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Complete purchase with valid payment details(Order Checkout #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Payment fails due to incorrect card information(Order Checkout #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Transaction exceeds available credit limit(Order Checkout #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  View order history successfully(Order History #1): The step 'the customer requests their order history' is undefined.(..)
+  No past orders(Order History #1): The step 'the customer has no past orders' and 1 other step(s) are undefined.(..)
+  Database error while fetching order details(Order History #1): The step 'a database error occurs while fetching the order details' and 1 other step(s) are undefined.(..)
+  View order statuses successfully(Order Status Retrieval): The step 'the customer has legitimate orders' and 2 other step(s) are undefined.(..)
+  No orders to view(Order Status Retrieval): The step 'the customer has no orders to view' and 2 other step(s) are undefined.(..)
+  Server error while retrieving order statuses(Order Status Retrieval): The step 'the customer has legitimate orders' and 2 other step(s) are undefined.(..)
+  Accessing order history with available orders(Order History Access for Admin): The step 'the admin accesses the order history' and 1 other step(s) are undefined.(..)
+  Accessing order history with no orders available(Order History Access for Admin): The step 'there are zero orders in the system' and 1 other step(s) are undefined.(..)
+  Accessing order history with a database connection error(Order History Access for Admin): The step 'a database connection error occurs' and 1 other step(s) are undefined.(..)
+  Successful order placement with items in cart(Order Checkout #2): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Payment failure due to invalid payment details(Order Checkout #2): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempt to checkout with an empty cart(Order Checkout #2): The step 'the customer's cart is empty' and 1 other step(s) are undefined.(..)
+  View order history as a registered user(Order History #2): The step 'the customer navigates to the orderDetails page' and 1 other step(s) are undefined.(..)
+  No order history available(Order History #2): The step 'the customer has not placed any orders' and 1 other step(s) are undefined.(..)
+  Session expiration while viewing order history(Order History #2): The step 'the customer refreshes the orderDetails page' and 1 other step(s) are undefined.(..)
+  View all shipped orders as an admin(View Shipped Orders): The step 'I am on the shipped orders page' and 2 other step(s) are undefined.(..)
+  No shipped orders available(View Shipped Orders): The step 'there are no shipped orders' and 1 other step(s) are undefined.(..)
+  No matching orders after applying filters(View Shipped Orders): The step 'I am on the shipped orders page' and 1 other step(s) are undefined.(..)
+  Ship pending orders(Order Shipping #1): The step 'there are pending orders' and 2 other step(s) are undefined.(..)
+  Attempt to ship already shipped order(Order Shipping #1): The step 'there is an order with ID "TR10001" that has been shipped' and 1 other step(s) are undefined.(..)
+  Attempt to ship an order with an invalid ID(Order Shipping #1): The step 'the admin attempts to ship an order with ID "INVALID_ID"' and 1 other step(s) are undefined.(..)
+  Happy Path - Reordering items from past order(Reorder Past Items): The step 'the customer has a past order' and 2 other step(s) are undefined.(..)
+  Negative Path - Attempting to reorder with no items in order history(Reorder Past Items): The step 'the customer has an order history but no items' and 1 other step(s) are undefined.(..)
+  Boundary Case - Attempting to reorder items from a canceled order(Reorder Past Items): The step 'the customer has a past order that has been canceled' and 1 other step(s) are undefined.(..)
+  Successful order placement with valid payment information(Order Placement #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Order placement with invalid payment information(Order Placement #1): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Order placement with out of stock product(Order Placement #1): The step 'the customer's cart contains 1 unit(s) of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.(..)
+  View order history with existing orders(Order History #3): The step 'the customer has an order with ID "TR10001"' and 1 other step(s) are undefined.(..)
+  View order history with no previous orders(Order History #3): The step 'the customer has no orders' and 1 other step(s) are undefined.(..)
+  Access order history without authentication(Order History #3): The step 'the customer accesses their order history' is undefined.(..)
+  Mark an order as shipped successfully(Order Shipping #2): The step 'an "order" with ID "TR10001" exists' and 2 other step(s) are undefined.(..)
+  Attempt to ship a non-existent order(Order Shipping #2): The step 'an "order" with ID "TR99999" does not exist' and 1 other step(s) are undefined.(..)
+  Attempt to ship an already shipped order(Order Shipping #2): The step 'an "order" with ID "TR10001" exists' and 2 other step(s) are undefined.(..)
+  Place an order with items in the cart(Order Placement #2): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Payment fails when placing an order(Order Placement #2): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempt to place an order with an empty cart(Order Placement #2): The step 'the customer's cart is empty' and 1 other step(s) are undefined.(..)
+  View order history with previous orders(Order History #4): The step 'the customer has previous orders' and 2 other step(s) are undefined.(..)
+  View order history with no previous orders(Order History #4): The step 'the customer has no previous orders' and 2 other step(s) are undefined.(..)
+  View order history during network disruption(Order History #4): The step 'there is a network disruption' and 2 other step(s) are undefined.(..)
+  Admin views all current orders(View Orders Overview): The step 'there are orders' and 1 other step(s) are undefined.(..)
+  Admin views orders when no orders are placed(View Orders Overview): The step 'no orders are placed' and 1 other step(s) are undefined.(..)
+  Admin attempts to retrieve orders with a database issue(View Orders Overview): The step 'a database issue' and 1 other step(s) are undefined.(..)
+  Successfully update the shipping status of an order(Update Shipping Status of Orders): Unknown entity type: order
+  Attempt to update a non-existent order ID(Update Shipping Status of Orders): Unknown entity type: order
+  Attempt to update the shipping status of an already shipped order(Update Shipping Status of Orders): Unknown entity type: order
+  Successfully placing an order(Order Placement #3): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Payment method is invalid(Order Placement #3): The step 'the customer's cart contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempting to place an order with an empty cart(Order Placement #3): The step 'the customer's cart is empty' and 1 other step(s) are undefined.(..)
+  View past orders as a logged-in user(Order History #5): The step 'the customer accesses order history' and 1 other step(s) are undefined.(..)
+  No orders available for the logged-in user(Order History #5): The step 'the customer has no orders' and 1 other step(s) are undefined.(..)
+  Access order history while logged out(Order History #5): The step 'the customer requests order history' is undefined.(..)
+  Happy Path - Admin ships a valid order(Order Shipping #3): The step 'the order with ID "TR10001" exists' and 4 other step(s) are undefined.(..)
+  Negative Path - Admin tries to ship an already shipped order(Order Shipping #3): The step 'the order with ID "TR10001" exists' and 2 other step(s) are undefined.(..)
+  Boundary Case - Admin is logged out and tries to ship orders(Order Shipping #3): The step 'the admin tries to ship the order with ID "TR10001"' is undefined.(..)
+  Successful order placement(Order Placement #4): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  Order placement with invalid payment details(Order Placement #4): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Order placement with an empty cart(Order Placement #4): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  View order history with prior orders(Order History #6): The step 'the customer has orders' and 1 other step(s) are undefined.(..)
+  View order history with no prior orders(Order History #6): The step 'the customer has no orders' and 1 other step(s) are undefined.(..)
+  View order history exceeding available orders(Order History #6): The step 'the customer has orders' and 1 other step(s) are undefined.(..)
+  Successfully canceling an order(Order Cancellation): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Attempting to cancel a shipped order(Order Cancellation): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Attempting to cancel a non-existent order(Order Cancellation): The step 'a customer is logged in' and 1 other step(s) are undefined.(..)
+  User receives order confirmation after successful payment(Order Confirmation): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  User is informed of failed transaction due to insufficient payment authorization(Order Confirmation): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  User tries to place an order for an out-of-stock product(Order Confirmation): The step 'the customer's cart contains 1 unit of "MOTOROLA G32 Mobile"' and 3 other step(s) are undefined.(..)
+  User views their past orders successfully(View Past Orders): Unknown entity type: orders
+  User receives a message indicating no orders exist(View Past Orders): Unknown entity type: orders
+  User accesses the order history with an expired session(View Past Orders): The step 'the customer navigates to the order details page' is undefined.(..)
+
+Tests run: 72, Failures: 0, Errors: 72, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:54 min
+[[1;34mINFO[m] Finished at: 2026-07-15T08:01:16Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

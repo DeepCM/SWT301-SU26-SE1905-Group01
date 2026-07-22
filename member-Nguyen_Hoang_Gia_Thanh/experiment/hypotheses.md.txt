@@ -1,0 +1,31 @@
+# Hypotheses - LLM-Based BDD Scenario Generation with Hallucination Mitigation
+
+## RQ1: Pipeline LLM đề xuất có đạt ngưỡng chất lượng semantic tối thiểu không?
+
+**H0:** Pipeline DeepSeek-R1 với hallucination mitigation KHÔNG đạt BERTScore F1 ≥ 0.80 so với BDD scenario tham chiếu của human expert
+
+**H1:** Pipeline DeepSeek-R1 với hallucination mitigation ĐẠT BERTScore F1 ≥ 0.80 so với BDD scenario tham chiếu của human expert
+
+**Statistical test dự kiến:** Wilcoxon signed-rank test (một mẫu, so median BERTScore F1 của n scenario với ngưỡng 0.80; output liên tục)
+
+---
+
+## RQ2: Pipeline đề xuất có đạt tỷ lệ syntactic correctness ở mức chấp nhận được không?
+
+**H0:** Tỷ lệ Gherkin scenario syntactically correct KHÔNG đạt ≥ 85%
+
+**H1:** Tỷ lệ Gherkin scenario syntactically correct ĐẠT ≥ 85%
+
+**Statistical test dự kiến:** Binomial exact test (output nhị phân: scenario correct/incorrect; so với ngưỡng tỷ lệ 0.85 định trước)
+
+---
+
+## RQ3: Pipeline đa mô hình có hallucination mitigation có vượt trội hơn baseline đơn mô hình không?
+
+**H0:** Pipeline DeepSeek-R1 với hallucination mitigation KHÔNG tạo ra BDD scenario có BERTScore F1 cao hơn có ý nghĩa thống kê so với GPT-4 zero-shot không có hallucination mitigation
+
+**H1:** Pipeline DeepSeek-R1 với hallucination mitigation tạo ra BDD scenario có BERTScore F1 CAO HƠN có ý nghĩa thống kê so với GPT-4 zero-shot không có hallucination mitigation
+
+**Statistical test dự kiến:** Mann-Whitney U test (so sánh phân phối BERTScore F1 của 2 hệ thống độc lập trên cùng tập input; output liên tục, 2 nhóm)
+
+---

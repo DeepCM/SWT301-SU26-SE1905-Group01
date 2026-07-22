@@ -1,0 +1,864 @@
+Successfully add a new product to the catalog(Product Management - Add New Products #1)  Time elapsed: 2.58 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with an existing product ID(Product Management - Add New Products #1)  Time elapsed: 1.509 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with missing required fields(Product Management - Add New Products #1)  Time elapsed: 1.331 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin updates existing product details successfully(Product Management - Update Product)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to have price of 130000.00' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have price of {double}")
+public void the_admin_updates_the_with_id_to_have_price_of(String string, String string2, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to update a non-existent product(Product Management - Update Product)  Time elapsed: 1.324 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999999" to have price of 130000.00' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have price of {double}")
+public void the_admin_updates_the_with_id_to_have_price_of(String string, String string2, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to update product price to a negative value(Product Management - Update Product)  Time elapsed: 1.281 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to have price of -500.00' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have price of {double}")
+public void the_admin_updates_the_with_id_to_have_price_of(String string, String string2, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product search by valid name(Product Search Functionality)  Time elapsed: 1.437 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a valid search term "APPLE iPhone 13 Pro"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer enters a valid search term {string}")
+public void the_customer_enters_a_valid_search_term(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they execute the search")
+public void they_execute_the_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant products should be displayed")
+public void the_relevant_products_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No search results found(Product Search Functionality)  Time elapsed: 1.482 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a search term "NonExistentProduct"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer enters a search term {string}")
+public void the_customer_enters_a_search_term(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they execute the search")
+public void they_execute_the_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Search input is empty(Product Search Functionality)  Time elapsed: 1.379 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer submits an empty search' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer submits an empty search")
+public void the_customer_submits_an_empty_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they attempt to look for results")
+public void they_attempt_to_look_for_results() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful order search(Admin Order Search)  Time elapsed: 1.37 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a customer name or order ID' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin inputs a customer name or order ID")
+public void the_admin_inputs_a_customer_name_or_order_id() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin searches for orders")
+public void the_admin_searches_for_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant orders should be displayed")
+public void the_relevant_orders_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No orders found(Admin Order Search)  Time elapsed: 1.322 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a search query that returns no orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin inputs a search query that returns no orders")
+public void the_admin_inputs_a_search_query_that_returns_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin searches for orders")
+public void the_admin_searches_for_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Insufficient permissions(Admin Order Search)  Time elapsed: 1.341 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to search orders without proper permissions' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the admin attempts to search orders without proper permissions")
+public void the_admin_attempts_to_search_orders_without_proper_permissions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin searches for orders")
+public void the_admin_searches_for_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully add a new product(Product Management - Add New Products #2)  Time elapsed: 1.385 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I fill in valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_fill_in_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see a success message confirming the addition")
+public void i_should_see_a_success_message_confirming_the_addition() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with an existing product ID(Product Management - Add New Products #2)  Time elapsed: 1.482 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I fill in product details with existing ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_fill_in_product_details_with_existing_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message regarding duplicate product ID")
+public void i_should_see_an_error_message_regarding_duplicate_product_id() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with missing required fields(Product Management - Add New Products #2)  Time elapsed: 1.421 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I submit the form with missing required fields")
+public void i_submit_the_form_with_missing_required_fields() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see a message prompting to fill them in")
+public void i_should_see_a_message_prompting_to_fill_them_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully updating product details(Update Product Details #1)  Time elapsed: 1.386 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the update product page' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the update product page")
+public void i_am_on_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_enter_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I submit the update form")
+public void i_submit_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see a success message indicating that the update was successful")
+public void i_should_see_a_success_message_indicating_that_the_update_was_successful() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to update a non-existent product(Update Product Details #1)  Time elapsed: 1.534 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the update product page' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the update product page")
+public void i_am_on_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_enter_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I submit the update form")
+public void i_submit_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message stating {string}")
+public void i_should_see_an_error_message_stating(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Submitting with an invalid price format(Update Product Details #1)  Time elapsed: 1.61 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the update product page' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the update product page")
+public void i_am_on_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_enter_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I submit the update form")
+public void i_submit_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error indicating that the price must be greater than zero")
+public void i_should_see_an_error_indicating_that_the_price_must_be_greater_than_zero() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully add a new product(Product Management - Add New Products #3)  Time elapsed: 1.363 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with an existing ID(Product Management - Add New Products #3)  Time elapsed: 1.483 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with empty required fields(Product Management - Add New Products #3)  Time elapsed: 1.533 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to null")
+public void the_admin_sets_the_of_with_id_to_null(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product search with valid term(Product Search)  Time elapsed: 1.46 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter a valid search term {string}")
+public void i_enter_a_valid_search_term(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see a list of matching products")
+public void i_should_see_a_list_of_matching_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No products match the search term(Product Search)  Time elapsed: 1.362 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter a search term {string}")
+public void i_enter_a_search_term(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see the message {string}")
+public void i_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to search with an empty string(Product Search)  Time elapsed: 1.523 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I enter a search term {string}")
+public void i_enter_a_search_term(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see the message {string}")
+public void i_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully add a product(Product Management - Add Product)  Time elapsed: 1.497 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Fail to add a product due to existing product ID(Product Management - Add Product)  Time elapsed: 1.414 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Fail to add a product due to missing required fields(Product Management - Add Product)  Time elapsed: 1.317 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully update product details(Update Product Details #2)  Time elapsed: 1.442 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'valid updated product details for product with ID "P20230423082243"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("valid updated product details for product with ID {string}")
+public void valid_updated_product_details_for_product_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should receive a success notification")
+public void the_admin_should_receive_a_success_notification() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update a non-existent product(Update Product Details #2)  Time elapsed: 1.481 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to update the "product" with ID "P999999999"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin tries to update the {string} with ID {string}")
+public void the_admin_tries_to_update_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should see an error indicating the product is not found")
+public void the_admin_should_see_an_error_indicating_the_product_is_not_found() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update with invalid data(Update Product Details #2)  Time elapsed: 1.313 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'invalid price format for product with ID "P20230423082243"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("invalid price format for product with ID {string}")
+public void invalid_price_format_for_product_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin attempts to update the {string} with ID {string}")
+public void the_admin_attempts_to_update_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should see an input validation error")
+public void the_admin_should_see_an_input_validation_error() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a non-existent product(Product Removal by Admin)  Time elapsed: 1.364 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to remove the "product" with ID "P999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to remove the {string} with ID {string}")
+public void the_admin_tries_to_remove_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product without being logged in(Product Removal by Admin)  Time elapsed: 1.335 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to remove the "product" with ID "P20230423084143"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin attempts to remove the {string} with ID {string}")
+public void the_admin_attempts_to_remove_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest views available products(Product Viewing)  Time elapsed: 1.359 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'products are available' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("products are available")
+public void products_are_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest browses or searches")
+public void the_guest_browses_or_searches() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the products are displayed")
+public void the_products_are_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest searches for a non-existent product(Product Viewing)  Time elapsed: 1.5 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'products are available' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("products are available")
+public void products_are_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest searches for a non-existent product")
+public void the_guest_searches_for_a_non_existent_product() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("a no results message displays")
+public void a_no_results_message_displays() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest applies a filter with no matching results(Product Viewing)  Time elapsed: 1.469 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'products are available' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("products are available")
+public void products_are_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest applies a filter that results in no products")
+public void the_guest_applies_a_filter_that_results_in_no_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the system should indicate no products match the criteria")
+public void the_system_should_indicate_no_products_match_the_criteria() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds a product successfully(Product Management - Adding New Products)  Time elapsed: 1.298 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("an admin with valid product details exists")
+public void an_admin_with_valid_product_details_exists() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin adds a product with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void the_admin_adds_a_product_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the product with ID {string} should exist")
+public void the_product_with_id_should_exist(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with an existing PID(Product Management - Adding New Products)  Time elapsed: 1.266 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a product with ID {string} exists")
+public void a_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin adds a product with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void the_admin_adds_a_product_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin submits a product with negative pricing(Product Management - Adding New Products)  Time elapsed: 1.419 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin adds a product with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void the_admin_adds_a_product_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds valid product details(Product Management - Validate Product Details Before Addition)  Time elapsed: 1.297 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("an admin enters valid product details")
+public void an_admin_enters_valid_product_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they submit")
+public void they_submit() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the product with ID {string} should exist")
+public void the_product_with_id_should_exist(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin leaves required fields blank(Product Management - Validate Product Details Before Addition)  Time elapsed: 1.279 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("an admin enters blank required fields")
+public void an_admin_enters_blank_required_fields() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they submit")
+public void they_submit() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin enters invalid product price(Product Management - Validate Product Details Before Addition)  Time elapsed: 1.542 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("an admin enters a price below zero during product addition")
+public void an_admin_enters_a_price_below_zero_during_product_addition() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they submit")
+public void they_submit() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully delete an available product(Product Deletion by Admin)  Time elapsed: 1.322 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to delete a product that is part of an open order(Product Deletion by Admin)  Time elapsed: 1.533 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("an order with ID {string} contains the {string} with ID {string}")
+public void an_order_with_id_contains_the_with_id(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to delete a product that does not exist(Product Deletion by Admin)  Time elapsed: 1.681 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an admin is logged in' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("an admin is logged in")
+public void an_admin_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Successfully add a new product to the catalog(Product Management - Add New Products #1): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Attempt to add a product with an existing product ID(Product Management - Add New Products #1): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Attempt to add a product with missing required fields(Product Management - Add New Products #1): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Admin updates existing product details successfully(Product Management - Update Product): The step 'the admin updates the "product" with ID "P20230423082243" to have price of 130000.00' is undefined.(..)
+  Admin attempts to update a non-existent product(Product Management - Update Product): The step 'the admin updates the "product" with ID "P999999999" to have price of 130000.00' is undefined.(..)
+  Admin attempts to update product price to a negative value(Product Management - Update Product): The step 'the admin updates the "product" with ID "P20230423082243" to have price of -500.00' is undefined.(..)
+  Successful product search by valid name(Product Search Functionality): The step 'the customer enters a valid search term "APPLE iPhone 13 Pro"' and 2 other step(s) are undefined.(..)
+  No search results found(Product Search Functionality): The step 'the customer enters a search term "NonExistentProduct"' and 1 other step(s) are undefined.(..)
+  Search input is empty(Product Search Functionality): The step 'the customer submits an empty search' and 1 other step(s) are undefined.(..)
+  Successful order search(Admin Order Search): The step 'the admin inputs a customer name or order ID' and 2 other step(s) are undefined.(..)
+  No orders found(Admin Order Search): The step 'the admin inputs a search query that returns no orders' and 1 other step(s) are undefined.(..)
+  Insufficient permissions(Admin Order Search): The step 'the admin attempts to search orders without proper permissions' and 1 other step(s) are undefined.(..)
+  Successfully add a new product(Product Management - Add New Products #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Attempt to add a product with an existing product ID(Product Management - Add New Products #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Attempt to add a product with missing required fields(Product Management - Add New Products #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Successfully updating product details(Update Product Details #1): The step 'I am on the update product page' and 3 other step(s) are undefined.(..)
+  Attempting to update a non-existent product(Update Product Details #1): The step 'I am on the update product page' and 3 other step(s) are undefined.(..)
+  Submitting with an invalid price format(Update Product Details #1): The step 'I am on the update product page' and 3 other step(s) are undefined.(..)
+  Successfully add a new product(Product Management - Add New Products #3): The step 'the admin creates a "product" with ID "P20230423099999"' and 5 other step(s) are undefined.(..)
+  Attempt to add a product with an existing ID(Product Management - Add New Products #3): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Attempt to add a product with empty required fields(Product Management - Add New Products #3): The step 'the admin creates a "product" with ID "P20230423099998"' and 2 other step(s) are undefined.(..)
+  Successful product search with valid term(Product Search): The step 'the user is logged in' and 2 other step(s) are undefined.(..)
+  No products match the search term(Product Search): The step 'the user is logged in' and 2 other step(s) are undefined.(..)
+  Attempt to search with an empty string(Product Search): The step 'the user is logged in' and 2 other step(s) are undefined.(..)
+  Successfully add a product(Product Management - Add Product): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Fail to add a product due to existing product ID(Product Management - Add Product): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Fail to add a product due to missing required fields(Product Management - Add Product): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Successfully update product details(Update Product Details #2): The step 'valid updated product details for product with ID "P20230423082243"' and 2 other step(s) are undefined.(..)
+  Attempt to update a non-existent product(Update Product Details #2): The step 'the admin tries to update the "product" with ID "P999999999"' and 1 other step(s) are undefined.(..)
+  Attempt to update with invalid data(Update Product Details #2): The step 'invalid price format for product with ID "P20230423082243"' and 2 other step(s) are undefined.(..)
+  Attempt to remove a non-existent product(Product Removal by Admin): The step 'the admin tries to remove the "product" with ID "P999999"' is undefined.(..)
+  Attempt to remove a product without being logged in(Product Removal by Admin): The step 'the admin attempts to remove the "product" with ID "P20230423084143"' is undefined.(..)
+  Guest views available products(Product Viewing): The step 'products are available' and 2 other step(s) are undefined.(..)
+  Guest searches for a non-existent product(Product Viewing): The step 'products are available' and 2 other step(s) are undefined.(..)
+  Guest applies a filter with no matching results(Product Viewing): The step 'products are available' and 2 other step(s) are undefined.(..)
+  Admin adds a product successfully(Product Management - Adding New Products): The step 'an admin is logged in' and 3 other step(s) are undefined.(..)
+  Admin tries to add a product with an existing PID(Product Management - Adding New Products): The step 'an admin is logged in' and 2 other step(s) are undefined.(..)
+  Admin submits a product with negative pricing(Product Management - Adding New Products): The step 'an admin is logged in' and 1 other step(s) are undefined.(..)
+  Admin adds valid product details(Product Management - Validate Product Details Before Addition): The step 'an admin is logged in' and 3 other step(s) are undefined.(..)
+  Admin leaves required fields blank(Product Management - Validate Product Details Before Addition): The step 'an admin is logged in' and 2 other step(s) are undefined.(..)
+  Admin enters invalid product price(Product Management - Validate Product Details Before Addition): The step 'an admin is logged in' and 2 other step(s) are undefined.(..)
+  Successfully delete an available product(Product Deletion by Admin): The step 'an admin is logged in' is undefined.(..)
+  Attempt to delete a product that is part of an open order(Product Deletion by Admin): The step 'an admin is logged in' and 1 other step(s) are undefined.(..)
+  Attempt to delete a product that does not exist(Product Deletion by Admin): The step 'an admin is logged in' is undefined.(..)
+
+Tests run: 45, Failures: 0, Errors: 44, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:19 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:40:43Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

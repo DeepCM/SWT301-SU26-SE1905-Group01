@@ -1,0 +1,22 @@
+\section{Related Work}
+\label{sec:related}
+
+Automated test generation has advanced rapidly with the rise of Large Language Models (LLMs). This section contextualizes our study across three primary research pillars: LLM-based automated test synthesis, Behavior-Driven Development (BDD) scenario generation, and mutation testing as an empirical measure of test suite quality.
+
+\subsection{LLM-Driven Automated Test Generation}
+Software engineering researchers have increasingly applied LLMs to automate unit test generation and assertion synthesis. Prompting strategies - ranging from Zero-shot baseline requests to Few-shot context injection and Chain-of-Thought (CoT) reasoning - allow models to construct executable test cases across Java, Python, and C++ \cite{Tiwari2025}. Providing structural context such as method signatures or database schemas consistently improves code compilation rates \cite{Req2Road2026, Franzosi2025}. 
+
+However, existing evaluations rely heavily on surface-level success criteria. Studies frequently report compilation pass rates and syntax validity as proxy measures for test quality. While these metrics confirm that an LLM can generate syntactically viable code, they fail to evaluate whether the generated assertions can actually catch subtle runtime bugs or logical regressions.
+
+\subsection{BDD Script Synthesis and Executability Metrics}
+Behavior-Driven Development relies on natural language specifications written in Gherkin syntax (Given-When-Then scenarios) to bridge business requirements and implementation logic. Recent works leverage LLMs to automatically transform Software Requirements Specifications (SRS) and user stories into executable feature files. Literature in this space reports high execution pass rates, often ranging between 60\% and 100\% across web application benchmarks \cite{Rathnayake2026}.
+
+Despite these strong execution numbers, current BDD research exhibits a major evaluation gap (GAP-M). Studies routinely focus on textual similarity metrics - such as BERTScore or BLEU—or superficial Cucumber step completion rates. They rarely examine whether step definitions contain meaningful assertion checks or state verifications. When evaluations rely solely on execution success without verifying underlying database or UI state transitions, passing test suites create a false impression of correctness. A test script may execute without throwing an exception while failing to validate core business logic.
+
+\subsection{Mutation Testing and Fault Detection Efficacy}
+Mutation testing provides an established benchmark for evaluating test suite thoroughness. Tools like PITest inject synthetic faults (mutants) into compiled application bytecode, testing whether existing test cases fail when implementation logic changes. A high mutation score demonstrates that a test suite actively catches behavioral regressions.
+
+Applying mutation testing to LLM-generated BDD scripts introduces distinct analytical challenges. Unlike standard unit tests, BDD scenarios interact with application logic through an intermediate step definition layer. A script's mutation score depends not only on prompt quality, but also on the structural characteristics of the System Under Test (SUT). Existing studies frequently assume that high test execution rates lead directly to non-zero mutation scores, ignoring how target system architectures constrain mutant exposure.
+
+\subsection{Gap Synthesis and Research Positioning}
+Prior research proves that LLMs can generate syntactically valid Gherkin feature files that execute against target applications. However, critical gaps remain regarding true fault-detection capabilities. Current literature overemphasizes surface executability while neglecting step definition depth and backend validation rules. Our study addresses this gap by deploying a automated two-pass pipeline, linking prompt strategy variations directly to mutation score outcomes across distinct target application structures.

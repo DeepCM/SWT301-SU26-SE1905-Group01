@@ -1,0 +1,825 @@
+Successful account creation(User Registration #1)  Time elapsed: 1.458 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "guest@gmail.com" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-002.feature:5)
+
+Invalid email format(User Registration #1)  Time elapsed: 1.35 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "invalid-email" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-002.feature:12)
+
+Password does not meet complexity requirements(User Registration #1)  Time elapsed: 1.436 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "short" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-002.feature:18)
+
+Update personal details with valid information(Edit Personal Details)  Time elapsed: 1.583 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with email "valid.email@example.com" and name "John Doe"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with email {string} and name {string}")
+public void the_customer_updates_their_profile_with_email_and_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update personal details with invalid email format(Edit Personal Details)  Time elapsed: 1.438 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with email "invalid-email" and name "John Doe"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with email {string} and name {string}")
+public void the_customer_updates_their_profile_with_email_and_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update personal details with required fields left blank(Edit Personal Details)  Time elapsed: 1.386 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with email "" and name "John Doe"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with email {string} and name {string}")
+public void the_customer_updates_their_profile_with_email_and_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin updates a user's profile successfully(User Profile Management #1)  Time elapsed: 1.508 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "user@example.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:5)
+
+Admin tries to access a profile that does not exist(User Profile Management #1)  Time elapsed: 1.34 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:207)
+	at ✽.a "user" with ID "nonexistent@example.com" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-016.feature:13)
+
+Admin does not have permission to modify accounts(User Profile Management #1)  Time elapsed: 1.399 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to access a user's profile' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to access a user's profile")
+public void the_admin_tries_to_access_a_user_s_profile() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration(User Registration #2)  Time elapsed: 1.419 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("I am on the registration page")
+public void i_am_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with an already registered email(User Registration #2)  Time elapsed: 1.317 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("I am on the registration page")
+public void i_am_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with empty required fields(User Registration #2)  Time elapsed: 1.383 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the registration page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("I am on the registration page")
+public void i_am_on_the_registration_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User logs in with valid credentials(User Authentication #2)  Time elapsed: 1.44 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is on the login page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is on the login page")
+public void the_user_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User tries to log in with an unregistered email(User Authentication #2)  Time elapsed: 1.43 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is on the login page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is on the login page")
+public void the_user_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User leaves the password field empty(User Authentication #2)  Time elapsed: 1.514 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is on the login page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is on the login page")
+public void the_user_is_on_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path(Update Personal Details)  Time elapsed: 1.324 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on their profile page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer is on their profile page")
+public void the_customer_is_on_their_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer edits their information and submits")
+public void the_customer_edits_their_information_and_submits() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path(Update Personal Details)  Time elapsed: 1.402 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on their profile page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer is on their profile page")
+public void the_customer_is_on_their_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits with empty fields")
+public void the_customer_submits_with_empty_fields() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case(Update Personal Details)  Time elapsed: 1.385 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is on their profile page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer is on their profile page")
+public void the_customer_is_on_their_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to update to an already existing email")
+public void the_customer_attempts_to_update_to_an_already_existing_email() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Successful account deletion(Account Deletion)  Time elapsed: 1.432 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer initiates the deletion process and confirms' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer initiates the deletion process and confirms")
+public void the_customer_initiates_the_deletion_process_and_confirms() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempt to delete a non-existent account(Account Deletion)  Time elapsed: 1.448 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer tries to delete an account that does not exist' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer tries to delete an account that does not exist")
+public void the_customer_tries_to_delete_an_account_that_does_not_exist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Cancel account deletion(Account Deletion)  Time elapsed: 1.468 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer presses cancel during the account deletion confirmation' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer presses cancel during the account deletion confirmation")
+public void the_customer_presses_cancel_during_the_account_deletion_confirmation() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration(User Registration #3)  Time elapsed: 2.119 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration complete."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:6)
+
+Registration with already registered email(User Registration #3)  Time elapsed: 1.463 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:11)
+
+Registration with empty fields(User Registration #3)  Time elapsed: 1.396 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Field cannot be empty."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-035.feature:18)
+
+Unsuccessful login with unregistered email(User Authentication #3)  Time elapsed: 1.669 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Invalid credentials"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:16)
+
+Unsuccessful login with empty password(User Authentication #3)  Time elapsed: 1.668 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password cannot be blank"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-036.feature:21)
+
+User updates profile information successfully(User Profile Management #2)  Time elapsed: 1.798 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "1234567890", address "123 Main St", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User attempts to update email to an already registered address(User Profile Management #2)  Time elapsed: 1.8 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "existing.user@example.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-044.feature:11)
+
+User leaves required fields empty during profile update(User Profile Management #2)  Time elapsed: 1.491 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates their profile with name "", email "", mobile "", address "", and pincode 123456' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates their profile with name {string}, email {string}, mobile {string}, address {string}, and pincode {int}")
+public void the_customer_updates_their_profile_with_name_email_mobile_address_and_pincode(String string, String string2, String string3, String string4, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Maintain active session during user activity(User Session Management)  Time elapsed: 1.657 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer remains active on the site' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer remains active on the site")
+public void the_customer_remains_active_on_the_site() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Automatic logout due to inactivity(User Session Management)  Time elapsed: 1.549 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is inactive for a prolonged period' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer is inactive for a prolonged period")
+public void the_customer_is_inactive_for_a_prolonged_period() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Manual logout(User Session Management)  Time elapsed: 1.717 sec  <<< FAILURE!
+org.junit.ComparisonFailure: expected:<[index]> but was:<[login]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the customer should be redirected to the "index" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-048.feature:17)
+
+Accepting a strong password during registration(Strong Password Policies)  Time elapsed: 1.489 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:6)
+
+Guiding the user to create a stronger password(Strong Password Policies)  Time elapsed: 1.518 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Please create a stronger password."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:11)
+
+Accepting a password that meets the minimum length requirement(Strong Password Policies)  Time elapsed: 1.578 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-050.feature:16)
+
+Successful registration(User Registration #4)  Time elapsed: 1.529 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Registration successful. Please check your email to confirm your account."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:6)
+
+Registration with already registered email(User Registration #4)  Time elapsed: 1.547 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "newuser@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:10)
+
+Registration with missing password(User Registration #4)  Time elapsed: 1.627 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Password is required."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-051.feature:17)
+
+Happy Path - Successful login with valid credentials(User Authentication #4)  Time elapsed: 1.554 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is not logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is not logged in")
+public void the_user_is_not_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempt to log in with incorrect password(User Authentication #4)  Time elapsed: 1.779 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is not logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is not logged in")
+public void the_user_is_not_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Attempt to log in with empty login fields(User Authentication #4)  Time elapsed: 1.554 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is not logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is not logged in")
+public void the_user_is_not_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user logs in with username {string} and password {string}")
+public void the_user_logs_in_with_username_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration(User Registration #5)  Time elapsed: 1.534 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest provides valid registration data' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest provides valid registration data")
+public void the_guest_provides_valid_registration_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with already registered email(User Registration #5)  Time elapsed: 1.594 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest provides an already registered email' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the guest provides an already registered email")
+public void the_guest_provides_an_already_registered_email() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registration with empty fields(User Registration #5)  Time elapsed: 1.533 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest leaves some fields empty' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the guest leaves some fields empty")
+public void the_guest_leaves_some_fields_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest attempts to submit the registration form with email {string}, password {string}, and confirmation {string}")
+public void the_guest_attempts_to_submit_the_registration_form_with_email_password_and_confirmation(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the system should display specific error messages for each empty field.")
+public void the_system_should_display_specific_error_messages_for_each_empty_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User logs in with valid credentials(User Authentication #5)  Time elapsed: 1.356 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User enters incorrect credentials(User Authentication #5)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User tries to log in with an unregistered email(User Authentication #5)  Time elapsed: 1.382 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is not registered with email "unregistered@gmail.com"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is not registered with email {string}")
+public void the_customer_is_not_registered_with_email(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User leaves the password field empty(User Authentication #5)  Time elapsed: 1.36 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the customer is registered with email {string} and password {string}")
+public void the_customer_is_registered_with_email_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update profile with valid information(User Profile Update)  Time elapsed: 1.309 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates the "user" with ID "guest@gmail.com"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer updates the {string} with ID {string}")
+public void the_customer_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the {string} with ID {string} should have {string} of {string}")
+public void the_with_id_should_have_of(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update profile with empty required fields(User Profile Update)  Time elapsed: 1.39 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer submits an empty required field' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer submits an empty required field")
+public void the_customer_submits_an_empty_required_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("an error message is displayed indicating the required field.")
+public void an_error_message_is_displayed_indicating_the_required_field() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update profile with unverified email format(User Profile Update)  Time elapsed: 1.384 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer tries to update with an unverified email format' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer tries to update with an unverified email format")
+public void the_customer_tries_to_update_with_an_unverified_email_format() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("an error message appears.")
+public void an_error_message_appears() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Successful login(User Authentication #6)  Time elapsed: 1.509 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a registered user with valid credentials' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a registered user with valid credentials")
+public void a_registered_user_with_valid_credentials() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Incorrect password(User Authentication #6)  Time elapsed: 1.428 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a registered user with invalid credentials' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("a registered user with invalid credentials")
+public void a_registered_user_with_invalid_credentials() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Empty fields(User Authentication #6)  Time elapsed: 1.461 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user enters their credentials but both fields are empty' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a user enters their credentials but both fields are empty")
+public void a_user_enters_their_credentials_but_both_fields_are_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer presses login")
+public void the_customer_presses_login() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful registration of a guest user(User Registration #6)  Time elapsed: 1.401 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<login> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "login" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:6)
+
+Registration with an existing email(User Registration #6)  Time elapsed: 1.459 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "existingemail@example.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:10)
+
+Registration with a malformed email address(User Registration #6)  Time elapsed: 1.456 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Invalid email address."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-080.feature:18)
+
+Registration with a name that exceeds the character limit(User Registration #6)  Time elapsed: 1.458 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest's name is "ThisNameIsWayTooLongToBeValidAndShouldTriggerAnError"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest's name is {string}")
+public void the_guest_s_name_is(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Failed login with incorrect password(Guest User Login Attempt Failure Notification)  Time elapsed: 1.466 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Login attempt failed. Please check your credentials."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:11)
+
+Failed login due to suspended account(Guest User Login Attempt Failure Notification)  Time elapsed: 1.379 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Your account is suspended. Please contact support."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-090.feature:16)
+
+Happy Path - User updates profile with valid details(Update Profile Information)  Time elapsed: 1.448 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates the "mobile" of "guest@gmail.com" with ID "9876543234"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates the {string} of {string} with ID {string}")
+public void the_customer_updates_the_of_with_id(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - User submits blank required fields(Update Profile Information)  Time elapsed: 1.488 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates the "mobile" of "guest@gmail.com" with ID ""' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates the {string} of {string} with ID {string}")
+public void the_customer_updates_the_of_with_id(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - User enters an invalid phone number format(Update Profile Information)  Time elapsed: 1.365 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer updates the "mobile" of "guest@gmail.com" with ID "12345abc"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer updates the {string} of {string} with ID {string}")
+public void the_customer_updates_the_of_with_id(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User successfully registers and receives a confirmation email(User Registration #7)  Time elapsed: 1.483 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<userHome> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "userHome" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:6)
+
+User receives an error message when trying to register with an existing email(User Registration #7)  Time elapsed: 1.43 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: user
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "user" with ID "existinguser@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:11)
+
+User submits the registration form with an empty email field(User Registration #7)  Time elapsed: 1.833 sec  <<< FAILURE!
+java.lang.AssertionError: expected:<register> but was:<null>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(StepDefinitions.java:508)
+	at ✽.the guest should be redirected to the "register" page(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-097.feature:19)
+
+
+Results :
+
+Failed tests:   Successful registration(User Registration #3)
+  Registration with empty fields(User Registration #3)
+  Unsuccessful login with unregistered email(User Authentication #3)
+  Unsuccessful login with empty password(User Authentication #3)
+  Manual logout(User Session Management): expected:<[index]> but was:<[login]>
+  Accepting a strong password during registration(Strong Password Policies): expected:<userHome> but was:<null>
+  Guiding the user to create a stronger password(Strong Password Policies)
+  Accepting a password that meets the minimum length requirement(Strong Password Policies): expected:<userHome> but was:<null>
+  Successful registration(User Registration #4)
+  Registration with missing password(User Registration #4)
+  Successful registration of a guest user(User Registration #6): expected:<login> but was:<null>
+  Registration with a malformed email address(User Registration #6)
+  Failed login with incorrect password(Guest User Login Attempt Failure Notification)
+  Failed login due to suspended account(Guest User Login Attempt Failure Notification)
+  User successfully registers and receives a confirmation email(User Registration #7): expected:<userHome> but was:<null>
+  User submits the registration form with an empty email field(User Registration #7): expected:<register> but was:<null>
+
+Tests in error: 
+  Successful account creation(User Registration #1): Unknown entity type: user
+  Invalid email format(User Registration #1): Unknown entity type: user
+  Password does not meet complexity requirements(User Registration #1): Unknown entity type: user
+  Update personal details with valid information(Edit Personal Details): The step 'the customer updates their profile with email "valid.email@example.com" and name "John Doe"' is undefined.(..)
+  Attempt to update personal details with invalid email format(Edit Personal Details): The step 'the customer updates their profile with email "invalid-email" and name "John Doe"' is undefined.(..)
+  Attempt to update personal details with required fields left blank(Edit Personal Details): The step 'the customer updates their profile with email "" and name "John Doe"' is undefined.(..)
+  Admin updates a user's profile successfully(User Profile Management #1): Unknown entity type: user
+  Admin tries to access a profile that does not exist(User Profile Management #1): Unknown entity type: user
+  Admin does not have permission to modify accounts(User Profile Management #1): The step 'the admin tries to access a user's profile' is undefined.(..)
+  Successful registration(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  Registration with an already registered email(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  Registration with empty required fields(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  User logs in with valid credentials(User Authentication #2): The step 'the user is on the login page' and 2 other step(s) are undefined.(..)
+  User tries to log in with an unregistered email(User Authentication #2): The step 'the user is on the login page' and 1 other step(s) are undefined.(..)
+  User leaves the password field empty(User Authentication #2): The step 'the user is on the login page' and 1 other step(s) are undefined.(..)
+  Happy Path(Update Personal Details): The step 'the customer is on their profile page' and 1 other step(s) are undefined.(..)
+  Negative Path(Update Personal Details): The step 'the customer is on their profile page' and 1 other step(s) are undefined.(..)
+  Boundary Case(Update Personal Details): The step 'the customer is on their profile page' and 1 other step(s) are undefined.(..)
+  Happy Path - Successful account deletion(Account Deletion): The step 'the customer initiates the deletion process and confirms' is undefined.(..)
+  Negative Path - Attempt to delete a non-existent account(Account Deletion): The step 'the customer tries to delete an account that does not exist' is undefined.(..)
+  Boundary Case - Cancel account deletion(Account Deletion): The step 'the customer presses cancel during the account deletion confirmation' is undefined.(..)
+  Registration with already registered email(User Registration #3): Unknown entity type: user
+  User updates profile information successfully(User Profile Management #2): The step 'the customer updates their profile with name "John Doe", email "john.doe@example.com", mobile "1234567890", address "123 Main St", and pincode 123456' is undefined.(..)
+  User attempts to update email to an already registered address(User Profile Management #2): Unknown entity type: user
+  User leaves required fields empty during profile update(User Profile Management #2): The step 'the customer updates their profile with name "", email "", mobile "", address "", and pincode 123456' is undefined.(..)
+  Maintain active session during user activity(User Session Management): The step 'the customer remains active on the site' is undefined.(..)
+  Automatic logout due to inactivity(User Session Management): The step 'the customer is inactive for a prolonged period' is undefined.(..)
+  Registration with already registered email(User Registration #4): Unknown entity type: user
+  Happy Path - Successful login with valid credentials(User Authentication #4): The step 'the user is not logged in' and 2 other step(s) are undefined.(..)
+  Negative Path - Attempt to log in with incorrect password(User Authentication #4): The step 'the user is not logged in' and 1 other step(s) are undefined.(..)
+  Boundary Case - Attempt to log in with empty login fields(User Authentication #4): The step 'the user is not logged in' and 1 other step(s) are undefined.(..)
+  Successful registration(User Registration #5): The step 'the guest provides valid registration data' is undefined.(..)
+  Registration with already registered email(User Registration #5): The step 'the guest provides an already registered email' is undefined.(..)
+  Registration with empty fields(User Registration #5): The step 'the guest leaves some fields empty' and 2 other step(s) are undefined.(..)
+  User logs in with valid credentials(User Authentication #5): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  User enters incorrect credentials(User Authentication #5): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  User tries to log in with an unregistered email(User Authentication #5): The step 'the customer is not registered with email "unregistered@gmail.com"' is undefined.(..)
+  User leaves the password field empty(User Authentication #5): The step 'the customer is registered with email "guest@gmail.com" and password "guest"' is undefined.(..)
+  Update profile with valid information(User Profile Update): The step 'the customer updates the "user" with ID "guest@gmail.com"' and 1 other step(s) are undefined.(..)
+  Attempt to update profile with empty required fields(User Profile Update): The step 'the customer submits an empty required field' and 1 other step(s) are undefined.(..)
+  Attempt to update profile with unverified email format(User Profile Update): The step 'the customer tries to update with an unverified email format' and 1 other step(s) are undefined.(..)
+  Happy Path - Successful login(User Authentication #6): The step 'a registered user with valid credentials' is undefined.(..)
+  Negative Path - Incorrect password(User Authentication #6): The step 'a registered user with invalid credentials' is undefined.(..)
+  Boundary Case - Empty fields(User Authentication #6): The step 'a user enters their credentials but both fields are empty' and 1 other step(s) are undefined.(..)
+  Registration with an existing email(User Registration #6): Unknown entity type: user
+  Registration with a name that exceeds the character limit(User Registration #6): The step 'the guest's name is "ThisNameIsWayTooLongToBeValidAndShouldTriggerAnError"' is undefined.(..)
+  Happy Path - User updates profile with valid details(Update Profile Information): The step 'the customer updates the "mobile" of "guest@gmail.com" with ID "9876543234"' is undefined.(..)
+  Negative Path - User submits blank required fields(Update Profile Information): The step 'the customer updates the "mobile" of "guest@gmail.com" with ID ""' is undefined.(..)
+  Boundary Case - User enters an invalid phone number format(Update Profile Information): The step 'the customer updates the "mobile" of "guest@gmail.com" with ID "12345abc"' is undefined.(..)
+  User receives an error message when trying to register with an existing email(User Registration #7): Unknown entity type: user
+
+Tests run: 72, Failures: 16, Errors: 50, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  02:37 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:28:57Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

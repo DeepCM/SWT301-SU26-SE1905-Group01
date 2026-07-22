@@ -1,0 +1,234 @@
+Successful payment submission(Transaction Management)  Time elapsed: 1.889 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Invalid payment details(Transaction Management)  Time elapsed: 1.212 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Payment processing timeout(Transaction Management)  Time elapsed: 1.537 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer submits payment of {double} for {string} with ID {string}")
+public void the_customer_submits_payment_of_for_with_id(Double double1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a timeout occurs during payment processing")
+public void a_timeout_occurs_during_payment_processing() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin views transaction history successfully(Transaction History Viewing)  Time elapsed: 1.194 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin views the transaction history' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin views the transaction history")
+public void the_admin_views_the_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("all transactions should be displayed clearly")
+public void all_transactions_should_be_displayed_clearly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No payment transactions available(Transaction History Viewing)  Time elapsed: 1.202 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there are no transactions in the database' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there are no transactions in the database")
+public void there_are_no_transactions_in_the_database() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin checks the history")
+public void the_admin_checks_the_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Transaction retrieval fails(Transaction History Viewing)  Time elapsed: 1.248 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a retrieval error occurs' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("a retrieval error occurs")
+public void a_retrieval_error_occurs() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View transaction history with existing transactions(Transaction History Management)  Time elapsed: 1.28 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user accesses their transaction history")
+public void the_user_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should see a list of their transactions")
+public void the_user_should_see_a_list_of_their_transactions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View transaction history with no transactions(Transaction History Management)  Time elapsed: 1.263 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user has no transactions")
+public void the_user_has_no_transactions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user accesses their transaction history")
+public void the_user_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Access transaction history without being logged in(Transaction History Management)  Time elapsed: 1.296 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user is not logged in")
+public void the_user_is_not_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user accesses their transaction history")
+public void the_user_accesses_their_transaction_history() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Successful payment submission(Transaction Management): The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.(..)
+  Invalid payment details(Transaction Management): The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.(..)
+  Payment processing timeout(Transaction Management): The step 'the customer has 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.(..)
+  Admin views transaction history successfully(Transaction History Viewing): The step 'the admin views the transaction history' and 1 other step(s) are undefined.(..)
+  No payment transactions available(Transaction History Viewing): The step 'there are no transactions in the database' and 1 other step(s) are undefined.(..)
+  Transaction retrieval fails(Transaction History Viewing): The step 'a retrieval error occurs' is undefined.(..)
+  View transaction history with existing transactions(Transaction History Management): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  View transaction history with no transactions(Transaction History Management): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  Access transaction history without being logged in(Transaction History Management): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+
+Tests run: 9, Failures: 0, Errors: 9, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  25.995 s
+[[1;34mINFO[m] Finished at: 2026-07-15T08:06:48Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

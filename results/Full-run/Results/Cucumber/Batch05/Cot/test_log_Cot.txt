@@ -1,0 +1,1637 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 16 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 16 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 15 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Add product to cart successfully                                [90m# src/test/resources/features/US-005.feature:25[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423082243" exists[0m
+  [36mAnd [0m[36mthe product with ID "P20230423082243" has "pquantity" of 1000[0m
+  [36mWhen [0m[36mthe customer adds 2 unit(s) of "P20230423082243" to their "cart"[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"cartDetails.jsp"[0m[36m page[0m    [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe customer’s "cart" should contain 2 unit(s) of "P20230423082243"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add out of stock product to cart                      [90m# src/test/resources/features/US-005.feature:32[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423084144" exists[0m
+  [36mAnd [0m[36mthe product with ID "P20230423084144" has "pquantity" of 0[0m
+  [36mWhen [0m[36mthe customer adds 1 unit(s) of "P20230423084144" to their "cart"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"The product is unavailable."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add negative quantity to cart                                  [90m# src/test/resources/features/US-005.feature:38[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                   [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423082243" exists[0m
+  [36mWhen [0m[36mthe customer adds -1 unit(s) of "P20230423082243" to their "cart"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Quantity must be a positive integer."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully remove a product from the cart                                  [90m# src/test/resources/features/US-006.feature:26[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe customer removes "APPLE iPhone 13 Pro (Graphite, 512 GB)" from their cart[0m
+  [36mThen [0m[36mthe customer's cart should be empty[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Product removed from cart"[0m                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a product not in the cart                                  [90m# src/test/resources/features/US-006.feature:31[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mGiven [0m[36mthe customer's cart does not contain "HP Intel Core i5 11th Gen"[0m
+  [36mWhen [0m[36mthe customer attempts to remove "HP Intel Core i5 11th Gen" from their cart[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product not present in cart"[0m             [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a product that has already been removed                               [90m# src/test/resources/features/US-006.feature:36[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mGiven [0m[36mthe customer has already removed "APPLE iPhone 13 Pro (Graphite, 512 GB)" from their cart[0m
+  [36mWhen [0m[36mthe customer clicks remove on "APPLE iPhone 13 Pro (Graphite, 512 GB)" again[0m
+  [36mThen [0m[36mthe customer's cart should contain 0 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Product already removed"[0m                             [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Add product to cart successfully                              [90m# src/test/resources/features/US-025.feature:16[0m
+  [33mGiven [0m[33mI am logged in as a customer[0m
+  [36mAnd [0m[36mI am viewing a product page for product with ID "P20230423082243"[0m
+  [36mWhen [0m[36mI select a quantity of 1 and click 'Add to Cart'[0m
+  [36mThen [0m[36mthe product should be added to my cart successfully[0m
+  [36mAnd [0m[36mmy cart should contain 1 unit(s) of "P20230423082243"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add an out-of-stock product                        [90m# src/test/resources/features/US-025.feature:23[0m
+  [33mGiven [0m[33mI am logged in as a customer[0m
+  [36mAnd [0m[36mI am viewing a product page for product with ID "P20230423084144"[0m
+  [36mWhen [0m[36mI select a quantity of 1 and click 'Add to Cart'[0m
+  [36mThen [0m[36mI should see an error message regarding stock availability[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add a quantity that exceeds cart limit             [90m# src/test/resources/features/US-025.feature:29[0m
+  [33mGiven [0m[33mI am logged in as a customer[0m
+  [36mAnd [0m[36mI am viewing a product page for product with ID "P20230423082243"[0m
+  [36mWhen [0m[36mI select a quantity of 100 and click 'Add to Cart'[0m
+  [36mThen [0m[36mI should see an error message regarding the cart limit[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully remove a product from the cart                [90m# src/test/resources/features/US-029.feature:21[0m
+  [31mGiven [0m[31ma [0m[31m[1m"guest"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                   [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+[0m
+  [36mAnd [0m[36mthe "guest" has 2 unit(s) of "P20230423082243" in their "cart"[0m
+  [36mGiven [0m[36mthe "guest" has a product in their "cart"[0m
+  [36mWhen [0m[36mthe "guest" removes "P20230423082243" from their "cart"[0m
+  [36mThen [0m[36mthe "guest"'s "cart" should be empty[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a product not in the cart                     [90m# src/test/resources/features/US-029.feature:26[0m
+  [31mGiven [0m[31ma [0m[31m[1m"guest"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                        [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+[0m
+  [36mAnd [0m[36mthe "guest" has 2 unit(s) of "P20230423082243" in their "cart"[0m
+  [36mGiven [0m[36mthe "guest" has a product in their "cart"[0m
+  [36mWhen [0m[36mthe "guest" attempts to remove "P20230423084144" from their "cart"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Item not found in cart"[0m     [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Remove the last quantity of an item in the cart              [90m# src/test/resources/features/US-029.feature:31[0m
+  [31mGiven [0m[31ma [0m[31m[1m"guest"[0m[31m with ID [0m[31m[1m"guest@gmail.com"[0m[31m exists[0m                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+[0m
+  [36mAnd [0m[36mthe "guest" has 2 unit(s) of "P20230423082243" in their "cart"[0m
+  [36mGiven [0m[36mthe "guest" has 1 unit(s) of "P20230423082243" in their "cart"[0m
+  [36mWhen [0m[36mthe "guest" removes "P20230423082243" from their "cart"[0m
+  [36mThen [0m[36mthe "guest"'s "cart" should be empty[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Add a valid product to the cart                                          [90m# src/test/resources/features/US-038.feature:19[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                 [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [31mAnd [0m[31mthe [0m[31m[1mcustomer[0m[31m's [0m[31m[1m"usercart"[0m[31m is empty[0m                                           [90m# com.shashi.test.StepDefinitions.givenCollectionIsEmpty(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:22)
+[0m
+  [36mWhen [0m[36mthe customer adds 2 unit(s) of "product" to their "cart"[0m
+  [36mThen [0m[36mthe customer's "cart" should contain 2 unit(s) of "product"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product added to cart successfully."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add a quantity greater than available stock             [90m# src/test/resources/features/US-038.feature:27[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423084144"[0m[32m exists[0m                           [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [31mAnd [0m[31mthe [0m[31m[1mcustomer[0m[31m's [0m[31m[1m"usercart"[0m[31m is empty[0m                                     [90m# com.shashi.test.StepDefinitions.givenCollectionIsEmpty(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:30)
+[0m
+  [36mWhen [0m[36mthe customer adds 2 unit(s) of "product" to their "cart"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Insufficient stock available."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add zero quantity of a product                                [90m# src/test/resources/features/US-038.feature:34[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                 [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [31mAnd [0m[31mthe [0m[31m[1mcustomer[0m[31m's [0m[31m[1m"usercart"[0m[31m is empty[0m                                           [90m# com.shashi.test.StepDefinitions.givenCollectionIsEmpty(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:37)
+[0m
+  [36mWhen [0m[36mthe customer adds 0 unit(s) of "product" to their "cart"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Quantity must be greater than zero."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest user browses products                               [90m# src/test/resources/features/US-049.feature:24[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                  [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe guest browses products[0m
+  [36mThen [0m[36mthe guest should see the available items without restriction[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest user tries to add an item to the cart                                              [90m# src/test/resources/features/US-049.feature:29[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                                 [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe guest adds 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)" to their cart[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                                          [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Please log in or register to add items to your cart."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest user tries to view account-related features                             [90m# src/test/resources/features/US-049.feature:35[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                                      [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe guest navigates to the user profile page[0m
+  [36mThen [0m[36mthe [0m[36m[1mguest[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                               [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Login is required to access this feature."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Add product to cart successfully                                    [90m# src/test/resources/features/US-055.feature:33[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423082243" exists and has "pquantity" of 5[0m
+  [36mWhen [0m[36mthe customer adds 2 units of "P20230423082243" to their cart[0m
+  [36mThen [0m[36mthe customer’s cart should contain 2 units of "P20230423082243"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add product with insufficient stock                      [90m# src/test/resources/features/US-055.feature:39[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423084144" exists and has "pquantity" of 0[0m
+  [36mWhen [0m[36mthe customer tries to add 1 unit of "P20230423084144" to their cart[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Not enough stock"[0m               [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add more items than available                                     [90m# src/test/resources/features/US-055.feature:45[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mthe product with ID "P20230423084144" exists and has "pquantity" of 1[0m
+  [36mWhen [0m[36mthe customer tries to add 2 units of "P20230423084144" to their cart[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Stock limitation: only 1 unit available"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Happy Path - Remove a product from the cart                  [90m# src/test/resources/features/US-058.feature:21[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has "2" unit(s) of "P20230423082243" in their cart[0m
+  [36mWhen [0m[36mthe customer removes "P20230423082243" from their cart[0m
+  [36mThen [0m[36mthe customer should see the message "Product removed from cart"[0m
+  [36mAnd [0m[36mthe customer's cart should be empty[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Negative Path - Attempt to remove a product not in the cart         [90m# src/test/resources/features/US-058.feature:26[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has "2" unit(s) of "P20230423082243" in their cart[0m
+  [36mGiven [0m[36mthe customer has "0" unit(s) of "P20230423084144" in their cart[0m
+  [36mWhen [0m[36mthe customer attempts to remove "P20230423084144" from their cart[0m
+  [36mThen [0m[36mthe customer should see the message "Error: Product not found in cart"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Boundary Case - Remove the last item from the cart            [90m# src/test/resources/features/US-058.feature:31[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has "2" unit(s) of "P20230423082243" in their cart[0m
+  [36mGiven [0m[36mthe customer has "1" unit(s) of "P20230423082243" in their cart[0m
+  [36mWhen [0m[36mthe customer removes "P20230423082243" from their cart[0m
+  [36mThen [0m[36mthe customer should see the message "Your cart is now empty"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User adds a product to the cart successfully                                          [90m# src/test/resources/features/US-066.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                               [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                              [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mAnd [0m[33mthe "product" with ID "P20230423082243" has "pquantity" of 1000[0m
+  [36mWhen [0m[36mthe customer adds 1 unit of "product" with ID "P20230423082243" to their "usercart"[0m
+  [36mThen [0m[36mthe customer should see the message "Product added to cart successfully."[0m
+  [36mAnd [0m[36mthe customer's "usercart" should contain 1 unit(s) of "product" with ID "P20230423082243"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User tries to add a product that is out of stock                                         [90m# src/test/resources/features/US-066.feature:25[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423084144"[0m[32m exists[0m                                                 [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mAnd [0m[33mthe "product" with ID "P20230423084144" has "pquantity" of 0[0m
+  [36mWhen [0m[36mthe customer tries to add 1 unit of "product" with ID "P20230423084144" to their "usercart"[0m
+  [36mThen [0m[36mthe customer should see the message "Product is out of stock."[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User tries to add more items than available stock                                            [90m# src/test/resources/features/US-066.feature:32[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mAnd [0m[33mthe "product" with ID "P20230423082243" has "pquantity" of 1000[0m
+  [36mWhen [0m[36mthe customer tries to add 2000 units of "product" with ID "P20230423082243" to their "usercart"[0m
+  [36mThen [0m[36mthe customer should see the message "You can only add 1000 units of this product."[0m
+  [36mAnd [0m[36mthe customer's "usercart" should contain 1000 unit(s) of "product" with ID "P20230423082243"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User attempts to add a product with an invalid product ID                           [90m# src/test/resources/features/US-066.feature:40[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                             [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer tries to add 1 unit of "product" with ID "INVALID_ID" to their "usercart"[0m
+  [36mThen [0m[36mthe customer should see the message "Invalid product ID."[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User views shopping cart with items                                                  [90m# src/test/resources/features/US-067.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer's "usercart" contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe customer accesses the cart page[0m
+  [36mThen [0m[36mthe customer should see the items displayed[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Your cart contains 2 items."[0m                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User views empty shopping cart                              [90m# src/test/resources/features/US-067.feature:24[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                     [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [31mAnd [0m[31mthe [0m[31m[1mcustomer[0m[31m's [0m[31m[1m"usercart"[0m[31m is empty[0m                              [90m# com.shashi.test.StepDefinitions.givenCollectionIsEmpty(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-067.feature:26)
+[0m
+  [36mWhen [0m[36mthe customer accesses the cart page[0m
+  [36mThen [0m[36mthe customer should see a message indicating the cart is empty[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Your cart is empty."[0m     [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User tries to access shopping cart while logged out                  [90m# src/test/resources/features/US-067.feature:31[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is not logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer accesses the cart page[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Please log in to view your cart."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully removing an item from the cart                             [90m# src/test/resources/features/US-076.feature:21[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe user removes "APPLE iPhone 13 Pro (Graphite, 512 GB)" from their cart[0m
+  [36mThen [0m[36mthe user should be redirected to the "cartDetails.jsp" page[0m
+  [36mAnd [0m[36mthe user's cart should be empty[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to remove an item that isn't in the cart                     [90m# src/test/resources/features/US-076.feature:26[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mGiven [0m[36mthe user has 1 unit of "HP Intel Core i5 11th Gen" in their cart[0m
+  [36mWhen [0m[36mthe user tries to remove "MOTOROLA G32 Mobile" from their cart[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Item not found in the cart."[0m        [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to remove an item when the cart is empty                     [90m# src/test/resources/features/US-076.feature:31[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mGiven [0m[36mthe user's cart is empty[0m
+  [36mWhen [0m[36mthe user attempts to remove "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Your cart is empty."[0m                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully add a product to the cart                                  [90m# src/test/resources/features/US-081.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [31mAnd [0m[31mthe [0m[31m[1mcustomer[0m[31m's [0m[31m[1m"usercart"[0m[31m is empty[0m                                          [90m# com.shashi.test.StepDefinitions.givenCollectionIsEmpty(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-081.feature:20)
+[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m adds [0m[36m[1m1[0m[36m unit of [0m[36m[1m"product"[0m[36m to their [0m[36m[1m"cart"[0m                      [90m# com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(java.lang.String,int,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe customer's "cart" should contain 1 unit(s) of "product"[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Product successfully added to cart."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add a product with insufficient stock                   [90m# src/test/resources/features/US-081.feature:25[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423084144"[0m[32m exists[0m                           [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mAnd [0m[33mthe "product" with ID "P20230423084144" has "pquantity" of 1[0m
+  [36mWhen [0m[36mthe [0m[36m[1mcustomer[0m[36m adds [0m[36m[1m3[0m[36m units of [0m[36m[1m"product"[0m[36m to their [0m[36m[1m"cart"[0m                [90m# com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(java.lang.String,int,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Insufficient stock available."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to add a product with zero quantity                              [90m# src/test/resources/features/US-081.feature:32[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                 [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [31mWhen [0m[31mthe [0m[31m[1mcustomer[0m[31m adds [0m[31m[1m0[0m[31m units of [0m[31m[1m"product"[0m[31m to their [0m[31m[1m"cart"[0m                      [90m# com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(java.lang.String,int,java.lang.String,java.lang.String)[0m
+      [31mjava.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 0 units of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-081.feature:35)
+[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Quantity must be greater than zero."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully remove an item from the cart          [90m# src/test/resources/features/US-086.feature:20[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma customer has products in their cart[0m
+  [36mWhen [0m[36mthe customer removes an item from their cart[0m
+  [36mThen [0m[36mthe item should be successfully removed from the cart[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a product not in the cart                     [90m# src/test/resources/features/US-086.feature:24[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma customer has products in their cart[0m
+  [36mGiven [0m[36ma product with ID "P20230423084144" is not in the customer's cart[0m
+  [36mWhen [0m[36mthe customer attempts to remove the product from their cart[0m
+  [36mThen [0m[36man error message is displayed[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Empty the cart                                         [90m# src/test/resources/features/US-086.feature:29[0m
+  [33mGiven [0m[33ma customer is logged in[0m
+  [36mAnd [0m[36ma customer has products in their cart[0m
+  [36mWhen [0m[36mthe customer attempts to remove all items from their cart[0m
+  [36mThen [0m[36mthe cart should be emptied successfully[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully update cart quantity to a valid number                                       [90m# src/test/resources/features/US-089.feature:27[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe user updates the quantity of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart to 1[0m
+  [36mThen [0m[36mthe user's cart should contain 1 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Cart updated successfully."[0m                           [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Remove item from cart when quantity is set to zero                                        [90m# src/test/resources/features/US-089.feature:32[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mWhen [0m[36mthe user updates the quantity of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart to 0[0m
+  [36mThen [0m[36mthe user's cart should be empty[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Item removed from cart."[0m                              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Display error message when quantity exceeds available stock              [90m# src/test/resources/features/US-089.feature:37[0m
+  [33mGiven [0m[33mthe user is logged in[0m
+  [36mAnd [0m[36mthe user's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mGiven [0m[36ma "product" with ID "P20230423084144" has "pquantity" of 1[0m
+  [36mWhen [0m[36mthe user updates the quantity of "MOTOROLA G32 Mobile" in their cart to 2[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Insufficient stock available."[0m       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User successfully updates the quantity of products in the cart                                [90m# src/test/resources/features/US-098.feature:24[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart[0m
+  [36mWhen [0m[36mthe customer updates the quantity of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart to 3[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"cartDetails"[0m[36m page[0m                                      [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe customer's cart should contain 3 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User receives an error message when attempting to set a negative quantity                      [90m# src/test/resources/features/US-098.feature:29[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart[0m
+  [36mWhen [0m[36mthe customer updates the quantity of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart to -1[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Quantity cannot be negative"[0m                               [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: User sets the quantity to the maximum allowable limit of the product                             [90m# src/test/resources/features/US-098.feature:33[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mAnd [0m[33mthe customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart[0m
+  [36mGiven [0m[36mthe "APPLE iPhone 13 Pro (Graphite, 512 GB)" has a stock quantity of 1000[0m
+  [36mWhen [0m[36mthe customer updates the quantity of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart to 1000[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"cartDetails"[0m[36m page[0m                                         [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe customer's cart should contain 1000 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 46, Failures: 0, Errors: 46, Skipped: 0, Time elapsed: 69.66 sec <<< FAILURE!
+Add product to cart successfully(Cart Management #1)  Time elapsed: 2.73 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423082243" exists' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists")
+public void the_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the product with ID {string} has {string} of {int}")
+public void the_product_with_id_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s {string} should contain {int} unit\\(s) of {string}")
+public void the_customer_s_should_contain_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add out of stock product to cart(Cart Management #1)  Time elapsed: 1.308 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423084144" exists' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists")
+public void the_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the product with ID {string} has {string} of {int}")
+public void the_product_with_id_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add negative quantity to cart(Cart Management #1)  Time elapsed: 1.312 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423082243" exists' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists")
+public void the_product_with_id_exists(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit\\(s) of {string} to their {string}")
+public void the_customer_adds_unit_s_of_to_their(Integer int1, String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove a product from the cart(Cart Management #2)  Time elapsed: 1.291 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product not in the cart(Cart Management #2)  Time elapsed: 1.267 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's cart does not contain {string}")
+public void the_customer_s_cart_does_not_contain(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove {string} from their cart")
+public void the_customer_attempts_to_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product that has already been removed(Cart Management #2)  Time elapsed: 1.367 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's cart contains {int} units of {string}")
+public void the_customer_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has already removed {string} from their cart")
+public void the_customer_has_already_removed_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer clicks remove on {string} again")
+public void the_customer_clicks_remove_on_again(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should contain {int} units of {string}")
+public void the_customer_s_cart_should_contain_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Add product to cart successfully(Cart Management #3)  Time elapsed: 1.307 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am logged in as a customer' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am logged in as a customer")
+public void i_am_logged_in_as_a_customer() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("I am viewing a product page for product with ID {string}")
+public void i_am_viewing_a_product_page_for_product_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I select a quantity of {int} and click {string}")
+public void i_select_a_quantity_of_and_click(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the product should be added to my cart successfully")
+public void the_product_should_be_added_to_my_cart_successfully() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("my cart should contain {int} unit\\(s) of {string}")
+public void my_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add an out-of-stock product(Cart Management #3)  Time elapsed: 1.293 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am logged in as a customer' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am logged in as a customer")
+public void i_am_logged_in_as_a_customer() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("I am viewing a product page for product with ID {string}")
+public void i_am_viewing_a_product_page_for_product_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I select a quantity of {int} and click {string}")
+public void i_select_a_quantity_of_and_click(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message regarding stock availability")
+public void i_should_see_an_error_message_regarding_stock_availability() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a quantity that exceeds cart limit(Cart Management #3)  Time elapsed: 1.437 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am logged in as a customer' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am logged in as a customer")
+public void i_am_logged_in_as_a_customer() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("I am viewing a product page for product with ID {string}")
+public void i_am_viewing_a_product_page_for_product_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I select a quantity of {int} and click {string}")
+public void i_select_a_quantity_of_and_click(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message regarding the cart limit")
+public void i_should_see_an_error_message_regarding_the_cart_limit() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove a product from the cart(Cart Management #4)  Time elapsed: 1.396 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+
+Attempt to remove a product not in the cart(Cart Management #4)  Time elapsed: 1.723 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+
+Remove the last quantity of an item in the cart(Cart Management #4)  Time elapsed: 1.288 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown entity type: guest
+	at com.shashi.test.StepDefinitions.checkEntityExists(StepDefinitions.java:122)
+	at com.shashi.test.StepDefinitions.givenEntityExists(StepDefinitions.java:200)
+	at ✽.a "guest" with ID "guest@gmail.com" exists(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-029.feature:18)
+
+Add a valid product to the cart(Cart Management #5)  Time elapsed: 1.908 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:22)
+
+Attempt to add a quantity greater than available stock(Cart Management #5)  Time elapsed: 1.536 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:30)
+
+Attempt to add zero quantity of a product(Cart Management #5)  Time elapsed: 1.354 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-038.feature:37)
+
+Guest user browses products(Guest User Browsing Products)  Time elapsed: 1.463 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest browses products' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the guest browses products")
+public void the_guest_browses_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the guest should see the available items without restriction")
+public void the_guest_should_see_the_available_items_without_restriction() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest user tries to add an item to the cart(Guest User Browsing Products)  Time elapsed: 1.422 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest adds 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)" to their cart' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest adds {int} unit of {string} to their cart")
+public void the_guest_adds_unit_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest user tries to view account-related features(Guest User Browsing Products)  Time elapsed: 1.291 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest navigates to the user profile page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest navigates to the user profile page")
+public void the_guest_navigates_to_the_user_profile_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Add product to cart successfully(Cart Management #6)  Time elapsed: 1.503 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423082243" exists and has "pquantity" of 5' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists and has {string} of {int}")
+public void the_product_with_id_exists_and_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} units of {string} to their cart")
+public void the_customer_adds_units_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer’s cart should contain {int} units of {string}")
+public void the_customer_s_cart_should_contain_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add product with insufficient stock(Cart Management #6)  Time elapsed: 1.378 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423084144" exists and has "pquantity" of 0' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists and has {string} of {int}")
+public void the_product_with_id_exists_and_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} unit of {string} to their cart")
+public void the_customer_tries_to_add_unit_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add more items than available(Cart Management #6)  Time elapsed: 1.483 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the product with ID "P20230423084144" exists and has "pquantity" of 1' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the product with ID {string} exists and has {string} of {int}")
+public void the_product_with_id_exists_and_has_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} units of {string} to their cart")
+public void the_customer_tries_to_add_units_of_to_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Remove a product from the cart(Cart Management #7)  Time elapsed: 1.23 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {string} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should be empty")
+public void the_customer_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Attempt to remove a product not in the cart(Cart Management #7)  Time elapsed: 1.353 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {string} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove {string} from their cart")
+public void the_customer_attempts_to_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Remove the last item from the cart(Cart Management #7)  Time elapsed: 1.374 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {string} unit\\(s) of {string} in their cart")
+public void the_customer_has_unit_s_of_in_their_cart(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes {string} from their cart")
+public void the_customer_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User adds a product to the cart successfully(Shopping Cart Management)  Time elapsed: 1.383 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer adds {int} unit of {string} with ID {string} to their {string}")
+public void the_customer_adds_unit_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's {string} should contain {int} unit\\(s) of {string} with ID {string}")
+public void the_customer_s_should_contain_unit_s_of_with_id(String string, Integer int1, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User tries to add a product that is out of stock(Shopping Cart Management)  Time elapsed: 1.503 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} unit of {string} with ID {string} to their {string}")
+public void the_customer_tries_to_add_unit_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User tries to add more items than available stock(Shopping Cart Management)  Time elapsed: 1.335 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer tries to add {int} units of {string} with ID {string} to their {string}")
+public void the_customer_tries_to_add_units_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's {string} should contain {int} unit\\(s) of {string} with ID {string}")
+public void the_customer_s_should_contain_unit_s_of_with_id(String string, Integer int1, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User attempts to add a product with an invalid product ID(Shopping Cart Management)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer tries to add 1 unit of "product" with ID "INVALID_ID" to their "usercart"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer tries to add {int} unit of {string} with ID {string} to their {string}")
+public void the_customer_tries_to_add_unit_of_with_id_to_their(Integer int1, String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the message {string}")
+public void the_customer_should_see_the_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User views shopping cart with items(Shopping Cart Functionality)  Time elapsed: 1.318 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer's "usercart" contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer's {string} contains {int} unit\\(s) of {string}")
+public void the_customer_s_contains_unit_s_of(String string, Integer int1, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer accesses the cart page")
+public void the_customer_accesses_the_cart_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should see the items displayed")
+public void the_customer_should_see_the_items_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User views empty shopping cart(Shopping Cart Functionality)  Time elapsed: 1.377 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-067.feature:26)
+
+User tries to access shopping cart while logged out(Shopping Cart Functionality)  Time elapsed: 1.297 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer accesses the cart page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer accesses the cart page")
+public void the_customer_accesses_the_cart_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully removing an item from the cart(Cart Item Removal)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} unit of {string}")
+public void the_user_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user removes {string} from their cart")
+public void the_user_removes_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should be redirected to the {string} page")
+public void the_user_should_be_redirected_to_the_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user's cart should be empty")
+public void the_user_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to remove an item that isn't in the cart(Cart Item Removal)  Time elapsed: 1.226 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} unit of {string}")
+public void the_user_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user has {int} unit of {string} in their cart")
+public void the_user_has_unit_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user tries to remove {string} from their cart")
+public void the_user_tries_to_remove_from_their_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to remove an item when the cart is empty(Cart Item Removal)  Time elapsed: 1.244 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} unit of {string}")
+public void the_user_s_cart_contains_unit_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart is empty")
+public void the_user_s_cart_is_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user attempts to remove {string}")
+public void the_user_attempts_to_remove(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully add a product to the cart(Cart Management #8)  Time elapsed: 1.294 sec  <<< ERROR!
+java.lang.IllegalArgumentException: Unknown collection: usercart
+	at com.shashi.test.StepDefinitions.givenCollectionIsEmpty(StepDefinitions.java:194)
+	at ✽.the customer's "usercart" is empty(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-081.feature:20)
+
+Attempt to add a product with insufficient stock(Cart Management #8)  Time elapsed: 1.362 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423084144" has "pquantity" of 1' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to add a product with zero quantity(Cart Management #8)  Time elapsed: 1.324 sec  <<< ERROR!
+java.lang.NullPointerException
+	at com.shashi.test.StepDefinitions.addUnitsToCart(StepDefinitions.java:105)
+	at com.shashi.test.StepDefinitions.whenActorAddsUnitsOrExpressesDemand(StepDefinitions.java:337)
+	at ✽.the customer adds 0 units of "product" to their "cart"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-081.feature:35)
+
+Successfully remove an item from the cart(Cart Management #9)  Time elapsed: 1.577 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a customer has products in their cart")
+public void a_customer_has_products_in_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer removes an item from their cart")
+public void the_customer_removes_an_item_from_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the item should be successfully removed from the cart")
+public void the_item_should_be_successfully_removed_from_the_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product not in the cart(Cart Management #9)  Time elapsed: 1.254 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a customer has products in their cart")
+public void a_customer_has_products_in_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a product with ID {string} is not in the customer's cart")
+public void a_product_with_id_is_not_in_the_customer_s_cart(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove the product from their cart")
+public void the_customer_attempts_to_remove_the_product_from_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("an error message is displayed")
+public void an_error_message_is_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Empty the cart(Cart Management #9)  Time elapsed: 1.285 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a customer has products in their cart")
+public void a_customer_has_products_in_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to remove all items from their cart")
+public void the_customer_attempts_to_remove_all_items_from_their_cart() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the cart should be emptied successfully")
+public void the_cart_should_be_emptied_successfully() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully update cart quantity to a valid number(Update Cart Quantity)  Time elapsed: 1.462 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} units of {string}")
+public void the_user_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user updates the quantity of {string} in their cart to {int}")
+public void the_user_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user's cart should contain {int} unit\\(s) of {string}")
+public void the_user_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Remove item from cart when quantity is set to zero(Update Cart Quantity)  Time elapsed: 1.509 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} units of {string}")
+public void the_user_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user updates the quantity of {string} in their cart to {int}")
+public void the_user_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user's cart should be empty")
+public void the_user_s_cart_should_be_empty() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Display error message when quantity exceeds available stock(Update Cart Quantity)  Time elapsed: 1.409 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is logged in")
+public void the_user_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the user's cart contains {int} units of {string}")
+public void the_user_s_cart_contains_units_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a {string} with ID {string} has {string} of {int}")
+public void a_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the user updates the quantity of {string} in their cart to {int}")
+public void the_user_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User successfully updates the quantity of products in the cart(Update Cart Quantities)  Time elapsed: 1.224 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} units of {string} in their cart")
+public void the_customer_has_units_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives an error message when attempting to set a negative quantity(Update Cart Quantities)  Time elapsed: 1.31 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} units of {string} in their cart")
+public void the_customer_has_units_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User sets the quantity to the maximum allowable limit of the product(Update Cart Quantities)  Time elapsed: 1.28 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has {int} units of {string} in their cart")
+public void the_customer_has_units_of_in_their_cart(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} has a stock quantity of {int}")
+public void the_has_a_stock_quantity_of(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer updates the quantity of {string} in their cart to {int}")
+public void the_customer_updates_the_quantity_of_in_their_cart_to(String string, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer's cart should contain {int} unit\\(s) of {string}")
+public void the_customer_s_cart_should_contain_unit_s_of(Integer int1, String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Add product to cart successfully(Cart Management #1): The step 'the product with ID "P20230423082243" exists' and 3 other step(s) are undefined.(..)
+  Attempt to add out of stock product to cart(Cart Management #1): The step 'the product with ID "P20230423084144" exists' and 2 other step(s) are undefined.(..)
+  Attempt to add negative quantity to cart(Cart Management #1): The step 'the product with ID "P20230423082243" exists' and 1 other step(s) are undefined.(..)
+  Successfully remove a product from the cart(Cart Management #2): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempt to remove a product not in the cart(Cart Management #2): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  Attempt to remove a product that has already been removed(Cart Management #2): The step 'the customer's cart contains 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 3 other step(s) are undefined.(..)
+  Add product to cart successfully(Cart Management #3): The step 'I am logged in as a customer' and 4 other step(s) are undefined.(..)
+  Attempt to add an out-of-stock product(Cart Management #3): The step 'I am logged in as a customer' and 3 other step(s) are undefined.(..)
+  Attempt to add a quantity that exceeds cart limit(Cart Management #3): The step 'I am logged in as a customer' and 3 other step(s) are undefined.(..)
+  Successfully remove a product from the cart(Cart Management #4): Unknown entity type: guest
+  Attempt to remove a product not in the cart(Cart Management #4): Unknown entity type: guest
+  Remove the last quantity of an item in the cart(Cart Management #4): Unknown entity type: guest
+  Add a valid product to the cart(Cart Management #5): Unknown collection: usercart
+  Attempt to add a quantity greater than available stock(Cart Management #5): Unknown collection: usercart
+  Attempt to add zero quantity of a product(Cart Management #5): Unknown collection: usercart
+  Guest user browses products(Guest User Browsing Products): The step 'the guest browses products' and 1 other step(s) are undefined.(..)
+  Guest user tries to add an item to the cart(Guest User Browsing Products): The step 'the guest adds 1 unit of "APPLE iPhone 13 Pro (Graphite, 512 GB)" to their cart' is undefined.(..)
+  Guest user tries to view account-related features(Guest User Browsing Products): The step 'the guest navigates to the user profile page' is undefined.(..)
+  Add product to cart successfully(Cart Management #6): The step 'the product with ID "P20230423082243" exists and has "pquantity" of 5' and 2 other step(s) are undefined.(..)
+  Attempt to add product with insufficient stock(Cart Management #6): The step 'the product with ID "P20230423084144" exists and has "pquantity" of 0' and 1 other step(s) are undefined.(..)
+  Attempt to add more items than available(Cart Management #6): The step 'the product with ID "P20230423084144" exists and has "pquantity" of 1' and 1 other step(s) are undefined.(..)
+  Happy Path - Remove a product from the cart(Cart Management #7): The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.(..)
+  Negative Path - Attempt to remove a product not in the cart(Cart Management #7): The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.(..)
+  Boundary Case - Remove the last item from the cart(Cart Management #7): The step 'the customer has "2" unit(s) of "P20230423082243" in their cart' and 3 other step(s) are undefined.(..)
+  User adds a product to the cart successfully(Shopping Cart Management): The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.(..)
+  User tries to add a product that is out of stock(Shopping Cart Management): The step 'the "product" with ID "P20230423084144" has "pquantity" of 0' and 2 other step(s) are undefined.(..)
+  User tries to add more items than available stock(Shopping Cart Management): The step 'the "product" with ID "P20230423082243" has "pquantity" of 1000' and 3 other step(s) are undefined.(..)
+  User attempts to add a product with an invalid product ID(Shopping Cart Management): The step 'the customer tries to add 1 unit of "product" with ID "INVALID_ID" to their "usercart"' and 1 other step(s) are undefined.(..)
+  User views shopping cart with items(Shopping Cart Functionality): The step 'the customer's "usercart" contains 2 unit(s) of "APPLE iPhone 13 Pro (Graphite, 512 GB)"' and 2 other step(s) are undefined.(..)
+  User views empty shopping cart(Shopping Cart Functionality): Unknown collection: usercart
+  User tries to access shopping cart while logged out(Shopping Cart Functionality): The step 'the customer accesses the cart page' is undefined.(..)
+  Successfully removing an item from the cart(Cart Item Removal): The step 'the user is logged in' and 4 other step(s) are undefined.(..)
+  Attempting to remove an item that isn't in the cart(Cart Item Removal): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  Attempting to remove an item when the cart is empty(Cart Item Removal): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  Successfully add a product to the cart(Cart Management #8): Unknown collection: usercart
+  Attempt to add a product with insufficient stock(Cart Management #8): The step 'the "product" with ID "P20230423084144" has "pquantity" of 1' is undefined.(..)
+  Attempt to add a product with zero quantity(Cart Management #8)
+  Successfully remove an item from the cart(Cart Management #9): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  Attempt to remove a product not in the cart(Cart Management #9): The step 'a customer is logged in' and 4 other step(s) are undefined.(..)
+  Empty the cart(Cart Management #9): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  Successfully update cart quantity to a valid number(Update Cart Quantity): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  Remove item from cart when quantity is set to zero(Update Cart Quantity): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  Display error message when quantity exceeds available stock(Update Cart Quantity): The step 'the user is logged in' and 3 other step(s) are undefined.(..)
+  User successfully updates the quantity of products in the cart(Update Cart Quantities): The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 2 other step(s) are undefined.(..)
+  User receives an error message when attempting to set a negative quantity(Update Cart Quantities): The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 1 other step(s) are undefined.(..)
+  User sets the quantity to the maximum allowable limit of the product(Update Cart Quantities): The step 'the customer has 2 units of "APPLE iPhone 13 Pro (Graphite, 512 GB)" in their cart' and 3 other step(s) are undefined.(..)
+
+Tests run: 46, Failures: 0, Errors: 46, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:26 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:53:55Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

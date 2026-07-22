@@ -1,0 +1,52 @@
+# Search Log - LLM for Acceptance
+Test Automation (BDD/Gherkin)
+** Thành viên :** Nguyễn Hoàng Gia Thanh
+** Ngày thực hiện: ** 2026-06-01
+
+## Chuỗi tìm kiếm (Query Strings)
+
+
+### String A
+** Query nguyên văn : ** ("user story" OR "requirements" OR "natural language") AND ("LLM" OR "GPT" OR "large language model" OR "generative AI") AND ("Gherkin" OR "BDD" OR "acceptance test" OR "test automation")
+
+** Database :** IEEE Xplore
+** Bộ lọc :** Year 2018-2026, English only
+** Ngày search: ** 2026-05-26 17:30
+** Số kết quả: ** 36 papers
+
+** Database :** Semantic Scholar
+** Bộ lọc :** Year 2018-2026, English only
+** Ngày search: ** 2026-05-26 19:30
+** Số kết quả: ** 1 papers
+
+
+
+### String B
+** Query nguyên văn :** ("Gherkin" OR "BDD" OR "acceptance test") AND ("quality" OR "evaluation" OR "semantic similarity" OR "executable" OR "metric") 
+
+** Database :** IEEE Xplore
+** Bộ lọc :** Year 2018-2026, English only
+** Ngày search: ** 2026-05-26 20:30
+** Số kết quả: ** 327 papers
+
+** Database :** Semantic Scholar
+** Bộ lọc :** Year 2018-2026, English only
+** Ngày search: ** 2026-05-26 21:30
+** Số kết quả: ** 17 papers
+
+
+---
+
+
+## Tổng hợp trước dedup
+
+|Database | String | Kết quả |
+|--------|--------|--------|
+|IEEE Xplore | String A | 36 |
+|IEEE Xplore | String B | 327|
+|Semantic Scholar | String A | 1 |
+|Semantic Scholar | String B | 17 |
+|Snowballing (CrossRef) | Phần S | - |
+|** Tổng trước dedup **||** 381 ** |
+|** Sau dedup ** | |** 374 ** |
+| Số bị loại (trùng lặp) | | 7 |

@@ -1,0 +1,348 @@
+{
+  "User Authentication": [
+    {
+      "US_ID": "US-001",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to be able to log in using my email and password, so that I can access my account.",
+      "Preconditions": "User must have an existing account.",
+      "EdgeCases": [
+        "Incorrect password provided",
+        "Email not registered"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user enters valid credentials, when they submit the login form, then they should be redirected to their account dashboard.",
+        "NegativePath": "Given the user enters an incorrect password, when they submit the login form, then an error message should be displayed.",
+        "BoundaryCase": "Given the user leaves both fields empty, when they attempt to submit the form, then an error should prompt them to fill in the required fields."
+      }
+    },
+    {
+      "US_ID": "US-002",
+      "Module": "User Authentication",
+      "UserStory": "As a new user, I want to register an account with my email and password, so that I can log in and make purchases.",
+      "Preconditions": "User must not already have an account.",
+      "EdgeCases": [
+        "Email format is invalid",
+        "Password does not meet complexity requirements"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user provides valid input, when they submit the registration form, then their account should be created successfully.",
+        "NegativePath": "Given the user enters an invalid email format, when they submit the registration form, then an error message should be displayed.",
+        "BoundaryCase": "Given the user enters a password that is too short, when they submit the form, then an error should indicate a minimum length requirement."
+      }
+    },
+    {
+      "US_ID": "US-015",
+      "Module": "User Authentication",
+      "UserStory": "As a customer, I want to edit my personal details, so that my information is current.",
+      "Preconditions": "User must be logged in and have valid details.",
+      "EdgeCases": [
+        "Invalid email format",
+        "Required fields left blank"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user inputs valid information, when they save changes, then their profile information should be updated.",
+        "NegativePath": "Given the user enters an invalid email format, when they save, they should see a validation error.",
+        "BoundaryCase": "Given the user tries to leave required fields empty, when they save changes, an error message should alert them accordingly."
+      }
+    },
+    {
+      "US_ID": "US-016",
+      "Module": "User Authentication",
+      "UserStory": "As an admin, I want to manage user profiles so that I can assist users with their accounts.",
+      "Preconditions": "Admin must be logged in.",
+      "EdgeCases": [
+        "User not found",
+        "Insufficient permissions to edit"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the admin accesses a user's profile, when they make changes, then the user profile should be updated successfully.",
+        "NegativePath": "Given the admin tries to access a profile that does not exist, an error should indicate the user cannot be found.",
+        "BoundaryCase": "Given the admin does not have permission to modify accounts, then attempts should return an appropriate access denied message."
+      }
+    },
+    {
+      "US_ID": "US-021",
+      "Module": "User Authentication",
+      "UserStory": "As a guest, I want to register a new account so that I can log in and access additional features.",
+      "Preconditions": "The registration page is accessible.",
+      "EdgeCases": [
+        "User submits a form with an already registered email.",
+        "User tries to register with an invalid password format."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given I am on the registration page, when I fill in valid details and submit the form, then I should see a success message.",
+        "NegativePath": "Given I am on the registration page, when I fill in a registered email and submit, then I should see an 'Email already in use' message.",
+        "BoundaryCase": "Given I am on the registration page, when I submit the form with empty required fields, then I should see a message prompting me to fill in all fields."
+      }
+    },
+    {
+      "US_ID": "US-022",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to log in to my account so that I can access my shopping cart and past orders.",
+      "Preconditions": "I have a registered account.",
+      "EdgeCases": [
+        "User enters an incorrect password.",
+        "User tries to log in with an unregistered email."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given I am on the login page, when I enter valid credentials and submit, then I should be directed to my user home page.",
+        "NegativePath": "Given I am on the login page, when I enter an unregistered email, then I should see a message saying 'Email not found'.",
+        "BoundaryCase": "Given I am on the login page, when I leave the password field empty, then I should see a message indicating that the password is required."
+      }
+    },
+    {
+      "US_ID": "US-032",
+      "Module": "User Authentication",
+      "UserStory": "As a registered user, I want to update my personal details so that my account information is accurate.",
+      "Preconditions": "I am logged in as a registered user.",
+      "EdgeCases": [
+        "User submits an empty name or email.",
+        "User tries to update with an already registered email."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given I am on my profile page, when I edit my information and submit, then I should see a success message confirming my updates.",
+        "NegativePath": "Given I try to submit with empty fields, then I should see an error message indicating that 'Fields cannot be empty.'.",
+        "BoundaryCase": "Given I attempt to update to an already existing email, then I should see an error stating 'Email already in use.'"
+      }
+    },
+    {
+      "US_ID": "US-033",
+      "Module": "User Authentication",
+      "UserStory": "As a registered user, I want to delete my account so that I can remove my personal information from the system.",
+      "Preconditions": "I am logged in as a registered user.",
+      "EdgeCases": [
+        "User attempts to delete an account that does not exist.",
+        "User cancels the deletion process midway."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given I initiate the deletion process and confirm, then my account should be deleted successfully.",
+        "NegativePath": "Given I try to delete a non-existent account, then I should see an error stating 'Account not found'.",
+        "BoundaryCase": "Given I press cancel during the account deletion confirmation, then I should be redirected back to my profile page."
+      }
+    },
+    {
+      "US_ID": "US-035",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to register with my details so that I can access my account.",
+      "Preconditions": "The user must provide a unique email address.",
+      "EdgeCases": [
+        "Email is already registered",
+        "Some fields are empty"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "When I provide valid details, then I should see a success message indicating registration is complete.",
+        "NegativePath": "When I provide an already registered email, I should see an error message indicating the email is taken.",
+        "BoundaryCase": "When I leave any required field empty, I should see an error message indicating that the field cannot be empty."
+      }
+    },
+    {
+      "US_ID": "US-036",
+      "Module": "User Authentication",
+      "UserStory": "As a registered user, I want to log in using my credentials so that I can access my account.",
+      "Preconditions": "The user must have an existing account with valid credentials.",
+      "EdgeCases": [
+        "User provides incorrect password",
+        "User enters unregistered email"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "When I enter valid email and password, I should be granted access to my account.",
+        "NegativePath": "When I enter an incorrect password, I should see an error message indicating invalid credentials.",
+        "BoundaryCase": "When I enter an empty password, I should receive an error message indicating that the password cannot be blank."
+      }
+    },
+    {
+      "US_ID": "US-044",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to view and edit my profile information so that I can keep my details current.",
+      "Preconditions": "The user must be logged in to access their profile.",
+      "EdgeCases": [
+        "User tries to submit with empty fields",
+        "User tries to change the email to an already registered email"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "When I provide valid updates, my profile information should be updated successfully.",
+        "NegativePath": "When I attempt to update my email to an already existing address, I should be informed that the email is already in use.",
+        "BoundaryCase": "When I leave required fields empty during update, I should see an error message indicating they cannot be blank."
+      }
+    },
+    {
+      "US_ID": "US-048",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to maintain my session so that I don't have to log in repeatedly during my visit.",
+      "Preconditions": "User must be logged in.",
+      "EdgeCases": [
+        "Session expires due to inactivity",
+        "User logs out manually"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "If I remain active, my session should stay active allowing uninterrupted access.",
+        "NegativePath": "If I leave my session idle too long, I should be logged out automatically and prompted to log in again.",
+        "BoundaryCase": "If I manually log out, my session must terminate, preventing further access without re-logging."
+      }
+    },
+    {
+      "US_ID": "US-050",
+      "Module": "User Authentication",
+      "UserStory": "As a system, I want to enforce strong password policies to enhance account security.",
+      "Preconditions": "User is in the registration or password change process.",
+      "EdgeCases": [
+        "User inputs a weak password",
+        "User does not meet length requirements"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "When I enter a strong password, it should be accepted and registered.",
+        "NegativePath": "If I enter a weak password, I should see guidance on how to create a stronger one.",
+        "BoundaryCase": "When my password is exactly at the minimum length, it should be accepted if it meets other criteria."
+      }
+    },
+    {
+      "US_ID": "US-051",
+      "Module": "User Authentication",
+      "UserStory": "As a guest, I want to register with valid credentials so that I can create an account.",
+      "Preconditions": "User provides valid email, name, mobile number, address, pincode, and password.",
+      "EdgeCases": [
+        "Email already registered",
+        "Missing required fields"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given valid registration information, when I register, then I should see a confirmation message.",
+        "NegativePath": "Given an already registered email, when I register, then I should see an error message.",
+        "BoundaryCase": "Given missing password, when I attempt to register, then I should see a field validation error."
+      }
+    },
+    {
+      "US_ID": "US-052",
+      "Module": "User Authentication",
+      "UserStory": "As a user, I want to log in with valid credentials so that I can access my profile.",
+      "Preconditions": "User must have an existing account with valid credentials.",
+      "EdgeCases": [
+        "Incorrect password",
+        "Empty login fields"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given valid credentials, when I log in, then I should be redirected to my profile page.",
+        "NegativePath": "Given incorrect password, when I attempt to log in, then I should see a login error message.",
+        "BoundaryCase": "Given empty login fields, when I attempt to log in, then I should see a prompt to fill in required fields."
+      }
+    },
+    {
+      "US_ID": "US-064",
+      "Module": "User Authentication",
+      "UserStory": "As a Guest, I want to register to the Shopping Cart System so that I can place orders.",
+      "Preconditions": "The user accesses the registration page.",
+      "EdgeCases": [
+        "User provides an already registered email.",
+        "User leaves required fields empty."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user provides valid registration data, When they submit the registration form, Then they receive a success message.",
+        "NegativePath": "Given the password does not match the confirm password, When the user submits the form, Then they receive a 'Password not matching!' message.",
+        "BoundaryCase": "Given the user leaves some fields empty, When they attempt to submit the form, Then they receive specific error messages for each empty field."
+      }
+    },
+    {
+      "US_ID": "US-065",
+      "Module": "User Authentication",
+      "UserStory": "As a Registered User, I want to log in to the system so that I can manage my orders.",
+      "Preconditions": "User must already have registered with valid credentials.",
+      "EdgeCases": [
+        "User enters incorrect credentials.",
+        "User tries to log in with an unregistered email."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user provides valid credentials, When they log in, Then they are redirected to their profile.",
+        "NegativePath": "Given the user enters invalid credentials, When they attempt to log in, Then they receive an error message.",
+        "BoundaryCase": "Given the user leaves the password field empty, When they attempt to submit the form, Then an error message appears."
+      }
+    },
+    {
+      "US_ID": "US-078",
+      "Module": "User Authentication",
+      "UserStory": "As a Registered User, I want to update my profile information to keep it current.",
+      "Preconditions": "User must be logged in.",
+      "EdgeCases": [
+        "User tries to update with invalid data.",
+        "User attempts to leave required fields empty."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given the user enters valid profile information, When they submit the changes, Then their profile is updated successfully.",
+        "NegativePath": "Given the user submits an empty required field, When processed, Then an error message is displayed indicating the required field.",
+        "BoundaryCase": "Given the user tries to update with an unverified email format, When submitted, Then an error message appears."
+      }
+    },
+    {
+      "US_ID": "US-079",
+      "Module": "User Authentication",
+      "UserStory": "As a registered user, I want to log in to my account so that I can access my personalized features.",
+      "Preconditions": "User must have valid credentials.",
+      "EdgeCases": [
+        "User enters incorrect password",
+        "User account is locked due to multiple failed attempts"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given a registered user with valid credentials, When they log in, Then they are redirected to their dashboard.",
+        "NegativePath": "Given a registered user with invalid credentials, When they attempt to log in, Then an error message is displayed.",
+        "BoundaryCase": "Given a user enters their credentials but both fields are empty, When they press login, Then an appropriate error message is displayed."
+      }
+    },
+    {
+      "US_ID": "US-080",
+      "Module": "User Authentication",
+      "UserStory": "As a guest user, I want to register for an account so that I can make purchases.",
+      "Preconditions": "User must provide valid details for registration.",
+      "EdgeCases": [
+        "User tries to register with an existing email",
+        "User enters a malformed email address"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given a guest user with a unique email and valid details, When they register, Then their account is created successfully.",
+        "NegativePath": "Given a guest user with an existing email, When they attempt to register, Then an error message is displayed.",
+        "BoundaryCase": "Given a guest user submits names that exceed the character limit, When they register, Then an appropriate error message is displayed."
+      }
+    },
+    {
+      "US_ID": "US-090",
+      "Module": "User Authentication",
+      "UserStory": "As a guest user, I want to be informed if my login attempt fails so that I can correct my inputs.",
+      "Preconditions": "User must enter credentials.",
+      "EdgeCases": [
+        "User provides an incorrect username",
+        "User's account is suspended"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given a user enters valid credentials, When they attempt to log in, Then they access their account.",
+        "NegativePath": "Given a user enters an incorrect password, When they attempt to log in, Then an error message indicates the failure.",
+        "BoundaryCase": "Given a user attempts to access their account but their account is suspended, When they log in, Then a message explaining the suspension is shown."
+      }
+    },
+    {
+      "US_ID": "US-095",
+      "Module": "User Authentication",
+      "UserStory": "As a registered user, I want to update my profile information to keep my details current.",
+      "Preconditions": "User must be logged in and have valid details to update.",
+      "EdgeCases": [
+        "User submits invalid phone number",
+        "User tries to update with blank fields"
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "Given a user submits valid updates, When they save the changes, Then their profile is updated correctly.",
+        "NegativePath": "Given a user submits blank required fields, When they update, Then an appropriate error message is displayed.",
+        "BoundaryCase": "Given a user enters an invalid phone number format, When they attempt to save, Then an error message indicating format issues is displayed."
+      }
+    },
+    {
+      "US_ID": "US-097",
+      "Module": "User Authentication",
+      "UserStory": "As a guest user, I want to register an account, so that I can access additional features like placing orders.",
+      "Preconditions": "User accesses the registration page and fills in the necessary information.",
+      "EdgeCases": [
+        "User provides an email that is already registered.",
+        "User inputs a password that does not meet the required strength criteria."
+      ],
+      "BDD_Scenarios": {
+        "HappyPath": "User successfully registers and receives a confirmation email.",
+        "NegativePath": "User receives an error message when trying to register with an existing email.",
+        "BoundaryCase": "User submits the registration form with an empty email field."
+      }
+    }
+  ]
