@@ -1,0 +1,35 @@
+# Search Log - LLM for Acceptance
+Test Automation (BDD/Gherkin)
+** Thành viên :** Trần Hoàng Thái
+** Ngày thực hiện: ** 2026-06-01
+
+## Chuỗi tìm kiếm (Query Strings)
+
+
+### String A
+** Query nguyên văn : ** ("Gherkin" OR "BDD") AND ("large language model" OR "LLM") AND ("test generation" OR "test automation")
+
+** Database :** Google Scholar 
+** Bộ lọc :** Year 2018 - 2026
+** Ngày search: ** 2026-06-01 7:30
+** Số kết quả: ** 253 papers
+
+### String B
+** Query nguyên văn :** ("Gherkin" OR "BDD" OR "behaviour-driven development" OR "behavior-driven development") AND ("large language model" OR "LLM" OR "generative AI") AND ("acceptance test" OR "test generation" OR "scenario generation")
+
+** Database :** Google Scholar
+** Bộ lọc :** Year 2018
+** Ngày search: ** 2026-06-01 13:00
+** Số kết quả: ** 346 papers
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+## Tổng hợp trước dedup
+
+|Database | String | Kết quả |
+|--------|--------|--------|
+|Google Scholar | String A | 253 |
+|Google Scholar | String B | 346|
+|** Tổng trước dedup **||** 599 ** |
+|** Sau dedup ** | |** 184 ** |
+| Số bị loại (trùng lặp) | | 415 |

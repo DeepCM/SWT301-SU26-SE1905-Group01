@@ -1,0 +1,472 @@
+Customer receives notification about order status change(Order Notification System #1)  Time elapsed: 1.809 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has active orders")
+public void the_customer_has_active_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("an order status changes")
+public void an_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should receive the message concerning their order")
+public void the_customer_should_receive_the_message_concerning_their_order() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Notification service is down(Order Notification System #1)  Time elapsed: 1.363 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has active orders")
+public void the_customer_has_active_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("an order status changes")
+public void an_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the notification should fail to send")
+public void the_notification_should_fail_to_send() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User has opted out of order notifications(Order Notification System #1)  Time elapsed: 1.365 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has opted out of order notifications")
+public void the_customer_has_opted_out_of_order_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("they should not receive any alert regarding status changes")
+public void they_should_not_receive_any_alert_regarding_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin receives notifications for system events(Admin Notification of System Events)  Time elapsed: 1.25 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'system events occur that require admin attention' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("system events occur that require admin attention")
+public void system_events_occur_that_require_admin_attention() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin is notified")
+public void the_admin_is_notified() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should see all relevant details")
+public void the_admin_should_see_all_relevant_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Notification system failure(Admin Notification of System Events)  Time elapsed: 1.298 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'there is a failure in the notification system' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("there is a failure in the notification system")
+public void there_is_a_failure_in_the_notification_system() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin expects to receive alerts about critical order events")
+public void the_admin_expects_to_receive_alerts_about_critical_order_events() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should miss alerts about critical order events")
+public void the_admin_should_miss_alerts_about_critical_order_events() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin overloaded with notifications(Admin Notification of System Events)  Time elapsed: 1.434 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an administrator is overloaded with notifications' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an administrator is overloaded with notifications")
+public void an_administrator_is_overloaded_with_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("important alerts are sent")
+public void important_alerts_are_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the delivery of important alerts may be compromised")
+public void the_delivery_of_important_alerts_may_be_compromised() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives notification when order status changes(Order Notification System #2)  Time elapsed: 1.34 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has opted in for notifications")
+public void the_customer_has_opted_in_for_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has placed an order with ID {string}")
+public void the_customer_has_placed_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status for order ID {string} changes")
+public void the_order_status_for_order_id_changes(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should receive a notification regarding the update")
+public void the_customer_should_receive_a_notification_regarding_the_update() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User does not receive notification when there are no orders(Order Notification System #2)  Time elapsed: 1.535 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has opted in for notifications")
+public void the_customer_has_opted_in_for_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has no orders")
+public void the_customer_has_no_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should not receive any notifications")
+public void the_customer_should_not_receive_any_notifications() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User is prompted to update notification preferences if not set(Order Notification System #2)  Time elapsed: 1.646 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer has placed an order with ID "TR10001"' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the customer has placed an order with ID {string}")
+public void the_customer_has_placed_an_order_with_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer has not set notification preferences")
+public void the_customer_has_not_set_notification_preferences() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status for order ID {string} changes")
+public void the_order_status_for_order_id_changes(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer should be prompted to update their notification preferences")
+public void the_customer_should_be_prompted_to_update_their_notification_preferences() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives email update when order status changes(Email Notifications for Order Status Updates)  Time elapsed: 1.331 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user is opted-in and their email is valid' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user is opted-in and their email is valid")
+public void the_user_is_opted_in_and_their_email_is_valid() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order status changes")
+public void the_order_status_changes() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("they receive an email update")
+public void they_receive_an_email_update() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User has unsubscribed from email notifications(Email Notifications for Order Status Updates)  Time elapsed: 1.342 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the user has unsubscribed' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the user has unsubscribed")
+public void the_user_has_unsubscribed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a status update occurs")
+public void a_status_update_occurs() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("no email is sent")
+public void no_email_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Email service is down when an email should be sent(Email Notifications for Order Status Updates)  Time elapsed: 1.291 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the email service is down' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the email service is down")
+public void the_email_service_is_down() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("an email should be sent")
+public void an_email_should_be_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should not receive the notification and an error logged")
+public void the_user_should_not_receive_the_notification_and_an_error_logged() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives email notification after successful order placement(Order Confirmation Email Notifications)  Time elapsed: 1.339 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order confirmation email is sent")
+public void the_order_confirmation_email_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer receives an email notification")
+public void the_customer_receives_an_email_notification() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User with invalid email does not receive email notification(Order Confirmation Email Notifications)  Time elapsed: 1.373 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the customer's email is invalid")
+public void the_customer_s_email_is_invalid() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order confirmation is attempted to be sent")
+public void the_order_confirmation_is_attempted_to_be_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("an error message is displayed in logs")
+public void an_error_message_is_displayed_in_logs() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User sees notification message when email cannot be sent due to server issues(Order Confirmation Email Notifications)  Time elapsed: 1.403 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the email server is down")
+public void the_email_server_is_down() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the order confirmation is attempted to be sent")
+public void the_order_confirmation_is_attempted_to_be_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the customer sees a message indicating notification issues")
+public void the_customer_sees_a_message_indicating_notification_issues() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User receives promotional email after opting in(Promotional Email Campaigns)  Time elapsed: 1.523 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user with email "user@example.com" has opted in for promotional emails' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a user with email {string} has opted in for promotional emails")
+public void a_user_with_email_has_opted_in_for_promotional_emails(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a promotional email campaign is sent")
+public void a_promotional_email_campaign_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should receive the promotional email")
+public void the_user_should_receive_the_promotional_email() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+User does not receive promotional email after opting out(Promotional Email Campaigns)  Time elapsed: 1.45 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user with email "user@example.com" has opted out of promotional emails' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a user with email {string} has opted out of promotional emails")
+public void a_user_with_email_has_opted_out_of_promotional_emails(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a promotional email campaign is sent")
+public void a_promotional_email_campaign_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the user should not receive the promotional email")
+public void the_user_should_not_receive_the_promotional_email() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Error logged for invalid email address(Promotional Email Campaigns)  Time elapsed: 1.54 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a user with an invalid email address "invalid-email"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a user with an invalid email address {string}")
+public void a_user_with_an_invalid_email_address(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("a promotional email is sent")
+public void a_promotional_email_is_sent() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the error should be logged due to delivery failure")
+public void the_error_should_be_logged_due_to_delivery_failure() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Customer receives notification about order status change(Order Notification System #1): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  Notification service is down(Order Notification System #1): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  User has opted out of order notifications(Order Notification System #1): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Admin receives notifications for system events(Admin Notification of System Events): The step 'system events occur that require admin attention' and 2 other step(s) are undefined.(..)
+  Notification system failure(Admin Notification of System Events): The step 'there is a failure in the notification system' and 2 other step(s) are undefined.(..)
+  Admin overloaded with notifications(Admin Notification of System Events): The step 'an administrator is overloaded with notifications' and 2 other step(s) are undefined.(..)
+  User receives notification when order status changes(Order Notification System #2): The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.(..)
+  User does not receive notification when there are no orders(Order Notification System #2): The step 'the customer has opted in for notifications' and 3 other step(s) are undefined.(..)
+  User is prompted to update notification preferences if not set(Order Notification System #2): The step 'the customer has placed an order with ID "TR10001"' and 3 other step(s) are undefined.(..)
+  User receives email update when order status changes(Email Notifications for Order Status Updates): The step 'the user is opted-in and their email is valid' and 2 other step(s) are undefined.(..)
+  User has unsubscribed from email notifications(Email Notifications for Order Status Updates): The step 'the user has unsubscribed' and 2 other step(s) are undefined.(..)
+  Email service is down when an email should be sent(Email Notifications for Order Status Updates): The step 'the email service is down' and 2 other step(s) are undefined.(..)
+  User receives email notification after successful order placement(Order Confirmation Email Notifications): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  User with invalid email does not receive email notification(Order Confirmation Email Notifications): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  User sees notification message when email cannot be sent due to server issues(Order Confirmation Email Notifications): The step 'a customer is logged in' and 3 other step(s) are undefined.(..)
+  User receives promotional email after opting in(Promotional Email Campaigns): The step 'a user with email "user@example.com" has opted in for promotional emails' and 2 other step(s) are undefined.(..)
+  User does not receive promotional email after opting out(Promotional Email Campaigns): The step 'a user with email "user@example.com" has opted out of promotional emails' and 2 other step(s) are undefined.(..)
+  Error logged for invalid email address(Promotional Email Campaigns): The step 'a user with an invalid email address "invalid-email"' and 2 other step(s) are undefined.(..)
+
+Tests run: 18, Failures: 0, Errors: 18, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  40.216 s
+[[1;34mINFO[m] Finished at: 2026-07-15T08:10:18Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

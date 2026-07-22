@@ -1,0 +1,68 @@
+# Research Pipeline: DeepSeek-R1 for BDD/Gherkin Scenario Generation with Abstract-Class Hallucination Mitigation
+
+**Research Title (Proposed):** Enhancing BDD Scenario Generation Using DeepSeek-R1 with Abstract-Class Hallucination Mitigation and Validated LLM-as-Evaluator
+
+**Author:** Nguyễn Hoàng Gia Thanh  
+**Date:** 2026-06-10
+
+## Overall Research Pipeline
+This research follows a systematic empirical pipeline that builds upon existing work (e.g., Rathnayake et al., 2026) while addressing the identified **GAP-T** by integrating three novel elements: **DeepSeek-R1 as generator**, **abstract-class filtering** for hallucination mitigation, and **LLM-as-evaluator validated with human judgment (Spearman ρ)**.
+
+### 1. Problem Identification & Gap Analysis
+- Review literature on LLM-based BDD/Gherkin generation.
+- Establish the primary gap (GAP-T): No existing study combines DeepSeek-R1 as generator + abstract-class hallucination mitigation + validated LLM evaluator.
+- Define secondary gaps (GAP-M and GAP-D).
+- Present motivating example and practical challenges in manual BDD scenario creation.
+
+### 2. Dataset Preparation
+- Use the **public dataset** from Rathnayake et al. (2026) containing 500 real-world user stories, requirement descriptions, and expert-written BDD scenarios (from IntelligenceBank).
+- Optionally augment with additional samples from open sources or synthetic data to increase domain diversity.
+- Preprocess data: standardize format, clean noise, and prepare pairs of (User Story + Requirement Description → Ground-truth Gherkin).
+
+### 3. Proposed Method Design (Core Contribution)
+- **Generator**: DeepSeek-R1 (or distilled version for local running) as the primary model for generating Gherkin/BDD scenarios.
+- **Hallucination Mitigation Module** (Novel Component):
+  - Extract abstract classes/concepts from input requirements.
+  - Filter/validate each generated Gherkin step to ensure it traces back to the input (abstract-class filtering).
+  - Reject or regenerate steps that fail the traceability check.
+- **Prompt Engineering**: Experiment with Zero-shot, Few-shot, and Chain-of-Thought prompting tailored for DeepSeek-R1.
+- **Output**: Structured Gherkin scenarios (Given-When-Then).
+
+### 4. Experiment Execution
+- Generate BDD scenarios using different configurations:
+  - With vs. Without abstract-class hallucination mitigation.
+  - Different prompting techniques.
+  - Varying model parameters (temperature, top_p).
+- Run multiple iterations (e.g., 3 runs) for statistical reliability.
+
+### 5. Multi-dimensional Evaluation
+- **Automated Metrics**: BLEU, METEOR, ROUGE-L, BERTScore, Sentence-BERT, etc.
+- **LLM-as-Evaluator**: Use DeepSeek-R1 (or another strong model) to rate generated scenarios on a 5-point scale.
+- **Human Evaluation**: Recruit 4–6 experienced QA professionals to evaluate a representative sample (e.g., 200–300 scenarios).
+- **Correlation Analysis**: Compute Spearman’s ρ between LLM evaluator scores and human judgments to validate the evaluator.
+
+### 6. Analysis & Comparison
+- Compare performance:
+  - Baseline (standard DeepSeek-R1 without mitigation).
+  - Proposed approach (with abstract-class filtering).
+- Analyze impact on hallucination rate, semantic correctness, and traceability.
+- Evaluate correlation strength of the LLM evaluator (target: ρ ≥ 0.60).
+
+### 7. Discussion, Threats to Validity & Conclusion
+- Discuss practical implications, limitations, and industrial applicability.
+- Address threats (dataset bias, model version, generalizability).
+- Summarize contributions and suggest future work (multi-scenario generation, larger multi-domain datasets, integration into CI/CD).
+
+---
+
+**Key Novelty Highlights (for your GAP-T)**:
+- First study using **DeepSeek-R1 as the main generator** for BDD scenarios.
+- Introduction of **abstract-class filtering** mechanism for hallucination control.
+- Rigorous validation of **LLM-as-evaluator** using Spearman correlation with human experts.
+
+**Feasibility Notes**:
+- Start with distilled DeepSeek-R1 (7B/14B) for local experiments.
+- Leverage the existing public dataset for reproducibility.
+- Timeline-friendly for a university thesis.
+
+This pipeline directly addresses your identified gaps while maintaining a clear, academic structure similar to the reference paper.

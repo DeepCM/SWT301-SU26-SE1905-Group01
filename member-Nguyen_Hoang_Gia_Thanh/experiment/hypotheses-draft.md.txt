@@ -1,0 +1,59 @@
+# Hypotheses Draft - LLM-Based BDD Scenario Generation with Hallucination Mitigation
+Ngày: 2026-06-07
+
+## RQ1 - Semantic Quality (Absolute Threshold)
+
+**RQ1:** "Với 200 user stories và requirement descriptions từ dataset Rathnayake et al. (2026), pipeline DeepSeek-R1 zero-shot (temperature=0, top_p=1.0) kết hợp abstract-class-based hallucination mitigation có tạo BDD Gherkin scenario đạt BERTScore F1 ≥ 0.80 so với expert-written reference scenarios không?"
+
+**H0:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation KHÔNG đạt median BERTScore F1 ≥ 0.80 so với expert-written BDD scenarios trong dataset Rathnayake et al. (2026)
+
+**H1:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation ĐẠT median BERTScore F1 ≥ 0.80 so với expert-written BDD scenarios trong dataset Rathnayake et al. (2026)
+
+**Statistical test dự kiến:** Wilcoxon signed-rank test, one-sample, so median BERTScore F1 của 200 scenarios với ngưỡng 0.80 (α = 0.05)
+
+---
+
+## RQ2 - Syntactic Correctness (Absolute Threshold)
+
+**RQ2:** "Với 200 user stories và requirement descriptions từ dataset Rathnayake et al. (2026), pipeline DeepSeek-R1 zero-shot (temperature=0, top_p=1.0) kết hợp abstract-class-based hallucination mitigation có tạo BDD Gherkin scenario đạt tỷ lệ syntactic correctness ≥ 85% không?"
+
+**H0:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation KHÔNG đạt tỷ lệ syntactic correctness ≥ 85% trên 200 generated Gherkin scenarios (tức là số scenario syntactically correct < 170/200)
+
+**H1:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation ĐẠT tỷ lệ syntactic correctness ≥ 85% trên 200 generated Gherkin scenarios (tức là số scenario syntactically correct ≥ 170/200)
+
+**Statistical test dự kiến:** Binomial exact test, so tỷ lệ quan sát với p0 = 0.85 (α = 0.05)
+
+---
+
+## RQ3 - Comparative (Pipeline vs. Baseline System)
+
+**RQ3:** "Với 200 user stories và requirement descriptions từ dataset Rathnayake et al. (2026), pipeline DeepSeek-R1 zero-shot với hallucination mitigation có tạo BDD Gherkin scenario có BERTScore F1 cao hơn có ý nghĩa thống kê so với GPT-4o zero-shot không có hallucination mitigation (baseline từ Rathnayake et al. 2026) không?"
+
+**H0:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation KHÔNG tạo ra BDD scenarios có median BERTScore F1 cao hơn có ý nghĩa thống kê so với GPT-4o zero-shot không có hallucination mitigation trên cùng 200 input
+
+**H1:** Pipeline DeepSeek-R1 zero-shot với hallucination mitigation tạo ra BDD scenarios có median BERTScore F1 CAO HƠN có ý nghĩa thống kê so với GPT-4o zero-shot không có hallucination mitigation trên cùng 200 input
+
+**Statistical test dự kiến:** Mann-Whitney U test, two-sample independent, so phân phối BERTScore F1 của 2 system trên cùng tập 200 input (α = 0.05)
+
+---
+
+## RQ4 - LLM-as-Evaluator Validity (Absolute Threshold)
+
+**RQ4:** "Với 200 BDD scenarios được sinh bởi pipeline DeepSeek-R1, DeepSeek-as-evaluator có đạt điểm trung bình ≥ 3.8/5.0 và Spearman ρ ≥ 0.60 so với human spot-check trên 30 scenarios không?"
+
+**H0:** DeepSeek-as-evaluator KHÔNG đạt đồng thời: (1) median score ≥ 3.8/5.0 trên 200 scenarios VÀ (2) Spearman ρ ≥ 0.60 so với human judgment trên 30 scenarios spot-check
+
+**H1:** DeepSeek-as-evaluator ĐẠT đồng thời: (1) median score ≥ 3.8/5.0 trên 200 scenarios VÀ (2) Spearman ρ ≥ 0.60 so với human judgment trên 30 scenarios spot-check
+
+**Statistical test dự kiến:** Wilcoxon signed-rank test (median score vs. ngưỡng 3.8, α = 0.05); Spearman correlation test (ρ vs. ngưỡng 0.60, α = 0.05)
+
+---
+
+## Bảng tóm tắt
+
+| RQ | Loại claim | Metric | Threshold | Statistical test | Nguồn threshold |
+|---|---|---|---|---|---|
+| RQ1 | Absolute threshold | BERTScore F1 | ≥ 0.80 | Wilcoxon signed-rank | Case 2: floor = 89.46, Rathnayake et al. (2026), downscoped |
+| RQ2 | Absolute threshold | Syntactic correctness % | ≥ 85% (≥ 170/200) | Binomial exact test | Case 2: floor = 93.3%, Fonseca et al. (2025), downscoped |
+| RQ3 | Comparative | BERTScore F1 | GPT-4o zero-shot baseline | Mann-Whitney U | Comparative — không có threshold tuyệt đối |
+| RQ4 | Absolute threshold | LLM-evaluator score + Spearman ρ | ≥ 3.8/5.0 và ρ ≥ 0.60 | Wilcoxon + Spearman test | Case 2: floor = 3.72 và 0.53, Rathnayake et al. (2026) |

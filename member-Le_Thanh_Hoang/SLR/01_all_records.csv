@@ -1,0 +1,161 @@
+id,Title,Author,Publication Year,Venue,Stearch_string
+1,Enhancing Security Control Production With Generative AI,"Ling, Chen; Ghashami, Mina; Gao, Vianne; Torkamani, Ali; Vaulin, Ruslan; Mangam, Nivedita; Jain, Bhavya; Diwan, Farhan; SS, Malini; Cheng, Mingrui; Kumar, Shreya Tarur; Candelario, Felix",2024,arXiv,String A
+2,Exploring LLMs Impact on Student-Created User Stories and Acceptance Testing in Software Development,"Brockenbrough, Allan; Feild, Henry; Salinas, Dominic",2025,arXiv,String A
+3,From What to How: Bridging User Requirements with Software Development Using Large Language Models,"He, Xiao; Chen, Ru; Cao, Jialun",2026,arXiv,String A
+4,Private GPTs for LLM-driven testing in software development and machine learning,"Jagielski, Jakub; Rojas, Consuelo; Abel, Markus",2025,arXiv,String A
+5,Towards Autoformalization of LLM-generated Outputs for Requirement Verification,"Gupte, Mihir; S, Ramesh",2025,arXiv,String A
+6,GenAI-based test case generation and execution in SDV platform,"Zyberaj, Denesa; Mazur, Lukasz; Petrovic, Nenad; Verma, Pankhuri; Hirmer, Pascal; Slama, Dirk; Cheng, Xiangwei; Knoll, Alois",2025,arXiv,String A
+7,Req2Road: A GenAI Pipeline for SDV Test Artifact Generation and On-Vehicle Execution,"Zyberaj, Denesa; Mazur, Lukasz; Hirmer, Pascal; Petrovic, Nenad; Aiello, Marco; Knoll, Alois",2026,arXiv,String A
+8,The Potential of LLMs in Automating Software Testing: From Generation to Reporting,"Sherifi, Betim; Slhoub, Khaled; Nembhard, Fitzroy",2024,arXiv,String A
+9,Empowering Agile-Based Generative Software Development through Human-AI Teamwork,"Zhang, Sai; Xing, Zhenchang; Guo, Ronghui; Xu, Fangzhou; Chen, Lei; Zhang, Zhaoyuan; Zhang, Xiaowang; Feng, Zhiyong; Zhuang, Zhiqiang",2024,arXiv,String A
+10,Acceptance Test Generation with Large Language Models: An Industrial Case Study,"Ferreira, Margarida; Viegas, Luis; Faria, Joao Pascoal; Lima, Bruno",2025,arXiv,String A
+11,Shift-Up: A Framework for Software Engineering Guardrails in AI-native Software Development -- Initial Findings,"Lipsanen, Petrus; Rannikko, Liisa; Christophe, François; Kalliokoski, Konsta; Stirbu, Vlad; Mikkonen, Tommi",2026,arXiv,String A
+12,APITestGenie: Generating Web API Tests from Requirements and API Specifications with LLMs,"Pereira, André; Lima, Bruno; Faria, João Pascoal",2026,arXiv,String A
+13,Behaviour Driven Development Scenario Generation with Large Language Models,"Rathnayake, Amila; Shahin, Mojtaba; Abaei, Golnoush",2026,arXiv,String A
+14,"Automated structural testing of LLM-based agents: methods, framework, and case studies","Kohl, Jens; Kruse, Otto; Mostafa, Youssef; Luckow, Andre; Schroer, Karsten; Riedl, Thomas; French, Ryan; Katz, David; Luitz, Manuel P.; Takher, Tanrajbir; Friedl, Ken E.; Laurent-Winter, Céline",2026,arXiv,String A
+15,LLM-based Behaviour Driven Development for Hardware Design,"Drechsler, Rolf; Liu, Qian",2025,arXiv,String A
+16,Technique to Baseline QE Artefact Generation Aligned to Quality Metrics,"Farchi, Eitan; Nayak, Kiran; Majumdar, Papia Ghosh; Route, Saritha",2025,arXiv,String A
+17,Streamlining Acceptance Test Generation for Mobile Applications Through Large Language Models: An Industrial Case Study,"Fonseca, Pedro Luís; Lima, Bruno; Faria, João Pascoal",2025,arXiv,String A
+18,E2Edev: Benchmarking Large Language Models in End-to-End Software Development Task,"Liu, Jingyao; Huang, Chen; Guan, Zhizhao; Lei, Wenqiang; Deng, Yang",2026,arXiv,String A
+19,GenIA-E2ETest: A Generative AI-Based Approach for End-to-End Test Automation,"Júnior, Elvis; Valejo, Alan; Valverde-Rebaza, Jorge; Neves, Vânia de Oliveira",2025,arXiv,String A
+20,DriveQA: Passing the Driving Knowledge Test,"Wei, Maolin; Liu, Wanzhou; Ohn-Bar, Eshed",2025,arXiv,String A
+21,From Law to Gherkin: A Human-Centred Quasi-Experiment on the Quality of LLM-Generated Behavioural Specifications from Food-Safety Regulations,"Hassani, Shabnam; Sabetzadeh, Mehrdad; Amyot, Daniel",2026,arXiv,String A
+22,Text to model via SysML: Automated generation of dynamical system computational models from unstructured natural language text via enhanced System Modeling Language diagrams,"Hendricks, Matthew Anderson; Cicirello, Alice",2026,arXiv,String A
+23,Towards Explainable AI: Multi-Modal Transformer for Video-based Image Description Generation,"Agarwal, Lakshita; Verma, Bindu",2026,arXiv,String A
+24,Are Autonomous Web Agents Good Testers?,"Chevrot, Antoine; Vernotte, Alexandre; Falleri, Jean-Rémy; Blanc, Xavier; Legeard, Bruno",2025,arXiv,String A
+25,GIFT: A Framework Towards Global Interpretable Faithful Textual Explanations of Vision Classifiers,"Zablocki, Éloi; Gerard, Valentin; Cardiel, Amaia; Gaussier, Eric; Cord, Matthieu; Valle, Eduardo",2026,arXiv,String A
+26,APITestGenie: Automated API Test Generation through Generative AI,"Pereira, André; Lima, Bruno; Faria, João Pascoal",2024,arXiv,String A
+27,From Prompts to Pavement Through Time: Temporal Grounding in Agentic Scene-to-Plan Reasoning,Ahmed Y. Gado; Omar Y. Goba; Alaa Hassanein; Catherine M. Elias; Ahmed Hussein,2026,arXiv,String B
+28,Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents,Sanderson Oliveira de Macedo; Ronaldo Martins da Costa,2026,arXiv,String B
+29,From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements,Yuxuan Wan; Tingshuo Liang; Jiakai Xu; Jingyu Xiao; Yintong Huo; Michael R Lyu,2026,arXiv,String B
+30,GenAI-FDIA: Physics-Informed Generative Models for False Data Injection Attacks,Mohammad A. Razzaque; Muta Tah Hira,2026,arXiv,String B
+31,QSeqSim: A Symbolic Simulator for Qiskit While Loops Using Sequential Quantum Circuits,Zihao Li; Ji Guan; Mingsheng Ying,2026,arXiv,String B
+32,Mining Subscenario Refactoring Opportunities in Behaviour-Driven Software Test Suites: ML Classifiers and LLM-Judge Baselines,Ali Hassaan Mughal; Noor Fatima; Muhammad Bilal,2026,arXiv,String B
+33,Probabilistic Object Detection with Conformal Prediction,Christopher Ries; Moussa Kassem Sbeyti; Nicolas Bianco; Nadja Klein,2026,arXiv,String B
+34,Taklif.AI: LLM-Powered Platform for Interest-Based Personalized College Assignments,Zaki Kurdya; Mohammed Zuqlam; Salem Amassi; Shady Telbany; Motaz Saad,2026,arXiv,String B
+35,An End-to-End Decision-Aware Multi-Scale Attention-Based Model for Explainable Autonomous Driving,Maryam Sadat Hosseini Azad; Shahriar Baradaran Shokouhi; Amir Abbas Hamidi Imani; Shahin Atakishiyev; Randy Goebel,2026,arXiv,String B
+36,Compressing ACAS-Xu Lookup Tables with Binary Decision Diagrams,Martin Boniol; Julien Brunel; Jean-Baptiste Chaudron; Christophe Garion; Xavier Thirioux,2026,arXiv,String B
+37,Security Is Relative: Training-Free Vulnerability Detection via Multi-Agent Behavioral Contract Synthesis,Yongchao Wang; Zhiqiu Huang,2026,arXiv,String B
+38,WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models,Xinping Lei; Xinyu Che; Junqi Xiong; Chenchen Zhang; Yukai Huang; Chenyu Zhou; Haoyang Huang; Minghao Liu; Letian Zhu; Hongyi Ye; Jinhua Hao; Ken Deng; Zizheng Zhan; Han Li; Dailin Li; Yifan Yao; Ming Sun; Zhaoxiang Zhang; Jiaheng Liu,2026,arXiv,String B
+39,Project Prometheus: Bridging the Intent Gap in Agentic Program Repair via Reverse-Engineered Executable Specifications,Yongchao Wang; Zhiqiu Huang,2026,arXiv,String B
+40,SMT with Uninterpreted Functions and Monotonicity Constraints in Systems Biology,Ondřej Huvar; Martin Jonáš; Samuel Pastva,2026,arXiv,String B
+41,FoE: Forest of Errors Makes the First Solution the Best in Large Reasoning Models,Kehan Jiang; Haonan Dong; Zhaolu Kang; Zhengzhou Zhu; Guojie Song,2026,arXiv,String B
+42,Semi-Supervised Learning with Balanced Deep Representation Distributions,Changchun Li; Ximing Li; Bingjie Zhang; Wenting Wang; Jihong Ouyang,2026,arXiv,String B
+43,Dynamic Boolean Synthesis with Zero-suppressed Decision Diagrams,Yi Lin; Moshe Y. Vardi,2025,arXiv,String B
+44,FastLEC: Parallel Datapath Equivalence Checking with Hybrid Engines,Xindi Zhang; Furong Ye; Zhihan Chen; Shaowei Cai,2025,arXiv,String B
+45,"LLM-as-a-Judge for Scalable Test Coverage Evaluation: Accuracy, Operational Reliability, and Cost",Donghao Huang; Shila Chew; Anna Dutkiewicz; Zhaoxia Wang,2025,arXiv,String B
+46,BDD2Seq: Enabling Scalable Reversible-Circuit Synthesis via Graph-to-Sequence Learning,Mingkai Miao; Jianheng Tang; Guangyu Hu; Hongce Zhang,2025,arXiv,String B
+47,GRAID: Enhancing Spatial Reasoning of VLMs Through High-Fidelity Data Generation,Karim Elmaaroufi; Liheng Lai; Justin Svegliato; Yutong Bai; Sanjit A. Seshia; Matei Zaharia,2025,arXiv,String B
+48,LatticeHashForest: An Efficient Data Structure for Repetitive Data and Operations,Anamitra Ghorui; Uday P. Khedker,2025,arXiv,String B
+49,Structural effects of boron doping in diamond crystals for gamma-ray light-source applications: Insights from molecular dynamics simulations,Matthew D. Dickers; Felipe Fantuzzi; Nigel J. Mason; Gennady B. Sushko; Andrei V. Korol; Andrey V. Solov'yov,2025,arXiv,String B
+50,Fair Resource Allocation for Fleet Intelligence,Oguzhan Baser; Kaan Kale; Po-han Li; Sandeep Chinchali,2025,arXiv,String B
+51,VISTA: Vision-Language Imitation of Situational Thinking and Attention for Human-Like Driver Focus in Dynamic Environments,Kaiser Hamid; Khandakar Ashrafi Akbar; Nade Liang,2025,arXiv,String B
+52,Think Like an Engineer: A Neuro-Symbolic Collaboration Agent for Generative Software Requirements Elicitation and Self-Review,Sai Zhang; Zhenchang Xing; Jieshan Chen; Dehai Zhao; Zizhong Zhu; Xiaowang Zhang; Zhiyong Feng; Xiaohong Li,2025,arXiv,String B
+53,An Efficient Algorithm for Generating Minimal Unique-Cause MC/DC Test cases for Singular Boolean Expressions,Robin Lee; Youngho Nam,2025,arXiv,String B
+54,Collaborative Trustworthiness for Good Decision Making in Autonomous Systems,Selma Saidi; Omar Laimona; Christoph Schmickler; Dirk Ziegenbein,2025,arXiv,String B
+55,Bounded Model Checking of RISC-V Machine Code with Context-Free-Language Ordered Binary Decision Diagrams,Anna Bolotina; Christoph M. Kirsch; Stefanie Muroya Lei; Matthias Pleschinger,2025,arXiv,String B
+56,"Multimodal Framework for Explainable Autonomous Driving: Integrating Video, Sensor, and Textual Data for Enhanced Decision-Making and Transparency",Abolfazl Zarghani; Amirhossein Ebrahimi; Amir Malekesfandiari,2025,arXiv,String B
+57,Automated Behaviour-Driven Acceptance Testing of Robotic Systems,Minh Nguyen; Sebastian Wrede; Nico Hochgeschwender,2025,arXiv,String B
+58,Behavior Driven Development for 3D Games,Fernando Pastor Ricós; Beatriz Marín; I. S. W. B. Prasetya; Tanja E. J. Vos; Joseph Davidson; Karel Hovorka,2025,arXiv,String B
+59,Challenges and Practices in Quantum Software Testing and Debugging: Insights from Practitioners,Jake Zappin; Trevor Stalnaker; Oscar Chaparro; Denys Poshyvanyk,2025,arXiv,String B
+60,Metropolis-Hastings Sampling for 3D Gaussian Reconstruction,Hyunjin Kim; Haebeom Jung; Jaesik Park,2025,arXiv,String B
+61,Accurate Estimation of Mutual Information in High Dimensional Data,Eslam Abdelaleem; K. Michael Martini; Ilya Nemenman,2025,arXiv,String B
+62,Designing and Implementing Robust Test Automation Frameworks using Cucumber BDD and Java,Srikanth Srinivas; Lagan Goel,2025,arXiv,String B
+63,Rethink Repeatable Measures of Robot Performance with Statistical Query,Bowen Weng; Linda Capito; Guillermo A. Castillo; Dylan Khor,2025,arXiv,String B
+64,Computing Time-varying Network Reliability using Binary Decision Diagrams,Yu Nakahata; Shun Arizono; Shoji Kasahara,2025,arXiv,String B
+65,Adaptive Local Clustering over Attributed Graphs,Haoran Zheng; Renchi Yang; Jianliang Xu,2025,arXiv,String B
+66,An Autonomous RL Agent Methodology for Dynamic Web UI Testing in a BDD Framework,Ali Hassaan Mughal,2025,arXiv,String B
+67,Revisiting Out-of-Distribution Detection in Real-time Object Detection: From Benchmark Pitfalls to a New Mitigation Paradigm,Changshun Wu; Weicheng He; Chih-Hong Cheng; Xiaowei Huang; Saddek Bensalem,2025,arXiv,String B
+68,Improvement of Morphology and Electrical Properties of Boron-doped Diamond Films via Seeding with HPHT Nanodiamonds Synthesized from 9-Borabicyclononane,Stepan Stehlik; Stepan Potocky; Katerina Aubrechtova Dragounova; Petr Belsky; Rostislav Medlin; Andrej Vincze; Evgeny A. Ekimov; Alexander Kromka,2025,arXiv,String B
+69,AxMED: Formal Analysis and Automated Design of Approximate Median Filters using BDDs,Vojtech Mrazek; Zdenek Vasicek,2025,arXiv,String B
+70,Towards Robust Unsupervised Attention Prediction in Autonomous Driving,Mengshi Qi; Xiaoyang Bi; Pengfei Zhu; Huadong Ma,2025,arXiv,String B
+71,Modified Condition/Decision Coverage in the GNU Compiler Collection,Jørgen Kvalsvik,2025,arXiv,String B
+72,Test Schedule Generation for Acceptance Testing of Mission-Critical Satellite Systems,Raphaël Ollando; Seung Yeob Shin; Mario Minardi; Nikolas Sidiropoulos,2025,arXiv,String B
+73,A Comparative Study on the Impact of Test-Driven Development (TDD) and Behavior-Driven Development (BDD) on Enterprise Software Delivery Effectiveness,Jun Cui,2024,arXiv,String B
+74,STOP! Camera Spoofing via the in-Vehicle IP Network,Dror Peri; Avishai Wool,2024,arXiv,String B
+75,Design and Test of Small Mirror Supports for Harsh Environments,Ruby Huie; Austin Mears; Manny Montoya; Dan Vargas; Grant West; Daniel Hofstadter; Ewan S. Douglas,2024,arXiv,String B
+76,Software Verification with CPAchecker 3.0: Tutorial and User Guide (Extended Version),Daniel Baier; Dirk Beyer; Po-Chun Chien; Marie-Christine Jakobs; Marek Jankola; Matthias Kettl; Nian-Ze Lee; Thomas Lemberger; Marian Lingsch-Rosenfeld; Henrik Wachowitz; Philipp Wendler,2024,arXiv,String B
+77,Statistical comparison of quality attributes_a range-based approach,Gerhard Gössler; Vera Hofer; Hans Manner; Walter Goessler,2024,arXiv,String B
+78,Which Combination of Test Metrics Can Predict Success of a Software Project? A Case Study in a Year-Long Project Course,Marina Filipovic; Fabian Gilson,2024,arXiv,String B
+79,A-BDD: Leveraging Data Augmentations for Safe Autonomous Driving in Adverse Weather and Lighting,Felix Assion; Florens Gressner; Nitin Augustine; Jona Klemenc; Ahmed Hammam; Alexandre Krattinger; Holger Trittenbach; Anja Philippsen; Sascha Riemer,2024,arXiv,String B
+80,"On the acceptance, commissioning, and quality assurance of electron FLASH units",Allison Palmiero; Kevin Liu; Julie Colnot; Nitish Chopra; Denae Neill; Luke Connell; Brett Velasquez; Albert C. Koong; Steven H. Lin; Peter Balter; Ramesh Tailor; Charlotte Robert; Jean-François Germond; Patrik Gonçalves Jorge; Reiner Geyer; Sam Beddar; Raphael Moeckli; Emil Schüler,2024,arXiv,String B
+81,Dynamic Programming for Symbolic Boolean Realizability and Synthesis,Yi Lin; Lucas M. Tabajara; Moshe Y. Vardi,2024,arXiv,String B
+82,Tree Bandits for Generative Bayes,Sean O'Hagan; Jungeum Kim; Veronika Rockova,2024,arXiv,String B
+83,SCOUT+: Towards Practical Task-Driven Drivers' Gaze Prediction,Iuliia Kotseruba; John K. Tsotsos,2024,arXiv,String B
+84,Data Limitations for Modeling Top-Down Effects on Drivers' Attention,Iuliia Kotseruba; John K. Tsotsos,2024,arXiv,String B
+85,Natural Language Requirements Testability Measurement Based on Requirement Smells,Morteza Zakeri-Nasrabadi; Saeed Parsa,2024,arXiv,String B
+86,Comprehensive Evaluation and Insights into the Use of Large Language Models in the Automation of Behavior-Driven Development Acceptance Test Formulation,Shanthi Karpurapu; Sravanthy Myneni; Unnati Nettur; Likhit Sagar Gajja; Dave Burke; Tom Stiehm; Jeffery Payne,2024,arXiv,String B
+87,Elevating Software Quality in Agile Environments: The Role of Testing Professionals in Unit Testing,Lucas Neves; Oscar Campos; Robson Santos; Italo Santos; Cleyton Magalhaes; Ronnie de Souza Santos,2024,arXiv,String B
+88,Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study,Bowen Li; Wenhan Wu; Ziwei Tang; Lin Shi; John Yang; Jinyang Li; Shunyu Yao; Chen Qian; Binyuan Hui; Qicheng Zhang; Zhiyin Yu; He Du; Ping Yang; Dahua Lin; Chao Peng; Kai Chen,2024,arXiv,String B
+89,Run-time Introspection of 2D Object Detection in Automated Driving Systems Using Learning Representations,Hakan Yekta Yatbaz; Mehrdad Dianati; Konstantinos Koufos; Roger Woodman,2024,arXiv,String B
+90,EchoTrack: Auditory Referring Multi-Object Tracking for Autonomous Driving,Jiacheng Lin; Jiajun Chen; Kunyu Peng; Xuan He; Zhiyong Li; Rainer Stiefelhagen; Kailun Yang,2024,arXiv,String B
+91,Advancing BDD Software Testing: Dynamic Scenario Re-Usability And Step Auto-Complete For Cucumber Framework,A. H. Mughal,2024,arXiv,String B
+92,Learning Efficient Unsupervised Satellite Image-based Building Damage Detection,Yiyun Zhang; Zijian Wang; Yadan Luo; Xin Yu; Zi Huang,2023,arXiv,String B
+93,BDD for Complete Characterization of a Safety Violation in Linear Systems with Inputs,Manish Goyal; David Bergman; Parasara Sridhar Duggirala,2023,arXiv,String B
+94,Virtual-Peripheral-in-the-Loop : A Hardware-in-the-Loop Strategy to Bridge the VP/RTL Design-Gap,Sallar Ahmadi-Pour; Pascal Pieper; Rolf Drechsler,2023,arXiv,String B
+95,CiRA: An Open-Source Python Package for Automated Generation of Test Case Descriptions from Natural Language Requirements,Julian Frattini; Jannik Fischbach; Andreas Bauer,2023,arXiv,String B
+96,Secure Expansion of Energy Storage and Transmission Lines Considering Bundling Option Under Renewable Penetration,Mojtaba Moradi-Sepahvand; Turaj Amraee,2023,arXiv,String B
+97,BDD-Based Framework with RL Integration: An approach for videogames automated testing,Vincent Mastain; Fabio Petrillo,2023,arXiv,String B
+98,"Fault Trees, Decision Trees, And Binary Decision Diagrams: A Systematic Comparison",L. A. Jimenez-Roa; T. Heskes; M. Stoelinga,2023,arXiv,String B
+99,DriveGPT4: Interpretable End-to-end Autonomous Driving via Large Language Model,Zhenhua Xu; Yujia Zhang; Enze Xie; Zhen Zhao; Yong Guo; Kwan-Yee. K. Wong; Zhenguo Li; Hengshuang Zhao,2023,arXiv,String B
+100,The Impact of Different Backbone Architecture on Autonomous Vehicle Dataset,Ning Ding; Azim Eskandarian,2023,arXiv,String B
+101,False Data Injection Attacks in Smart Grids: State of the Art and Way Forward,Muhammad Irfan; Alireza Sadighian; Adeen Tanveer; Shaikha J. Al-Naimi; Gabriele Oligeri,2023,arXiv,String B
+102,Start Your EM(otion En)gine: Towards Computational Models of Emotion for Improving the Believability of Video Game Non-Player Characters,Geneva M. Smith,2023,arXiv,String B
+103,LEO: Learning Efficient Orderings for Multiobjective Binary Decision Diagrams,Rahul Patel; Elias B. Khalil,2023,arXiv,String B
+104,A Requirements-Driven Platform for Validating Field Operations of Small Uncrewed Aerial Vehicles,Ankit Agrawal; Bohan Zhang; Yashaswini Shivalingaiah; Michael Vierhauser; Jane Cleland-Huang,2023,arXiv,String B
+105,Acceptance tests of Hamamatsu R7081 photomultiplier tubes,O. A. Akindele; A. Bernstein; S. Boyd; J. Burns; M. Calle; J. Coleman; R. Collins; A. Ezeribe; J. He; G. Holt; K. Jewkes; R. Jones; L. Kneale; P. Lewis; M. Malek; C. Mauger; A. Mitra; F. Muheim; M. Needham; S. Paling; L. Pickard; S. Quillin; J. Rex; P. R. Scovell; T. Shaw; G. D. Smith; G. Soos; C. Toth; S. Valder; B. Wade; H. Willett; S. Wilson,2023,arXiv,String B
+106,NeMO: Neural Map Growing System for Spatiotemporal Fusion in Bird's-Eye-View and BDD-Map Benchmark,Xi Zhu; Xiya Cao; Zhiwei Dong; Caifa Zhou; Qiangbo Liu; Wei Li; Yongliang Wang,2023,arXiv,String B
+107,A Study of Situational Reasoning for Traffic Understanding,Jiarui Zhang; Filip Ilievski; Kaixin Ma; Aravinda Kollaa; Jonathan Francis; Alessandro Oltramari,2023,arXiv,String B
+108,Towards Code Generation from BDD Test Case Specifications: A Vision,Leon Chemnitz; David Reichenbach; Hani Aldebes; Mariam Naveed; Krishna Narasimhan; Mira Mezini,2023,arXiv,String B
+109,A Unifying Formal Approach to Importance Values in Boolean Functions,Hans Harder; Simon Jantsch; Christel Baier; Clemens Dubslaff,2023,arXiv,String B
+110,SalienDet: A Saliency-based Feature Enhancement Algorithm for Object Detection for Autonomous Driving,Ning Ding; Ce Zhang; Azim Eskandarian,2023,arXiv,String B
+111,Behaviour Driven Development: A Systematic Mapping Study,Leonard Peter Binamungu; Salome Maro,2023,arXiv,String B
+112,Textual Explanations for Automated Commentary Driving,Marc Alexander Kühn; Daniel Omeiza; Lars Kunze,2023,arXiv,String B
+113,PFL: a Probabilistic Logic for Fault Trees,Stefano M. Nicoletti; Milan Lopuhaä-Zwakenberg; E. Moritz Hahn; Mariëlle Stoelinga,2023,arXiv,String B
+114,Forward LTLf Synthesis: DPLL At Work,Marco Favorito,2023,arXiv,String B
+115,ADAPT: Action-aware Driving Caption Transformer,Bu Jin; Xinyu Liu; Yupeng Zheng; Pengfei Li; Hao Zhao; Tong Zhang; Yuhang Zheng; Guyue Zhou; Jingjing Liu,2023,arXiv,String B
+116,Utilizing Background Knowledge for Robust Reasoning over Traffic Situations,Jiarui Zhang; Filip Ilievski; Aravinda Kollaa; Jonathan Francis; Kaixin Ma; Alessandro Oltramari,2022,arXiv,String B
+117,CFLOBDDs: Context-Free-Language Ordered Binary Decision Diagrams,Meghana Sistla; Swarat Chaudhuri; Thomas Reps,2022,arXiv,String B
+118,Assessing User Interface Design Artifacts: A Tool-Supported Behavior-Based Approach,Thiago Rocha Silva; Marco Winckler,2022,arXiv,String B
+119,Prioritizing Corners in OoD Detectors via Symbolic String Manipulation,Chih-Hong Cheng; Changshun Wu; Emmanouil Seferis; Saddek Bensalem,2022,arXiv,String B
+120,Optimization of BDD-based Approximation Error Metrics Calculations,Vojtech Mrazek,2022,arXiv,String B
+121,Where and What: Driver Attention-based Object Detection,Yao Rong; Naemi-Rebecca Kassautzki; Wolfgang Fuhl; Enkelejda Kasneci,2022,arXiv,String B
+122,Semantic-Aware Domain Generalized Segmentation,Duo Peng; Yinjie Lei; Munawar Hayat; Yulan Guo; Wen Li,2022,arXiv,String B
+123,Quickstrom: Property Based Acceptance Testing with LTL Specifications,Liam O'Connor; Oskar Wickström,2022,arXiv,String B
+124,Optimizing Binary Decision Diagrams with MaxSAT for classification,Hao Hu; Marie-José Huguet; Mohamed Siala,2022,arXiv,String B
+125,Fast Symbolic Algorithms for Omega-Regular Games under Strong Transition Fairness,Tamajit Banerjee; Rupak Majumdar; Kaushik Mallik; Anne-Kathrin Schmuck; Sadegh Soudjani,2022,arXiv,String B
+126,Exploring Event-driven Dynamic Context for Accident Scene Segmentation,Jiaming Zhang; Kailun Yang; Rainer Stiefelhagen,2021,arXiv,String B
+127,BDD-Based Algorithm for SCC Decomposition of Edge-Coloured Graphs,Nikola Beneš; Luboš Brim; Samuel Pastva; David Šafránek,2021,arXiv,String B
+128,Restats: A Test Coverage Tool for RESTful APIs,Davide Corradini; Amedeo Zampieri; Michele Pasqua; Mariano Ceccato,2021,arXiv,String B
+129,Integrated and Iterative Requirements Analysis and Test Specification: A Case Study at Kostal,Carsten Wiecher; Jannik Fischbach; Joel Greenyer; Andreas Vogelsang; Carsten Wolff; Roman Dumitrescu,2021,arXiv,String B
+130,Attention-based Neural Network for Driving Environment Complexity Perception,Ce Zhang; Azim Eskandarian; Xuelai Du,2021,arXiv,String B
+131,Differentially Private Hamiltonian Monte Carlo,Ossi Räisä; Antti Koskela; Antti Honkela,2021,arXiv,String B
+132,Learning to Optimize Industry-Scale Dynamic Pickup and Delivery Problems,Xijun Li; Weilin Luo; Mingxuan Yuan; Jun Wang; Jiawen Lu; Jie Wang; Jinhu Lu; Jia Zeng,2021,arXiv,String B
+133,Towards Automated Acceptance testing for industrial robots,Marcela G. dos Santos; Fabio Petrillo,2021,arXiv,String B
+134,Mass production and characterization of 3-inch PMTs for the JUNO experiment,Chuanya Cao; Jilei Xu; Miao He; Angel Abusleme; Mathieu Bongrand; Clément Bordereau; Dominique Breton; Anatael Cabrera; Agustin Campeny; Cédric Cerna; Haoqiang Chen; Po-An Chen; Gérard Claverie; Selma Conforti Di Lorenzo; Christophe De La Taille; Frédéric Druillole; Amélie Fournier; Marco Grassi; Xiaofei Gu; Michael Haacke; Yang Han; Patrick Hellmuth; Yuekun Heng; Rafael Herrera; Yee Hsiung; Bei-Zhen Hu; Yongbo Huang; Cédric Huss; Ignacio Jeria; Xiaoping Jing; Cécile Jollet; Victor Lebrin; Frédéric Lefère; Hongwei Li; Nan Li; Hongbang Liu; Xiwen Liu; Bayarto Lubsandorzhiev; Sultim Lubsandorzhiev; Arslan Lukanov; Jihane Maalmi; Anselmo Meregaglia; Diana Navas-Nicolas; Juan Pedro Ochoa-Ricoux; Frédéric Perrot; Rebin Karaparambil Rajan; Abdel Rebii; Bedřich Roskovec; Cayetano Santos; Mariangela Settimo; Andrey Sidorenkov; Igor Tkachev; Giancarlo Troni; Nikita Ushakov; Guillaume Van Royen; Benoit Viaud; Dmitriy Voronin; Pablo Walker; Chung-Hsiang Wang; Zhimin Wang; Diru Wu; Hangkun Xu; Meihang Xu; Chengfeng Yang; Jie Yang; Frédéric Yermia; Xuantong Zhang,2021,arXiv,String B
+135,Assessing out-of-domain generalization for robust building damage detection,Vitus Benson; Alexander Ecker,2020,arXiv,String B
+136,Reframing the Test Pyramid for Digitally Transformed Organizations,Nicole Radziwill; Graham Freeman,2020,arXiv,String B
+137,Symbolic Parity Game Solvers that Yield Winning Strategies,Oebele Lijzenga; Tom van Dijk,2020,arXiv,String B
+138,Efficient Network Reliability Computation in Uncertain Graphs,Yuya Sasaki; Yasuhiro Fujiwara; Makoto Onizuka,2020,arXiv,String B
+139,Compact Belief State Representation for Task Planning,Evgenii Safronov; Michele Colledanchise; Lorenzo Natale,2020,arXiv,String B
+140,ISSAFE: Improving Semantic Segmentation in Accidents by Fusing Event-based Data,Jiaming Zhang; Kailun Yang; Rainer Stiefelhagen,2020,arXiv,String B
+141,A Survey of Machine Learning Methods for Detecting False Data Injection Attacks in Power Systems,Ali Sayghe; Yaodan Hu; Ioannis Zografopoulos; XiaoRui Liu; Raj Gautam Dutta; Yier Jin; Charalambos Konstantinou,2020,arXiv,String B
+142,Measures of Complexity for Large Scale Image Datasets,Ameet Annasaheb Rahane; Anbumani Subramanian,2020,arXiv,String B
+143,Structural-constrained Methods for the Identification of Unobservable False Data Injection Attacks in Power Systems,Gal Morgenstern; Tirza Routtenberg,2020,arXiv,String B
+144,"See, Attend and Brake: An Attention-based Saliency Map Prediction Model for End-to-End Driving",Ekrem Aksoy; Ahmet Yazıcı; Mahmut Kasap,2020,arXiv,String B
+145,Emerging organic contaminants in wastewater: Understanding electrochemical reactors for triclosan and its by-products degradation,Catia Magro; Eduardo P. Mateus; Juan M. Paz-Garcia; Alexandra B. Ribeiro,2020,arXiv,String B
+146,A Generalized Signal Quality Estimation Method for IoT Sensors,Arlene John; Barry Cardiff; Deepu John,2020,arXiv,String B
+147,Weighted Average Precision: Adversarial Example Detection in the Visual Perception of Autonomous Vehicles,Yilan Li; Senem Velipasalar,2020,arXiv,String B
+148,MEDIRL: Predicting the Visual Attention of Drivers via Maximum Entropy Deep Inverse Reinforcement Learning,Sonia Baee; Erfan Pakdamanian; Inki Kim; Lu Feng; Vicente Ordonez; Laura Barnes,2019,arXiv,String B
+149,Automatic Generation of Acceptance Test Cases from Use Case Specifications: an NLP-based Approach,Chunhui Wang; Fabrizio Pastore; Arda Goknil; Lionel C. Briand,2019,arXiv,String B
+150,Using binary decision diagrams for constraint handling in combinatorial interaction testing,Tatsuhiro Tsuchiya,2019,arXiv,String B
+151,Constraint-Based Monitoring of Hyperproperties,Christopher Hahn; Marvin Stenger; Leander Tentrup,2019,arXiv,String B
+152,Automatic adaptation of object detectors to new domains using self-training,Aruni RoyChowdhury; Prithvijit Chakrabarty; Ashish Singh; SouYoung Jin; Huaizu Jiang; Liangliang Cao; Erik Learned-Miller,2019,arXiv,String B
+153,Crowdsourced Behavior-Driven Development: Implementing Microservices through Microtasks,Emad Aghayi; Thomas D. LaToza; Paurav Surendra; Seyedmeysam Abolghasemi,2019,arXiv,String B
+154,Improved Decoding of Staircase Codes: The Soft-aided Bit-marking (SABM) Algorithm,Yi Lei; Bin Chen; Gabriele Liga; Xiong Deng; Zizheng Cao; Jianqiang Li; Kun Xu; Alex Alvarado,2019,arXiv,String B
+155,Differentially Private Markov Chain Monte Carlo,Mikko A. Heikkilä; Joonas Jälkö; Onur Dikmen; Antti Honkela,2019,arXiv,String B
+156,First-Order vs. Second-Order Encodings for LTLf-to-Automata Translation,Shufang Zhu; Geguang Pu; Moshe Y. Vardi,2019,arXiv,String B
+157,Textual Explanations for Self-Driving Vehicles,Jinkyu Kim; Anna Rohrbach; Trevor Darrell; John Canny; Zeynep Akata,2018,arXiv,String B
+158,Vehicle Image Generation Going Well with The Surroundings,Jeesoo Kim; Jangho Kim; Jaeyoung Yoo; Daesik Kim; Nojun Kwak,2018,arXiv,String B
+159,Constraint-Based Inference in Probabilistic Logic Programs,Arun Nampally; Timothy Zhang; C. R. Ramakrishnan,2018,arXiv,String B
+160,Combining STPA and BDD for Safety Analysis and Verification in Agile Development: A Controlled Experiment,Yang Wang; Stefan Wagner,2018,arXiv,String B

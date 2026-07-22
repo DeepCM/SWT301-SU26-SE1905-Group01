@@ -1,0 +1,21 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+This empirical study evaluated Large Language Models in generating Behavior-Driven Development test suites for web applications, examining syntax validity, execution reliability, and fault-detection capabilities. Using a dataset of 100 User Stories extracted from a Java MVC e-commerce platform, three prompting paradigms—Zero-shot, Few-shot, and Chain-of-Thought—were systematically executed through an automated two-pass quarantine pipeline. 
+
+Our empirical results demonstrate that increasing prompt complexity does not inherently improve test execution pass rates. Chain-of-Thought prompting, despite being enriched with explicit application schema context, achieved the lowest execution stability, generating the highest volume of missing step definition errors. The automated two-pass quarantine pipeline successfully isolated broken feature files, enabling the continuous verification of test scenarios without manual intervention.
+
+However, the automated mutation evaluation via PITest revealed a critical gap between test execution pass rates and genuine semantic fault detection. Across all experimental batches, the generated test suites achieved a 0\% mutation score. Quantitative and architectural deep dives confirmed that this outcome resulted first from an overwhelming failure of scenarios to execute, and secondarily from target system constraints.
+
+However, the automated mutation evaluation via PITest revealed a critical gap between test execution pass rates and genuine semantic fault detection. Across all experimental batches, the generated test suites achieved a 0\% mutation score. Quantitative and architectural deep dives confirmed that this outcome resulted primarily from target system constraints rather than prompting failures. The underlying application operated as an anemic system lacking explicit boundary conditions, state invariants, and negative validation logic. Consequently, while generated test scenarios executed smoothly, they failed to assert deep state changes or kill mutated backend operations.
+
+These findings highlight a central methodological takeaway for automated software testing research: superficial execution metrics can create a misleading illusion of software safety. Passing test suites do not guarantee rigorous test coverage when the target application lacks robust domain invariants.
+
+To advance automated test generation research, future studies should focus on three primary directions:
+\begin{enumerate}
+    \item \textbf{Target System Selection Rules:} Researchers must select target applications with complex domain logic, rich state invariants, and explicit backend validation constraints rather than passive CRUD architectures.
+    \item \textbf{Pre-evaluation Fault Injection:} Legacy or simple systems under test should be pre-injected with synthetic mutants or negative validation checks prior to prompting LLMs, providing a meaningful baseline for fault-detection metrics.
+    \item \textbf{Requirement Filtering Frameworks:} User story extraction pipelines should filter out non-functional requirements to ensure all generated test scenarios target mutable, business-critical application logic.
+\end{enumerate}
+
+By shifting focus from syntax-level execution success to deep semantic verification, future work can better realize the potential of LLM-driven test generation for software quality assurance.

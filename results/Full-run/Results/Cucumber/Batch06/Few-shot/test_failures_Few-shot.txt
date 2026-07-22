@@ -1,0 +1,102 @@
+Expressing demand for an out-of-stock product(Demand for Out-of-Stock Products)  Time elapsed: 2.056 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer expresses demand for {string}")
+public void the_customer_expresses_demand_for(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the transaction for {string} with ID {string} should be {string}")
+public void the_transaction_for_with_id_should_be(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to express demand for a product already requested(Demand for Out-of-Stock Products)  Time elapsed: 1.353 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("a {string} with username {string} and prodid {string} exists")
+public void a_with_username_and_prodid_exists(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer expresses demand for {string}")
+public void the_customer_expresses_demand_for(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Expressing demand with an invalid product ID(Demand for Out-of-Stock Products)  Time elapsed: 1.284 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a customer is logged in' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a customer is logged in")
+public void a_customer_is_logged_in() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer expresses demand for {string}")
+public void the_customer_expresses_demand_for(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  Expressing demand for an out-of-stock product(Demand for Out-of-Stock Products): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Attempting to express demand for a product already requested(Demand for Out-of-Stock Products): The step 'a customer is logged in' and 2 other step(s) are undefined.(..)
+  Expressing demand with an invalid product ID(Demand for Out-of-Stock Products): The step 'a customer is logged in' and 1 other step(s) are undefined.(..)
+
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  18.321 s
+[[1;34mINFO[m] Finished at: 2026-07-15T07:55:32Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

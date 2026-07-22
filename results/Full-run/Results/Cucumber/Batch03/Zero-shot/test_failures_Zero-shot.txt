@@ -1,0 +1,539 @@
+View inventory levels successfully(Inventory Management #1)  Time elapsed: 2.033 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the adminStock page")
+public void the_admin_navigates_to_the_admin_stock_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("all products should show their stock levels")
+public void all_products_should_show_their_stock_levels() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Inventory data cannot be retrieved(Inventory Management #1)  Time elapsed: 1.337 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the adminStock page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin navigates to the adminStock page")
+public void the_admin_navigates_to_the_admin_stock_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+All products are out of stock(Inventory Management #1)  Time elapsed: 1.412 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the adminStock page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the admin navigates to the adminStock page")
+public void the_admin_navigates_to_the_admin_stock_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Update product stock successfully(Update Product Stock Levels #1)  Time elapsed: 2.144 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "stock" of "product" with ID "P20230423082243" to 500' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} of {string} with ID {string} to {int}")
+public void the_admin_updates_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Product ID not found(Update Product Stock Levels #1)  Time elapsed: 1.341 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "stock" of "product" with ID "P999999999" to 100' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} of {string} with ID {string} to {int}")
+public void the_admin_updates_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Negative stock level(Update Product Stock Levels #1)  Time elapsed: 1.419 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "stock" of "product" with ID "P20230423082243" to -10' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} of {string} with ID {string} to {int}")
+public void the_admin_updates_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View inventory levels as an admin(Inventory Management #2)  Time elapsed: 1.313 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the inventory management page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the inventory management page")
+public void i_am_on_the_inventory_management_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views the list of products")
+public void the_admin_views_the_list_of_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see details of each product's stock levels")
+public void i_should_see_details_of_each_product_s_stock_levels() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No products listed in inventory(Inventory Management #2)  Time elapsed: 1.39 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the inventory management page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the inventory management page")
+public void i_am_on_the_inventory_management_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views the list of products")
+public void the_admin_views_the_list_of_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Highlight product for restocking due to stock underflow(Inventory Management #2)  Time elapsed: 1.33 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the inventory management page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the inventory management page")
+public void i_am_on_the_inventory_management_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I find a product's stock underflowed")
+public void i_find_a_product_s_stock_underflowed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see the product highlighted for restocking")
+public void i_should_see_the_product_highlighted_for_restocking() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Reduce stock below available quantity(Inventory Management #2)  Time elapsed: 1.358 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the inventory management page' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the inventory management page")
+public void i_am_on_the_inventory_management_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I try to reduce stock below what is available")
+public void i_try_to_reduce_stock_below_what_is_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I press submit")
+public void i_press_submit() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message {string}")
+public void i_should_see_an_error_message(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin updates product details successfully(Update Product Details)  Time elapsed: 1.386 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to update a non-existing product(Update Product Details)  Time elapsed: 1.273 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to update product with empty fields(Update Product Details)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" with empty fields' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} with empty fields")
+public void the_admin_updates_the_with_id_with_empty_fields(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View current stock levels(Inventory Management #3)  Time elapsed: 1.322 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin is viewing my inventory' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin is viewing my inventory")
+public void the_admin_is_viewing_my_inventory() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see a list of products with their stock levels")
+public void i_should_see_a_list_of_products_with_their_stock_levels() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to view a non-existent product(Inventory Management #3)  Time elapsed: 1.381 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to view the details of the product' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin attempts to view the details of the product")
+public void the_admin_attempts_to_view_the_details_of_the_product() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should see an error message")
+public void i_should_see_an_error_message() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View stock levels when inventory is empty(Inventory Management #3)  Time elapsed: 1.396 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "empty" does not exist' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} does not exist")
+public void the_with_id_does_not_exist(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views stock levels")
+public void the_admin_views_stock_levels() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("I should be informed that there are no products in stock")
+public void i_should_be_informed_that_there_are_no_products_in_stock() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy path for updating stock levels(Update stock levels for existing products)  Time elapsed: 1.516 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to 500' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to {int}")
+public void the_admin_updates_the_with_id_to(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative path for updating stock levels with invalid product ID(Update stock levels for existing products)  Time elapsed: 1.344 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999" to 100' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to {int}")
+public void the_admin_updates_the_with_id_to(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary case for reducing stock below zero(Update stock levels for existing products)  Time elapsed: 1.4 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423084144" to -1' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to {int}")
+public void the_admin_updates_the_with_id_to(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Admin adds a new product successfully(Inventory Management - Add New Products)  Time elapsed: 1.331 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Admin tries to add a product with an existing ID(Inventory Management - Add New Products)  Time elapsed: 1.694 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to add a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to add a {string} with ID {string}")
+public void the_admin_tries_to_add_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Admin leaves essential fields empty(Inventory Management - Add New Products)  Time elapsed: 1.357 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Admin updates product information(Update Product Information in Inventory)  Time elapsed: 1.352 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Admin attempts to update with an invalid product ID(Update Product Information in Inventory)  Time elapsed: 1.387 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to update the "product" with ID "INVALID_ID"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to update the {string} with ID {string}")
+public void the_admin_tries_to_update_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Admin submits without changing any details(Update Product Information in Inventory)  Time elapsed: 1.385 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin submits without changing any details for the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin submits without changing any details for the {string} with ID {string}")
+public void the_admin_submits_without_changing_any_details_for_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View inventory levels as an admin(Inventory Management #4)  Time elapsed: 1.414 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the adminStock page")
+public void the_admin_navigates_to_the_admin_stock_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the inventory levels are displayed")
+public void the_inventory_levels_are_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to access inventory without being logged in(Inventory Management #4)  Time elapsed: 1.349 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the adminStock page")
+public void the_admin_navigates_to_the_admin_stock_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the admin should be redirected to the login page")
+public void the_admin_should_be_redirected_to_the_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin views inventory details for a non-existent product(Inventory Management #4)  Time elapsed: 1.663 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin searches for "non_existent_product"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin searches for {string}")
+public void the_admin_searches_for(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View product inventory as an admin(Inventory Management #5)  Time elapsed: 1.279 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin views product inventory' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin views product inventory")
+public void the_admin_views_product_inventory() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the inventory levels for products are displayed accurately")
+public void the_inventory_levels_for_products_are_displayed_accurately() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Handle error while fetching product details(Inventory Management #5)  Time elapsed: 1.306 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'an internal error occurs while fetching product details' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("an internal error occurs while fetching product details")
+public void an_internal_error_occurs_while_fetching_product_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin views inventory")
+public void the_admin_views_inventory() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+View inventory with low stock products(Inventory Management #5)  Time elapsed: 1.381 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin views inventory with products at low stock' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin views inventory with products at low stock")
+public void the_admin_views_inventory_with_products_at_low_stock() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("alerts for low stock are shown")
+public void alerts_for_low_stock_are_shown() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin successfully updates the stock levels for a product(Update Product Stock Levels #2)  Time elapsed: 1.343 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin sets the "stock quantity" of "product" with ID "P20230423082243" to 500' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin receives a notification when trying to set a negative stock amount(Update Product Stock Levels #2)  Time elapsed: 1.342 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin sets the "stock quantity" of "product" with ID "P20230423082243" to -10' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to update stock for a non-existing product(Update Product Stock Levels #2)  Time elapsed: 1.473 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin sets the "stock quantity" of "product" with ID "P999999" to 100' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+
+Results :
+
+Tests in error: 
+  View inventory levels successfully(Inventory Management #1): The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.(..)
+  Inventory data cannot be retrieved(Inventory Management #1): The step 'the admin navigates to the adminStock page' is undefined.(..)
+  All products are out of stock(Inventory Management #1): The step 'the admin navigates to the adminStock page' is undefined.(..)
+  Happy Path - Update product stock successfully(Update Product Stock Levels #1): The step 'the admin updates the "stock" of "product" with ID "P20230423082243" to 500' is undefined.(..)
+  Negative Path - Product ID not found(Update Product Stock Levels #1): The step 'the admin updates the "stock" of "product" with ID "P999999999" to 100' is undefined.(..)
+  Boundary Case - Negative stock level(Update Product Stock Levels #1): The step 'the admin updates the "stock" of "product" with ID "P20230423082243" to -10' is undefined.(..)
+  View inventory levels as an admin(Inventory Management #2): The step 'I am on the inventory management page' and 2 other step(s) are undefined.(..)
+  No products listed in inventory(Inventory Management #2): The step 'I am on the inventory management page' and 1 other step(s) are undefined.(..)
+  Highlight product for restocking due to stock underflow(Inventory Management #2): The step 'I am on the inventory management page' and 2 other step(s) are undefined.(..)
+  Reduce stock below available quantity(Inventory Management #2): The step 'I am on the inventory management page' and 3 other step(s) are undefined.(..)
+  Admin updates product details successfully(Update Product Details): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Admin attempts to update a non-existing product(Update Product Details): The step 'the admin updates the "product" with ID "P999999"' is undefined.(..)
+  Admin tries to update product with empty fields(Update Product Details): The step 'the admin updates the "product" with ID "P20230423082243" with empty fields' is undefined.(..)
+  View current stock levels(Inventory Management #3): The step 'the admin is viewing my inventory' and 1 other step(s) are undefined.(..)
+  Attempt to view a non-existent product(Inventory Management #3): The step 'the admin attempts to view the details of the product' and 1 other step(s) are undefined.(..)
+  View stock levels when inventory is empty(Inventory Management #3): The step 'the "product" with ID "empty" does not exist' and 2 other step(s) are undefined.(..)
+  Happy path for updating stock levels(Update stock levels for existing products): The step 'the admin updates the "product" with ID "P20230423082243" to 500' is undefined.(..)
+  Negative path for updating stock levels with invalid product ID(Update stock levels for existing products): The step 'the admin updates the "product" with ID "P999999" to 100' is undefined.(..)
+  Boundary case for reducing stock below zero(Update stock levels for existing products): The step 'the admin updates the "product" with ID "P20230423084144" to -1' is undefined.(..)
+  Happy Path - Admin adds a new product successfully(Inventory Management - Add New Products): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Negative Path - Admin tries to add a product with an existing ID(Inventory Management - Add New Products): The step 'the admin tries to add a "product" with ID "P20230423082243"' is undefined.(..)
+  Boundary Case - Admin leaves essential fields empty(Inventory Management - Add New Products): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Happy Path - Admin updates product information(Update Product Information in Inventory): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Negative Path - Admin attempts to update with an invalid product ID(Update Product Information in Inventory): The step 'the admin tries to update the "product" with ID "INVALID_ID"' is undefined.(..)
+  Boundary Case - Admin submits without changing any details(Update Product Information in Inventory): The step 'the admin submits without changing any details for the "product" with ID "P20230423082243"' is undefined.(..)
+  View inventory levels as an admin(Inventory Management #4): The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.(..)
+  Admin tries to access inventory without being logged in(Inventory Management #4): The step 'the admin navigates to the adminStock page' and 1 other step(s) are undefined.(..)
+  Admin views inventory details for a non-existent product(Inventory Management #4): The step 'the admin searches for "non_existent_product"' is undefined.(..)
+  View product inventory as an admin(Inventory Management #5): The step 'the admin views product inventory' and 1 other step(s) are undefined.(..)
+  Handle error while fetching product details(Inventory Management #5): The step 'an internal error occurs while fetching product details' and 1 other step(s) are undefined.(..)
+  View inventory with low stock products(Inventory Management #5): The step 'the admin views inventory with products at low stock' and 1 other step(s) are undefined.(..)
+  Admin successfully updates the stock levels for a product(Update Product Stock Levels #2): The step 'the admin sets the "stock quantity" of "product" with ID "P20230423082243" to 500' is undefined.(..)
+  Admin receives a notification when trying to set a negative stock amount(Update Product Stock Levels #2): The step 'the admin sets the "stock quantity" of "product" with ID "P20230423082243" to -10' is undefined.(..)
+  Admin attempts to update stock for a non-existing product(Update Product Stock Levels #2): The step 'the admin sets the "stock quantity" of "product" with ID "P999999" to 100' is undefined.(..)
+
+Tests run: 34, Failures: 0, Errors: 34, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:03 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:42:23Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

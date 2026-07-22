@@ -1,0 +1,15 @@
+# Research Question - LLM-Based BDD Scenario Generation with Hallucination Mitigation
+
+## RQ chính thức
+"Với tập dataset gồm user stories và requirement descriptions từ nhiều domain phần mềm công nghiệp,
+việc áp dụng một pipeline LLM đa mô hình (DeepSeek-R1 kết hợp cơ chế hallucination mitigation
+và LLM-as-evaluator) có đạt BERTScore F1 ≥ 0.80 và tỷ lệ syntactic correctness ≥ 85%
+so với BDD scenario do human expert tạo ra không?"
+
+## PICO
+- **P (Population):** Tập dataset gồm user stories và requirement descriptions thu thập từ ít nhất 2 domain phần mềm công nghiệp khác nhau (ví dụ: web application, mobile application), tối thiểu 200 cặp input-output có BDD scenario tham chiếu do expert tạo ra
+- **I (Intervention):** Pipeline LLM đa mô hình gồm: DeepSeek-R1 (sinh Gherkin scenario, zero-shot + CoT) kết hợp cơ chế hallucination mitigation và DeepSeek-as-evaluator (LLM-based quality scoring); temperature = 0, top_p = 1.0
+- **C (Comparison):** (1) Ngưỡng tuyệt đối: BERTScore F1 = 0.80 và syntactic correctness = 85% (ngưỡng bảo thủ có căn cứ từ Rathnayake et al. 2026 và Fonseca et al. 2025); (2) Baseline hệ thống đơn mô hình không có hallucination mitigation (GPT-4 zero-shot, theo Rathnayake et al. 2026)
+- **O (Outcome):** BERTScore F1 ≥ 0.80 (semantic similarity vs. expert reference); syntactic correctness ≥ 85% (% Gherkin scenario không có lỗi cú pháp); LLM-as-evaluator score ≥ 3.8/5.0 (Spearman ρ ≥ 0.60 với human judgment)
+
+---

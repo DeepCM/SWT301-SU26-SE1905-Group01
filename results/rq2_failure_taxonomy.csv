@@ -1,0 +1,4 @@
+Strategy,StepDefinitionNotFound,AssertionError,NullPointerException,Compilation/Syntax Error,Database Error,Unknown Error,Total_Classified_RQ2
+Zero-shot,235,22,5,28,0,0,290
+Few-shot,245,24,5,18,0,0,292
+Cot,261,12,1,22,0,0,296

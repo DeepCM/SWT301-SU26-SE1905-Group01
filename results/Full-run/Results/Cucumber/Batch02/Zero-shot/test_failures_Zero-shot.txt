@@ -1,0 +1,863 @@
+Happy Path - Adding a new product(Product Management #1)  Time elapsed: 2.034 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Adding a product with an existing product ID(Product Management #1)  Time elapsed: 2.096 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Adding a product with missing name(Product Management #1)  Time elapsed: 1.752 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Update existing product details(Product Management #2)  Time elapsed: 1.97 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Update non-existent product(Product Management #2)  Time elapsed: 2.211 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "non_existent_id"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Update product price to negative value(Product Management #2)  Time elapsed: 1.689 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to have a price of -1' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have a price of {int}")
+public void the_admin_updates_the_with_id_to_have_a_price_of(String string, String string2, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Valid search term(Product Search #1)  Time elapsed: 1.401 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a valid search term' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer enters a valid search term")
+public void the_customer_enters_a_valid_search_term() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they execute the search")
+public void they_execute_the_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant products should be displayed")
+public void the_relevant_products_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - No matching products(Product Search #1)  Time elapsed: 1.353 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a search term that does not match any products' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer enters a search term that does not match any products")
+public void the_customer_enters_a_search_term_that_does_not_match_any_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Empty search input(Product Search #1)  Time elapsed: 1.305 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer submits an empty search' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer submits an empty search")
+public void the_customer_submits_an_empty_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin searches for customer orders successfully(Customer Order Search Management)  Time elapsed: 1.406 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a customer name or order ID' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin inputs a customer name or order ID")
+public void the_admin_inputs_a_customer_name_or_order_id() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they search")
+public void they_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant orders should be displayed")
+public void the_relevant_orders_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin searches for customer orders with no matches(Customer Order Search Management)  Time elapsed: 1.417 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a search query that does not return any orders' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin inputs a search query that does not return any orders")
+public void the_admin_inputs_a_search_query_that_does_not_return_any_orders() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("they search")
+public void they_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to search orders without proper permissions(Customer Order Search Management)  Time elapsed: 1.438 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to search orders without proper permissions' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin attempts to search orders without proper permissions")
+public void the_admin_attempts_to_search_orders_without_proper_permissions() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds a new product successfully(Product Management #3)  Time elapsed: 1.504 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with an existing product ID(Product Management #3)  Time elapsed: 1.636 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin submits a form with missing required fields(Product Management #3)  Time elapsed: 1.742 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the form with missing required fields")
+public void the_admin_submits_the_form_with_missing_required_fields() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path(Update Product Details #1)  Time elapsed: 1.535 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the update product page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the update product page")
+public void i_am_on_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin updates the {string} with ID {string} to have {string} of {double}")
+public void the_admin_updates_the_with_id_to_have_of(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path(Update Product Details #1)  Time elapsed: 1.455 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:209)
+	at ✽.a "product" with ID "P20230423082243" does not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-024.feature:13)
+
+Boundary Case(Update Product Details #1)  Time elapsed: 1.482 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the update product page' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the update product page")
+public void i_am_on_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin updates the {string} with ID {string} to have {string} of {double}")
+public void the_admin_updates_the_with_id_to_have_of(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds a new product successfully(Product Management #4)  Time elapsed: 1.32 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084146"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with an existing ID(Product Management #4)  Time elapsed: 1.4 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084144"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with empty required fields(Product Management #4)  Time elapsed: 1.413 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084147"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product search(Product Search #2)  Time elapsed: 1.424 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a valid search term' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer enters a valid search term")
+public void the_customer_enters_a_valid_search_term() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No products match the search term(Product Search #2)  Time elapsed: 1.493 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a search term that yields no results' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer enters a search term that yields no results")
+public void the_customer_enters_a_search_term_that_yields_no_results() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Empty search term(Product Search #2)  Time elapsed: 1.449 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer attempts to search with an empty string' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer attempts to search with an empty string")
+public void the_customer_attempts_to_search_with_an_empty_string() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Adding a product successfully(Product Management #5)  Time elapsed: 1.752 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Adding a product with an existing ID(Product Management #5)  Time elapsed: 1.405 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Adding a product with missing name(Product Management #5)  Time elapsed: 1.365 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084144"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Update product successfully(Update Product Details #2)  Time elapsed: 1.366 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Update non-existent product(Update Product Details #2)  Time elapsed: 1.36 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Update with invalid price format(Update Product Details #2)  Time elapsed: 1.344 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to have a price of "invalid_price"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have a price of {string}")
+public void the_admin_updates_the_with_id_to_have_a_price_of(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove a product from inventory(Product Management #6)  Time elapsed: 1.461 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423084144" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-072.feature:7)
+
+Attempt to remove a non-existent product(Product Management #6)  Time elapsed: 1.341 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Error: Product does not exist."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-072.feature:15)
+
+Attempt to remove a product without being logged in(Product Management #6)  Time elapsed: 1.562 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to remove the "product" with ID "P20230423084144"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to remove the {string} with ID {string}")
+public void the_admin_tries_to_remove_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest views available products(Product Viewing)  Time elapsed: 1.396 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'products are available' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("products are available")
+public void products_are_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest browses or searches")
+public void the_guest_browses_or_searches() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the products are displayed")
+public void the_products_are_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest searches for a non-existent product(Product Viewing)  Time elapsed: 1.371 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest searches for a product that does not exist' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the guest searches for a product that does not exist")
+public void the_guest_searches_for_a_product_that_does_not_exist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the search is processed")
+public void the_search_is_processed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("a no results message displays")
+public void a_no_results_message_displays() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest applies a filter with no matching results(Product Viewing)  Time elapsed: 1.422 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'a filter applied that results in no products' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("a filter applied that results in no products")
+public void a_filter_applied_that_results_in_no_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("viewing filters")
+public void viewing_filters() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the system should indicate no products match the criteria")
+public void the_system_should_indicate_no_products_match_the_criteria() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully adding a new product to the inventory(Product Management #7)  Time elapsed: 1.318 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with a duplicate PID(Product Management #7)  Time elapsed: 1.395 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with missing required fields(Product Management #7)  Time elapsed: 1.361 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with negative pricing(Product Management #7)  Time elapsed: 1.496 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099997"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Adding a product with valid details(Product Management #8)  Time elapsed: 1.41 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Adding a product with blank required fields(Product Management #8)  Time elapsed: 1.567 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID ""' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Adding a product with a price below zero(Product Management #8)  Time elapsed: 1.444 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243" and sets the "pprice" of "P20230423082243" to -1' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string} and sets the {string} of {string} to {int}")
+public void the_admin_creates_a_with_id_and_sets_the_of_to(String string, String string2, String string3, String string4, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin deletes an available product(Product Management - Deleting Products from Inventory)  Time elapsed: 1.613 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423082243" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:7)
+
+Admin tries to delete a product that is part of an open order(Product Management - Deleting Products from Inventory)  Time elapsed: 1.448 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "order" with ID "TR10001" has "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} with ID {string}")
+public void the_with_id_has_with_id(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to delete a product which does not exist(Product Management - Deleting Products from Inventory)  Time elapsed: 1.523 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Product cannot be found."(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:20)
+
+
+Results :
+
+Failed tests:   Negative Path(Update Product Details #1)
+  Successfully remove a product from inventory(Product Management #6)
+  Attempt to remove a non-existent product(Product Management #6)
+  Admin deletes an available product(Product Management - Deleting Products from Inventory)
+  Admin attempts to delete a product which does not exist(Product Management - Deleting Products from Inventory)
+
+Tests in error: 
+  Happy Path - Adding a new product(Product Management #1): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Negative Path - Adding a product with an existing product ID(Product Management #1): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Boundary Case - Adding a product with missing name(Product Management #1): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Happy Path - Update existing product details(Product Management #2): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Negative Path - Update non-existent product(Product Management #2): The step 'the admin updates the "product" with ID "non_existent_id"' is undefined.(..)
+  Boundary Case - Update product price to negative value(Product Management #2): The step 'the admin updates the "product" with ID "P20230423082243" to have a price of -1' is undefined.(..)
+  Happy Path - Valid search term(Product Search #1): The step 'the customer enters a valid search term' and 2 other step(s) are undefined.(..)
+  Negative Path - No matching products(Product Search #1): The step 'the customer enters a search term that does not match any products' is undefined.(..)
+  Boundary Case - Empty search input(Product Search #1): The step 'the customer submits an empty search' is undefined.(..)
+  Admin searches for customer orders successfully(Customer Order Search Management): The step 'the admin inputs a customer name or order ID' and 2 other step(s) are undefined.(..)
+  Admin searches for customer orders with no matches(Customer Order Search Management): The step 'the admin inputs a search query that does not return any orders' and 1 other step(s) are undefined.(..)
+  Admin attempts to search orders without proper permissions(Customer Order Search Management): The step 'the admin attempts to search orders without proper permissions' is undefined.(..)
+  Admin adds a new product successfully(Product Management #3): The step 'I am on the add product page' and 1 other step(s) are undefined.(..)
+  Admin tries to add a product with an existing product ID(Product Management #3): The step 'I am on the add product page' and 1 other step(s) are undefined.(..)
+  Admin submits a form with missing required fields(Product Management #3): The step 'I am on the add product page' and 1 other step(s) are undefined.(..)
+  Happy Path(Update Product Details #1): The step 'I am on the update product page' and 1 other step(s) are undefined.(..)
+  Boundary Case(Update Product Details #1): The step 'I am on the update product page' and 1 other step(s) are undefined.(..)
+  Admin adds a new product successfully(Product Management #4): The step 'the admin creates a "product" with ID "P20230423084146"' is undefined.(..)
+  Admin tries to add a product with an existing ID(Product Management #4): The step 'the admin creates a "product" with ID "P20230423084144"' is undefined.(..)
+  Admin tries to add a product with empty required fields(Product Management #4): The step 'the admin creates a "product" with ID "P20230423084147"' is undefined.(..)
+  Successful product search(Product Search #2): The step 'the customer enters a valid search term' is undefined.(..)
+  No products match the search term(Product Search #2): The step 'the customer enters a search term that yields no results' is undefined.(..)
+  Empty search term(Product Search #2): The step 'the customer attempts to search with an empty string' is undefined.(..)
+  Happy Path - Adding a product successfully(Product Management #5): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Negative Path - Adding a product with an existing ID(Product Management #5): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Boundary Case - Adding a product with missing name(Product Management #5): The step 'the admin creates a "product" with ID "P20230423084144"' is undefined.(..)
+  Happy Path - Update product successfully(Update Product Details #2): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Negative Path - Update non-existent product(Update Product Details #2): The step 'the admin updates the "product" with ID "P999999"' is undefined.(..)
+  Boundary Case - Update with invalid price format(Update Product Details #2): The step 'the admin updates the "product" with ID "P20230423082243" to have a price of "invalid_price"' is undefined.(..)
+  Attempt to remove a product without being logged in(Product Management #6): The step 'the admin tries to remove the "product" with ID "P20230423084144"' is undefined.(..)
+  Guest views available products(Product Viewing): The step 'products are available' and 2 other step(s) are undefined.(..)
+  Guest searches for a non-existent product(Product Viewing): The step 'the guest searches for a product that does not exist' and 2 other step(s) are undefined.(..)
+  Guest applies a filter with no matching results(Product Viewing): The step 'a filter applied that results in no products' and 2 other step(s) are undefined.(..)
+  Successfully adding a new product to the inventory(Product Management #7): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Attempting to add a product with a duplicate PID(Product Management #7): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Attempting to add a product with missing required fields(Product Management #7): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Attempting to add a product with negative pricing(Product Management #7): The step 'the admin creates a "product" with ID "P20230423099997"' is undefined.(..)
+  Adding a product with valid details(Product Management #8): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Adding a product with blank required fields(Product Management #8): The step 'the admin creates a "product" with ID ""' is undefined.(..)
+  Adding a product with a price below zero(Product Management #8): The step 'the admin creates a "product" with ID "P20230423082243" and sets the "pprice" of "P20230423082243" to -1' is undefined.(..)
+  Admin tries to delete a product that is part of an open order(Product Management - Deleting Products from Inventory): The step 'the "order" with ID "TR10001" has "product" with ID "P20230423082243"' is undefined.(..)
+
+Tests run: 46, Failures: 5, Errors: 41, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:25 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:36:58Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.ProductServiceImpl.removeProduct(ProductServiceImpl.java:89)
+	at com.shashi.test.StepDefinitions.removeEntity(StepDefinitions.java:140)
+	at com.shashi.test.StepDefinitions.givenEntityDoesNotExist(StepDefinitions.java:208)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`shopping-cart`.`user_demand`, CONSTRAINT `prodid` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.ProductServiceImpl.removeProduct(ProductServiceImpl.java:89)
+	at com.shashi.test.StepDefinitions.removeEntity(StepDefinitions.java:140)
+	at com.shashi.test.StepDefinitions.theActorRemovesEntity(StepDefinitions.java:407)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.ProductServiceImpl.removeProduct(ProductServiceImpl.java:89)
+	at com.shashi.test.StepDefinitions.removeEntity(StepDefinitions.java:140)
+	at com.shashi.test.StepDefinitions.theActorRemovesEntity(StepDefinitions.java:407)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

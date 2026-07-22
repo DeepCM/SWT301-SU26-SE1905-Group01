@@ -1,0 +1,29 @@
+% paper/sections/01_intro.tex
+
+\section{Introduction}
+\label{sec:introduction}
+
+Behavior-Driven Development (BDD) has emerged as a widely adopted software engineering methodology that bridges the gap between technical teams and non-technical business stakeholders. By expressing domain specifications in structured, human-readable formats - most notably Gherkin syntax (\texttt{Given-When-Then}) - BDD enables executable specifications that function as both clear documentation and automated test suites. However, manually authoring and maintaining comprehensive BDD test suites across large-scale software systems requires substantial engineering effort and domain expertise.
+
+Recent developments in Large Language Models (LLMs) have spurred growing interest in automating test script synthesis directly from Software Requirement Specifications (SRS). Modern LLMs demonstrate impressive capability in generating syntactically valid Gherkin scenarios with high execution pass rates \cite{Karpurapu2024} . Despite these initial achievements, current evaluation methodologies predominantly rely on surface-level metrics, such as compilation success, step-definition matching, and raw test execution pass rates.
+
+A critical research gap exists regarding whether syntactically valid and executable AI-generated BDD test scripts possess genuine semantic fault-detection capability—a limitation identified as GAP-M. High test execution pass rates can create an illusion of safety, where passing test suites mask underlying logical flaws \cite{Li2025} because generated assertions fail to validate state transitions or negative business constraints. Evaluating this deeper dimension of test quality requires assessing test suites against structural fault injection techniques such as mutation testing.
+
+To address this gap, this study empirically evaluates the reliability, execution failure dynamics, and semantic fault-detection efficacy of LLM-generated BDD scripts applied to an open-source Java MVC e-commerce system. The evaluation benchmarks three prompting strategies—Zero-shot, Few-shot, and Chain-of-Thought (CoT)—across a ground-truth dataset of 100 User Stories (US).
+
+This investigation is guided by three core Research Questions:
+\begin{itemize}
+    \item \textbf{RQ1 (Quantitative Reliability):} How do different prompting strategies (Zero-shot, Few-shot, CoT) impact the compilation success, quarantine rates, and overall Executable Rate of generated BDD test scripts?
+    \item \textbf{RQ2 (Failure Taxonomy):} What primary failure modes emerge during the automated execution of LLM-generated scripts?
+    \item \textbf{RQ3 (Qualitative Efficacy and Validity):} Why do automated mutation testing tools (such as PITest) yield minimal fault detection on simple Web applications, and what architectural prerequisites are required for effective AI-driven test evaluation?
+\end{itemize}
+
+Through an empirical evaluation comprising 27 batch executions across 100 User Stories, this paper makes four core contributions to software testing research:
+\begin{enumerate}
+    \item \textbf{Automated Two-Pass Quarantine Framework:} A continuous orchestration engine that executes generated BDD suites, isolates non-compiling or broken scenarios using automated \texttt{@ignore} quarantine tagging, and measures stable execution parameters.
+    \item \textbf{Ground-Truth E-Commerce Dataset:} A benchmark consisting of 100 standardized User Stories mapped across core business modules (User Authentication, Product Management, Cart Operations, and Order Processing) of a Java Spring MVC Web application.
+    \item \textbf{Empirical Execution Failure Taxonomy:} A detailed classification of execution failures across Zero-shot, Few-shot, and CoT strategies, highlighting the dominant roles of missing step definitions and missing context.
+    \item \textbf{Architectural Prerequisites for Mutation Testing:} A qualitative root-cause analysis demonstrating how target applications with anemic CRUD architectures structurally limit mutation testing, establishing clear empirical guidelines for target application selection in future LLM test generation research.
+\end{enumerate}
+
+The remainder of this paper is organized as follows: Section~\ref{sec:related} reviews existing literature; Section~\ref{sec:methodology} describes the target application, dataset, and pipeline; Section~\ref{sec:results} presents quantitative findings; Section~\ref{sec:discussion} discusses qualitative insights; Section~\ref{sec:threats} addresses threats to validity; and Section ~\ref{sec:conclusion} concludes with key takeaways and directions for future research.

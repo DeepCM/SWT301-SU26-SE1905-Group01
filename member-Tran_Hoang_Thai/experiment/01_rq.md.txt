@@ -1,0 +1,16 @@
+# Research Question - LLM for Acceptance Test Automation (BDD/Gherkin)
+
+
+## RQ chính thức 
+
+Đối với tập dữ liệu 500+ User Stories và Use Cases từ các dự án Web Application thực tiễn, việc áp dụng mô hình LLM mã nguồn mở được tinh chỉnh (fine-tuned) kết hợp chiến lược Few-shot Prompting có đạt Mutation Score (tỷ lệ phát hiện lỗi) > 80% so với phương pháp tạo kịch bản Zero-shot trên các mô hình thương mại mặc định không?
+
+## PICO 
+
+- **P (Population):** 500 user stories được viết chuẩn theo định dạng Connextra (As a... I want to... So that...), thu thập thực tế từ 4 sản phẩm phần mềm thương mại thuộc các domain kỹ nghệ phần mềm (SE) hoàn toàn khác nhau.
+
+- **I (Intervention):** Áp dụng mô hình GPT-4o cấu hình kiểm soát độ nhiễu tuyệt đối (temperature = 0, top_p = 1.0) kết hợp lần lượt với 3 chiến lược kỹ nghệ prompt: Zero-shot, Few-shot, và Chain-of-Thought (CoT) để tự động sinh các kịch bản kiểm thử Gherkin BDD (Given-When-Then).
+
+- **C (Comparison): Đối chứng trực tiếp với tập kịch bản Gherkin BDD nền tảng (Ground Truth) do chính các kiểm thử viên chuyên gia (expert testers) tự tay biên soạn cho cùng tập 500 user stories đó.
+
+- **O (Outcome): Chiến lược Zero-shot tối ưu nhất cho GPT-4o, vượt ngưỡng độ tương đồng ngữ nghĩa $\ge 0.85$ so với kịch bản viết tay của chuyên gia.Độ phủ tiêu chí chấp nhận (AC coverage) đạt mức cao nhất khi prompt kết hợp chặt chẽ giữa User Story và mô tả yêu cầu chi tiết

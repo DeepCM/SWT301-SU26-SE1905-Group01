@@ -1,0 +1,1696 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mshopping-cart:shopping-cart[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Shopping Cart 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Deleting /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 16 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper-maven-plugin:3.3.0:add-source[m [1m(add-source)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Source directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 16 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 40 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mshopping-cart[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] Copying 15 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 3 source files to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mshopping-cart[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.shashi.test.RunCucumberTest
+
+Scenario: Happy Path - Adding a new product                    [90m# src/test/resources/features/US-003.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099999"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099999"[0m[36m should exist[0m    [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Negative Path - Adding a product with an existing product ID   [90m# src/test/resources/features/US-003.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m[36m should not exist[0m          [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product ID already exists"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Boundary Case - Adding a product with missing name            [90m# src/test/resources/features/US-003.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099998"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099998"[0m[36m should not exist[0m         [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product name is required"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Happy Path - Update existing product details           [90m# src/test/resources/features/US-004.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                   [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m             [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin updates the "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m[36m should exist[0m      [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Negative Path - Update non-existent product                  [90m# src/test/resources/features/US-004.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P999999999"[0m[32m does not exist[0m                [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin updates the "product" with ID "P999999999"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product cannot be found"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Boundary Case - Update product price to negative value                    [90m# src/test/resources/features/US-004.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin sets the "price" of "product" with ID "P20230423082243" to -100.00[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Prices must be non-negative"[0m          [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful product search by name or type                 [90m# src/test/resources/features/US-017.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                   [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer enters a valid search term[0m
+  [36mAnd [0m[36mthe customer executes the search[0m
+  [36mThen [0m[36mthe relevant products should be displayed[0m
+  [36mAnd [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"searchResults"[0m[36m page[0m [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: No search results found                                         [90m# src/test/resources/features/US-017.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer enters a search term that does not match any products[0m
+  [36mAnd [0m[36mthe customer executes the search[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"No results found"[0m           [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mAnd [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"searchResults"[0m[36m page[0m       [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Empty search input                                                    [90m# src/test/resources/features/US-017.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                               [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer submits an empty search[0m
+  [36mAnd [0m[36mthe customer attempts to look for results[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Please fill out the search field"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mAnd [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"searchResults"[0m[36m page[0m             [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin searches for customer orders successfully                       [90m# src/test/resources/features/US-018.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin inputs a customer name "guest@gmail.com" or order ID "TR10001"[0m
+  [36mThen [0m[36mthe relevant orders should be displayed[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin searches for customer orders with no matches                                  [90m# src/test/resources/features/US-018.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin inputs a customer name "nonexistent@gmail.com" or order ID "TR99999"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"No orders found matching your search criteria."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin attempts to search orders without proper permissions                              [90m# src/test/resources/features/US-018.feature:13[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                    [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin inputs a customer name "admin@gmail.com" or order ID "TR10001"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"You do not have permission to access these orders."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin adds a new product successfully                                                                                                           [90m# src/test/resources/features/US-023.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                                            [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on the add product page[0m
+  [36mWhen [0m[36mI fill in valid product details with ID "P20230423099999", name "New Product", type "gadget", info "Latest gadget", price 199.99, and quantity 100[0m
+  [36mWhen [0m[36mthe admin submits the product addition form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product added successfully."[0m                                                                                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099999"[0m[36m should exist[0m                                                                                               [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin tries to add a product with an existing product ID                                                                                                 [90m# src/test/resources/features/US-023.feature:11[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                                                     [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on the add product page[0m
+  [36mGiven [0m[36ma [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m[36m exists[0m                                                                                                               [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [36mWhen [0m[36mI fill in valid product details with ID "P20230423082243", name "Duplicate Product", type "gadget", info "Duplicate gadget", price 199.99, and quantity 100[0m
+  [36mWhen [0m[36mthe admin submits the product addition form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error: Product ID already exists."[0m                                                                                   [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m[36m should exist[0m                                                                                                        [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin submits the form with missing required fields                                                                           [90m# src/test/resources/features/US-023.feature:20[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mGiven [0m[33mI am on the add product page[0m
+  [36mWhen [0m[36mI fill in product details with ID "P20230423099998", name "", type "gadget", info "Missing name", price 199.99, and quantity 100[0m
+  [36mWhen [0m[36mthe admin submits the product addition form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Please fill in all required fields."[0m                                                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099998"[0m[36m should not exist[0m                                                                         [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful product update                                                                            [90m# src/test/resources/features/US-024.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                                           [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin navigates to the update product page[0m
+  [36mWhen [0m[36mthe admin enters valid product details with ID "P20230423082243", price "130000.00", and quantity "900"[0m
+  [36mWhen [0m[36mthe admin submits the update form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product update successful"[0m                                       [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m                                           [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update non-existent product                                                                 [90m# src/test/resources/features/US-024.feature:12[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                        [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P99999999999"[0m[32m does not exist[0m                                             [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin navigates to the update product page[0m
+  [36mWhen [0m[36mthe admin enters product details with ID "P99999999999", price "130000.00", and quantity "900"[0m
+  [36mWhen [0m[36mthe admin submits the update form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product not found"[0m                                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m                                  [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Update product with zero price                                                            [90m# src/test/resources/features/US-024.feature:21[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                                [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin navigates to the update product page[0m
+  [36mWhen [0m[36mthe admin enters product details with ID "P20230423082243", price "0.00", and quantity "900"[0m
+  [36mWhen [0m[36mthe admin submits the update form[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Price must be greater than zero"[0m                      [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m                                [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin adds a new product successfully                                                     [90m# src/test/resources/features/US-037.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099999"[0m
+  [36mAnd [0m[36mthe admin sets the "pname" of "product" with ID "P20230423099999" to "New Product"[0m
+  [36mAnd [0m[36mthe admin sets the "ptype" of "product" with ID "P20230423099999" to "mobile"[0m
+  [36mAnd [0m[36mthe admin sets the "pinfo" of "product" with ID "P20230423099999" to "This is a new product."[0m
+  [36mAnd [0m[36mthe admin sets the "pprice" of "product" with ID "P20230423099999" to 100.00[0m
+  [36mAnd [0m[36mthe admin sets the "pquantity" of "product" with ID "P20230423099999" to 10[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099999"[0m[36m should exist[0m                                         [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product added successfully."[0m                          [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin tries to add a product with an existing ID                      [90m# src/test/resources/features/US-037.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mAnd [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                              [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error: Product ID already taken."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin leaves required fields empty                                           [90m# src/test/resources/features/US-037.feature:20[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099998"[0m
+  [36mAnd [0m[36mthe admin sets the "pname" of "product" with ID "P20230423099998" to ""[0m
+  [36mAnd [0m[36mthe admin sets the "pprice" of "product" with ID "P20230423099998" to null[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error: Required fields cannot be empty."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successful product search with valid keyword                     [90m# src/test/resources/features/US-042.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer searches for products with the keyword "iPhone"[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"productList"[0m[36m page[0m         [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Showing results for 'iPhone'"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: No products match the search term                                     [90m# src/test/resources/features/US-042.feature:9[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                               [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer searches for products with the keyword "nonexistentproduct"[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"productList"[0m[36m page[0m              [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"No products match your search."[0m    [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Search term is empty                                            [90m# src/test/resources/features/US-042.feature:15[0m
+  [32mGiven [0m[32mthe [0m[32m[1mcustomer[0m[32m is logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe customer searches for products with an empty string[0m
+  [36mThen [0m[36mthe [0m[36m[1mcustomer[0m[36m should be redirected to the [0m[36m[1m"productList"[0m[36m page[0m        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mAnd [0m[36mthe system should display the message [0m[36m[1m"Please enter a search term."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully adding a product                        [90m# src/test/resources/features/US-053.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099999"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099999"[0m[36m should exist[0m    [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to add a product with an existing ID                [90m# src/test/resources/features/US-053.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product ID already exists"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to add a product with missing required fields             [90m# src/test/resources/features/US-053.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099998"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Missing required product fields"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully update product details                                        [90m# src/test/resources/features/US-054.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                 [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin updates the "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m[36m should exist[0m                          [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product details updated successfully."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update a non-existent product                [90m# src/test/resources/features/US-054.feature:10[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                    [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P999999"[0m[32m does not exist[0m              [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin updates the "product" with ID "P999999"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P999999"[0m[36m should not exist[0m           [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product not found."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to update product with invalid price format                                       [90m# src/test/resources/features/US-054.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                                [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin updates the "product" with ID "P20230423082243" to have a price of "invalid_price"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Invalid price format."[0m                                [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully remove a product from inventory                       [90m# src/test/resources/features/US-072.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                               [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                         [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: ps try close, isNull=true
+  [32mWhen [0m[32mthe [0m[32m[1madmin[0m[32m removes the [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m             [90m# com.shashi.test.StepDefinitions.theActorRemovesEntity(java.lang.String,java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [31mThen [0m[31mthe [0m[31m[1m"product"[0m[31m with ID [0m[31m[1m"P20230423082243"[0m[31m should not exist[0m              [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423082243" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-072.feature:7)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m         [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product successfully removed."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a non-existent product                            [90m# src/test/resources/features/US-072.feature:11[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P99999999999"[0m[32m does not exist[0m                     [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin tries to remove the "product" with ID "P99999999999"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Error: Product does not exist."[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempt to remove a product while not logged in                   [90m# src/test/resources/features/US-072.feature:17[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is not logged in[0m                                          [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin attempts to remove the "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"login"[0m[36m page[0m                   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest views available products [90m# src/test/resources/features/US-074.feature:3[0m
+  [33mGiven [0m[33mproducts are available[0m
+  [36mWhen [0m[36mthe guest browses or searches[0m
+  [36mThen [0m[36mthe products are displayed[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest searches for a non-existent product             [90m# src/test/resources/features/US-074.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                              [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe guest searches for a product that does not exist[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"No results found"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Guest applies a filter with no matching results          [90m# src/test/resources/features/US-074.feature:13[0m
+  [32mGiven [0m[32mthe [0m[32m[1mguest[0m[32m is not logged in[0m                                 [90m# com.shashi.test.StepDefinitions.theActorIsNotLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe guest applies a filter that results in no products[0m
+  [36mThen [0m[36mthe system should indicate "No products match the criteria"[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Successfully adding a new product to the inventory   [90m# src/test/resources/features/US-084.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                 [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099999"[0m
+  [36mThen [0m[36mthe [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423099999"[0m[36m should exist[0m    [90m# com.shashi.test.StepDefinitions.thenEntityShouldExist(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to add a product with a duplicate PID               [90m# src/test/resources/features/US-084.feature:8[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                     [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423082243"[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product ID already exists"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to add a product with missing required fields                                                      [90m# src/test/resources/features/US-084.feature:14[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                          [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+DEBUG: Closing DB resources
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: rs try close, isNull=false
+ DEBUG: rs.isClosed()=true
+  [32mWhen [0m[32mthe [0m[32m[1madmin[0m[32m submits the registration form with email [0m[32m[1m"admin@gmail.com"[0m[32m, password [0m[32m[1m"admin"[0m[32m, and confirmation [0m[32m[1m"admin"[0m [90m# com.shashi.test.StepDefinitions.theActorSubmitsRegistrationForm(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Required fields are missing"[0m                                              [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Required fields are missing"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-084.feature:17)
+[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Attempting to add a product with negative pricing                        [90m# src/test/resources/features/US-084.feature:19[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                     [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423099998"[0m
+  [36mAnd [0m[36mthe admin sets the "price" of "product" with ID "P20230423099998" to -100.00[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Price cannot be negative"[0m            [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Happy Path - Admin adds valid product details                                                                                                                                              [90m# src/test/resources/features/US-088.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                                                                                       [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423082243"[0m
+  [36mAnd [0m[36mthe admin sets the "pname" of "product" with ID "P20230423082243" to "APPLE iPhone 13 Pro (Graphite, 512 GB)"[0m
+  [36mAnd [0m[36mthe admin sets the "ptype" of "product" with ID "P20230423082243" to "mobile"[0m
+  [36mAnd [0m[36mthe admin sets the "pinfo" of "product" with ID "P20230423082243" to "iPhone 13. boasts an advanced dual-camera system that allows you to click mesmerising pictures with immaculate clarity."[0m
+  [36mAnd [0m[36mthe admin sets the "pprice" of "product" with ID "P20230423082243" to 125999.00[0m
+  [36mAnd [0m[36mthe admin sets the "pquantity" of "product" with ID "P20230423082243" to 1000[0m
+  [36mThen [0m[36mthe product with ID "P20230423082243" should exist[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Negative Path - Admin leaves required fields blank                                                                             [90m# src/test/resources/features/US-088.feature:13[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                           [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423084144"[0m
+  [36mAnd [0m[36mthe admin sets the "pname" of "product" with ID "P20230423084144" to ""[0m
+  [36mAnd [0m[36mthe admin sets the "ptype" of "product" with ID "P20230423084144" to "mobile"[0m
+  [36mAnd [0m[36mthe admin sets the "pinfo" of "product" with ID "P20230423084144" to "With a mind-blowing 16.51 cm (6.5) FHD+ Ultra-wide display."[0m
+  [36mAnd [0m[36mthe admin sets the "pprice" of "product" with ID "P20230423084144" to 11999.00[0m
+  [36mAnd [0m[36mthe admin sets the "pquantity" of "product" with ID "P20230423084144" to 1[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product name is required."[0m                                                                 [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Boundary Case - Admin enters invalid product price                                                                                    [90m# src/test/resources/features/US-088.feature:23[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                                                                  [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+  [33mWhen [0m[33mthe admin creates a "product" with ID "P20230423084145"[0m
+  [36mAnd [0m[36mthe admin sets the "pname" of "product" with ID "P20230423084145" to "MOTOROLA G32 Mobile"[0m
+  [36mAnd [0m[36mthe admin sets the "ptype" of "product" with ID "P20230423084145" to "mobile"[0m
+  [36mAnd [0m[36mthe admin sets the "pinfo" of "product" with ID "P20230423084145" to "This phone makes it possible to multitask while being entertained."[0m
+  [36mAnd [0m[36mthe admin sets the "pprice" of "product" with ID "P20230423084145" to -11999.00[0m
+  [36mAnd [0m[36mthe admin sets the "pquantity" of "product" with ID "P20230423084145" to 1[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product price must be a positive value."[0m                                                          [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin deletes an available product                                [90m# src/test/resources/features/US-094.feature:3[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                              [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                        [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: ps try close, isNull=true
+  [32mWhen [0m[32mthe [0m[32m[1madmin[0m[32m removes the [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m            [90m# com.shashi.test.StepDefinitions.theActorRemovesEntity(java.lang.String,java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [31mThen [0m[31mthe [0m[31m[1m"product"[0m[31m with ID [0m[31m[1m"P20230423082243"[0m[31m should not exist[0m             [90m# com.shashi.test.StepDefinitions.thenEntityShouldNotExist(java.lang.String,java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423082243" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:7)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m        [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Product removed successfully"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin tries to delete a product that is part of an open order                             [90m# src/test/resources/features/US-094.feature:11[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                                                      [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P20230423082243"[0m[32m exists[0m                                                [90m# com.shashi.test.StepDefinitions.givenEntityExists(java.lang.String,java.lang.String)[0m
+  [33mGiven [0m[33mthe "product" with ID "P20230423082243" has "quantity" of 1[0m
+  [36mGiven [0m[36mthe "product" with ID "P20230423082243" has been ordered[0m
+  [36mWhen [0m[36mthe [0m[36m[1madmin[0m[36m removes the [0m[36m[1m"product"[0m[36m with ID [0m[36m[1m"P20230423082243"[0m                                    [90m# com.shashi.test.StepDefinitions.theActorRemovesEntity(java.lang.String,java.lang.String,java.lang.String)[0m
+  [36mThen [0m[36mthe system should display the message [0m[36m[1m"Cannot delete product as it is part of an open order"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m                                [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+
+Scenario: Admin attempts to delete a product which does not exist      [90m# src/test/resources/features/US-094.feature:20[0m
+  [32mGiven [0m[32mthe [0m[32m[1madmin[0m[32m is logged in[0m                                         [90m# com.shashi.test.StepDefinitions.theActorIsLoggedIn(java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+  [32mGiven [0m[32ma [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P999999999"[0m[32m does not exist[0m                [90m# com.shashi.test.StepDefinitions.givenEntityDoesNotExist(java.lang.String,java.lang.String)[0m
+ DEBUG: con try close, isNull=false
+ DEBUG: con.isClosed()=false
+ DEBUG: con closed
+ DEBUG: ps try close, isNull=false
+ DEBUG: ps.isClosed()=true
+ DEBUG: ps try close, isNull=true
+  [32mWhen [0m[32mthe [0m[32m[1madmin[0m[32m removes the [0m[32m[1m"product"[0m[32m with ID [0m[32m[1m"P999999999"[0m            [90m# com.shashi.test.StepDefinitions.theActorRemovesEntity(java.lang.String,java.lang.String,java.lang.String)[0m
+  [31mThen [0m[31mthe system should display the message [0m[31m[1m"Product cannot be found"[0m [90m# com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(java.lang.String)[0m
+      [31mjava.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Product cannot be found"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:24)
+[0m
+  [36mThen [0m[36mthe [0m[36m[1madmin[0m[36m should be redirected to the [0m[36m[1m"adminViewProduct"[0m[36m page[0m   [90m# com.shashi.test.StepDefinitions.theActorShouldBeRedirectedToPage(java.lang.String,java.lang.String)[0m
+
+[HOOK] --- Starting System-Level Database Re-Import Baseline ---
+[HOOK] ✔ [SUCCESS] Database dropped, re-imported, and optimized successfully.
+
+Tests run: 46, Failures: 4, Errors: 42, Skipped: 0, Time elapsed: 70.008 sec <<< FAILURE!
+Happy Path - Adding a new product(Product Management #1)  Time elapsed: 2.595 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Adding a product with an existing product ID(Product Management #1)  Time elapsed: 2.16 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Adding a product with missing name(Product Management #1)  Time elapsed: 1.428 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Update existing product details(Product Management - Update Product)  Time elapsed: 1.345 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Update non-existent product(Product Management - Update Product)  Time elapsed: 1.302 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Update product price to negative value(Product Management - Update Product)  Time elapsed: 1.227 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin sets the "price" of "product" with ID "P20230423082243" to -100.00' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product search by name or type(Product Search Functionality)  Time elapsed: 1.252 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a valid search term' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer enters a valid search term")
+public void the_customer_enters_a_valid_search_term() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer executes the search")
+public void the_customer_executes_the_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant products should be displayed")
+public void the_relevant_products_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No search results found(Product Search Functionality)  Time elapsed: 1.262 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer enters a search term that does not match any products' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer enters a search term that does not match any products")
+public void the_customer_enters_a_search_term_that_does_not_match_any_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer executes the search")
+public void the_customer_executes_the_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Empty search input(Product Search Functionality)  Time elapsed: 1.292 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer submits an empty search' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the customer submits an empty search")
+public void the_customer_submits_an_empty_search() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the customer attempts to look for results")
+public void the_customer_attempts_to_look_for_results() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin searches for customer orders successfully(Admin Order Search)  Time elapsed: 1.42 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a customer name "guest@gmail.com" or order ID "TR10001"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin inputs a customer name {string} or order ID {string}")
+public void the_admin_inputs_a_customer_name_or_order_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the relevant orders should be displayed")
+public void the_relevant_orders_should_be_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin searches for customer orders with no matches(Admin Order Search)  Time elapsed: 1.324 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a customer name "nonexistent@gmail.com" or order ID "TR99999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin inputs a customer name {string} or order ID {string}")
+public void the_admin_inputs_a_customer_name_or_order_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to search orders without proper permissions(Admin Order Search)  Time elapsed: 1.402 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin inputs a customer name "admin@gmail.com" or order ID "TR10001"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin inputs a customer name {string} or order ID {string}")
+public void the_admin_inputs_a_customer_name_or_order_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds a new product successfully(Product Management #2)  Time elapsed: 1.584 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I fill in valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_fill_in_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the product addition form")
+public void the_admin_submits_the_product_addition_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with an existing product ID(Product Management #2)  Time elapsed: 1.407 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I fill in valid product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_fill_in_valid_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the product addition form")
+public void the_admin_submits_the_product_addition_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin submits the form with missing required fields(Product Management #2)  Time elapsed: 1.521 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'I am on the add product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("I am on the add product page")
+public void i_am_on_the_add_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("I fill in product details with ID {string}, name {string}, type {string}, info {string}, price {double}, and quantity {int}")
+public void i_fill_in_product_details_with_id_name_type_info_price_and_quantity(String string, String string2, String string3, String string4, Double double1, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the product addition form")
+public void the_admin_submits_the_product_addition_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product update(Update Product Details #1)  Time elapsed: 1.374 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the update product page")
+public void the_admin_navigates_to_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin enters valid product details with ID {string}, price {string}, and quantity {string}")
+public void the_admin_enters_valid_product_details_with_id_price_and_quantity(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the update form")
+public void the_admin_submits_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update non-existent product(Update Product Details #1)  Time elapsed: 1.372 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the update product page")
+public void the_admin_navigates_to_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin enters product details with ID {string}, price {string}, and quantity {string}")
+public void the_admin_enters_product_details_with_id_price_and_quantity(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the update form")
+public void the_admin_submits_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Update product with zero price(Update Product Details #1)  Time elapsed: 1.428 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin navigates to the update product page")
+public void the_admin_navigates_to_the_update_product_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin enters product details with ID {string}, price {string}, and quantity {string}")
+public void the_admin_enters_product_details_with_id_price_and_quantity(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin submits the update form")
+public void the_admin_submits_the_update_form() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin adds a new product successfully(Product Management #3)  Time elapsed: 1.628 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin tries to add a product with an existing ID(Product Management #3)  Time elapsed: 1.494 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin leaves required fields empty(Product Management #3)  Time elapsed: 1.494 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to null")
+public void the_admin_sets_the_of_with_id_to_null(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successful product search with valid keyword(Product Search)  Time elapsed: 1.624 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer searches for products with the keyword "iPhone"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer searches for products with the keyword {string}")
+public void the_customer_searches_for_products_with_the_keyword(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+No products match the search term(Product Search)  Time elapsed: 1.669 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer searches for products with the keyword "nonexistentproduct"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer searches for products with the keyword {string}")
+public void the_customer_searches_for_products_with_the_keyword(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Search term is empty(Product Search)  Time elapsed: 1.41 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the customer searches for products with an empty string' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the customer searches for products with an empty string")
+public void the_customer_searches_for_products_with_an_empty_string() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully adding a product(Product Management #4)  Time elapsed: 1.465 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with an existing ID(Product Management #4)  Time elapsed: 1.409 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with missing required fields(Product Management #4)  Time elapsed: 1.355 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully update product details(Update Product Details #2)  Time elapsed: 1.393 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update a non-existent product(Update Product Details #2)  Time elapsed: 1.352 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string}")
+public void the_admin_updates_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to update product with invalid price format(Update Product Details #2)  Time elapsed: 1.462 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin updates the "product" with ID "P20230423082243" to have a price of "invalid_price"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin updates the {string} with ID {string} to have a price of {string}")
+public void the_admin_updates_the_with_id_to_have_a_price_of(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully remove a product from inventory(Product Management - Remove Products from Inventory)  Time elapsed: 1.597 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423082243" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-072.feature:7)
+
+Attempt to remove a non-existent product(Product Management - Remove Products from Inventory)  Time elapsed: 1.51 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin tries to remove the "product" with ID "P99999999999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin tries to remove the {string} with ID {string}")
+public void the_admin_tries_to_remove_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempt to remove a product while not logged in(Product Management - Remove Products from Inventory)  Time elapsed: 1.512 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin attempts to remove the "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin attempts to remove the {string} with ID {string}")
+public void the_admin_attempts_to_remove_the_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest views available products(Product Viewing)  Time elapsed: 1.535 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'products are available' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("products are available")
+public void products_are_available() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the guest browses or searches")
+public void the_guest_browses_or_searches() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the products are displayed")
+public void the_products_are_displayed() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest searches for a non-existent product(Product Viewing)  Time elapsed: 1.431 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest searches for a product that does not exist' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the guest searches for a product that does not exist")
+public void the_guest_searches_for_a_product_that_does_not_exist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Guest applies a filter with no matching results(Product Viewing)  Time elapsed: 1.342 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the guest applies a filter that results in no products' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the guest applies a filter that results in no products")
+public void the_guest_applies_a_filter_that_results_in_no_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the system should indicate {string}")
+public void the_system_should_indicate(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Successfully adding a new product to the inventory(Product Management #5)  Time elapsed: 1.405 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with a duplicate PID(Product Management #5)  Time elapsed: 1.519 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Attempting to add a product with missing required fields(Product Management #5)  Time elapsed: 1.515 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Required fields are missing"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-084.feature:17)
+
+Attempting to add a product with negative pricing(Product Management #5)  Time elapsed: 1.518 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423099998"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Happy Path - Admin adds valid product details(Product Management - Validate Product Details)  Time elapsed: 1.514 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423082243"' and 6 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the product with ID {string} should exist")
+public void the_product_with_id_should_exist(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Negative Path - Admin leaves required fields blank(Product Management - Validate Product Details)  Time elapsed: 1.365 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084144"' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Boundary Case - Admin enters invalid product price(Product Management - Validate Product Details)  Time elapsed: 1.492 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the admin creates a "product" with ID "P20230423084145"' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("the admin creates a {string} with ID {string}")
+public void the_admin_creates_a_with_id(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {string}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {double}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Double double1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("the admin sets the {string} of {string} with ID {string} to {int}")
+public void the_admin_sets_the_of_with_id_to(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin deletes an available product(Product Management - Deleting Products from Inventory)  Time elapsed: 1.48 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.shashi.test.StepDefinitions.thenEntityShouldNotExist(StepDefinitions.java:553)
+	at ✽.the "product" with ID "P20230423082243" should not exist(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:7)
+
+Admin tries to delete a product that is part of an open order(Product Management - Deleting Products from Inventory)  Time elapsed: 1.441 sec  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: The step 'the "product" with ID "P20230423082243" has "quantity" of 1' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("the {string} with ID {string} has {string} of {int}")
+public void the_with_id_has_of(String string, String string2, String string3, Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("the {string} with ID {string} has been ordered")
+public void the_with_id_has_been_ordered(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Admin attempts to delete a product which does not exist(Product Management - Deleting Products from Inventory)  Time elapsed: 1.392 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.shashi.test.StepDefinitions.theSystemShouldDisplayMessage(StepDefinitions.java:514)
+	at ✽.the system should display the message "Product cannot be found"(file:///content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/src/test/resources/features/US-094.feature:24)
+
+
+Results :
+
+Failed tests:   Successfully remove a product from inventory(Product Management - Remove Products from Inventory)
+  Attempting to add a product with missing required fields(Product Management #5)
+  Admin deletes an available product(Product Management - Deleting Products from Inventory)
+  Admin attempts to delete a product which does not exist(Product Management - Deleting Products from Inventory)
+
+Tests in error: 
+  Happy Path - Adding a new product(Product Management #1): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Negative Path - Adding a product with an existing product ID(Product Management #1): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Boundary Case - Adding a product with missing name(Product Management #1): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Happy Path - Update existing product details(Product Management - Update Product): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Negative Path - Update non-existent product(Product Management - Update Product): The step 'the admin updates the "product" with ID "P999999999"' is undefined.(..)
+  Boundary Case - Update product price to negative value(Product Management - Update Product): The step 'the admin sets the "price" of "product" with ID "P20230423082243" to -100.00' is undefined.(..)
+  Successful product search by name or type(Product Search Functionality): The step 'the customer enters a valid search term' and 2 other step(s) are undefined.(..)
+  No search results found(Product Search Functionality): The step 'the customer enters a search term that does not match any products' and 1 other step(s) are undefined.(..)
+  Empty search input(Product Search Functionality): The step 'the customer submits an empty search' and 1 other step(s) are undefined.(..)
+  Admin searches for customer orders successfully(Admin Order Search): The step 'the admin inputs a customer name "guest@gmail.com" or order ID "TR10001"' and 1 other step(s) are undefined.(..)
+  Admin searches for customer orders with no matches(Admin Order Search): The step 'the admin inputs a customer name "nonexistent@gmail.com" or order ID "TR99999"' is undefined.(..)
+  Admin attempts to search orders without proper permissions(Admin Order Search): The step 'the admin inputs a customer name "admin@gmail.com" or order ID "TR10001"' is undefined.(..)
+  Admin adds a new product successfully(Product Management #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Admin tries to add a product with an existing product ID(Product Management #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Admin submits the form with missing required fields(Product Management #2): The step 'I am on the add product page' and 2 other step(s) are undefined.(..)
+  Successful product update(Update Product Details #1): The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.(..)
+  Update non-existent product(Update Product Details #1): The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.(..)
+  Update product with zero price(Update Product Details #1): The step 'the admin navigates to the update product page' and 2 other step(s) are undefined.(..)
+  Admin adds a new product successfully(Product Management #3): The step 'the admin creates a "product" with ID "P20230423099999"' and 5 other step(s) are undefined.(..)
+  Admin tries to add a product with an existing ID(Product Management #3): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Admin leaves required fields empty(Product Management #3): The step 'the admin creates a "product" with ID "P20230423099998"' and 2 other step(s) are undefined.(..)
+  Successful product search with valid keyword(Product Search): The step 'the customer searches for products with the keyword "iPhone"' is undefined.(..)
+  No products match the search term(Product Search): The step 'the customer searches for products with the keyword "nonexistentproduct"' is undefined.(..)
+  Search term is empty(Product Search): The step 'the customer searches for products with an empty string' is undefined.(..)
+  Successfully adding a product(Product Management #4): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Attempting to add a product with an existing ID(Product Management #4): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Attempting to add a product with missing required fields(Product Management #4): The step 'the admin creates a "product" with ID "P20230423099998"' is undefined.(..)
+  Successfully update product details(Update Product Details #2): The step 'the admin updates the "product" with ID "P20230423082243"' is undefined.(..)
+  Attempt to update a non-existent product(Update Product Details #2): The step 'the admin updates the "product" with ID "P999999"' is undefined.(..)
+  Attempt to update product with invalid price format(Update Product Details #2): The step 'the admin updates the "product" with ID "P20230423082243" to have a price of "invalid_price"' is undefined.(..)
+  Attempt to remove a non-existent product(Product Management - Remove Products from Inventory): The step 'the admin tries to remove the "product" with ID "P99999999999"' is undefined.(..)
+  Attempt to remove a product while not logged in(Product Management - Remove Products from Inventory): The step 'the admin attempts to remove the "product" with ID "P20230423082243"' is undefined.(..)
+  Guest views available products(Product Viewing): The step 'products are available' and 2 other step(s) are undefined.(..)
+  Guest searches for a non-existent product(Product Viewing): The step 'the guest searches for a product that does not exist' is undefined.(..)
+  Guest applies a filter with no matching results(Product Viewing): The step 'the guest applies a filter that results in no products' and 1 other step(s) are undefined.(..)
+  Successfully adding a new product to the inventory(Product Management #5): The step 'the admin creates a "product" with ID "P20230423099999"' is undefined.(..)
+  Attempting to add a product with a duplicate PID(Product Management #5): The step 'the admin creates a "product" with ID "P20230423082243"' is undefined.(..)
+  Attempting to add a product with negative pricing(Product Management #5): The step 'the admin creates a "product" with ID "P20230423099998"' and 1 other step(s) are undefined.(..)
+  Happy Path - Admin adds valid product details(Product Management - Validate Product Details): The step 'the admin creates a "product" with ID "P20230423082243"' and 6 other step(s) are undefined.(..)
+  Negative Path - Admin leaves required fields blank(Product Management - Validate Product Details): The step 'the admin creates a "product" with ID "P20230423084144"' and 5 other step(s) are undefined.(..)
+  Boundary Case - Admin enters invalid product price(Product Management - Validate Product Details): The step 'the admin creates a "product" with ID "P20230423084145"' and 5 other step(s) are undefined.(..)
+  Admin tries to delete a product that is part of an open order(Product Management - Deleting Products from Inventory): The step 'the "product" with ID "P20230423082243" has "quantity" of 1' and 1 other step(s) are undefined.(..)
+
+Tests run: 46, Failures: 4, Errors: 42, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:21 min
+[[1;34mINFO[m] Finished at: 2026-07-15T07:38:52Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+--- STDERR ---
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.ProductServiceImpl.removeProduct(ProductServiceImpl.java:89)
+	at com.shashi.test.StepDefinitions.removeEntity(StepDefinitions.java:140)
+	at com.shashi.test.StepDefinitions.theActorRemovesEntity(StepDefinitions.java:407)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`shopping-cart`.`usercart`, CONSTRAINT `prodidcart` FOREIGN KEY (`prodid`) REFERENCES `product` (`pid`))
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at com.shashi.service.impl.ProductServiceImpl.removeProduct(ProductServiceImpl.java:89)
+	at com.shashi.test.StepDefinitions.removeEntity(StepDefinitions.java:140)
+	at com.shashi.test.StepDefinitions.theActorRemovesEntity(StepDefinitions.java:407)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:130)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:130)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.junit.Cucumber$RunBeforeAllHooks.evaluate(Cucumber.java:266)
+	at io.cucumber.junit.Cucumber$RunAfterAllHooks.evaluate(Cucumber.java:281)
+	at io.cucumber.junit.Cucumber$StartTestRun.evaluate(Cucumber.java:233)
+	at io.cucumber.junit.Cucumber$FinishTestRun.evaluate(Cucumber.java:248)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:252)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:141)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:112)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:189)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:165)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:85)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:115)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:75)
+[32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m

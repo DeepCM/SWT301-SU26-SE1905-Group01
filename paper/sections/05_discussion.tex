@@ -1,0 +1,52 @@
+\section{Discussion}\label{sec:discussion}
+
+The empirical evaluation presents a clear paradox in LLM-driven software testing. On one hand, advanced prompting techniques yield syntactically valid Gherkin feature files that achieve near-perfect compilation rates during initial test runner passes. On the other hand, fault-detection efficacy remained strictly at 0\% across all prompting strategies under PITest mutation analysis. Rather than indicating an outright failure of automated test generation, this result reveals structural limitations in both the target system architecture and the abstraction depth of the generated step definitions.
+
+\subsection{The Primary Bottleneck: Execution Quarantine}
+Before analyzing system architecture, it is critical to acknowledge that the primary reason for a 0\% mutation score was the inability of the generated scripts to execute. Because mutation testing (Pass 2) only runs on passing tests, the pipeline automatically quarantined 98.4\% (904/918) of all generated scenarios due to runtime errors or missing step definitions. A test that cannot compile or execute cannot kill a mutant. Therefore, the 0\% mutation score is fundamentally a reflection of poor semantic alignment with the test automation glue code.
+
+\subsection{Architectural Deficiencies of the Target System} The primary driver behind the zero mutation score is the application's anemic domain model. As demonstrated in the \texttt{addProduct} implementation below, the system lacks essential "guard rails":
+{\footnotesize
+\begin{verbatim}
+public String addProduct(ProductBean product) {
+    // ... (Connection logic)
+    ps = con.prepareStatement
+    ("insert into product 
+    values(?,?,?,?,?,?,?);");
+    ps.setDouble(5, product.getProdPrice());  
+    // No validation for negative values
+    ps.setInt(6, product.getProdQuantity()); 
+    // No boundary checks
+    int k = ps.executeUpdate();
+    if (k > 0) {
+        status = "Product Added Successfully...";
+    }
+    // ...
+}
+\end{verbatim}
+}
+
+
+The Problem: The code performs raw CRUD operations without enforcing domain invariants. Because it accepts malformed data (like negative prices) without raising exceptions, any logic mutations injected by PITest do not disrupt the execution path. Consequently, the Gherkin tests - which only verify successful completion—cannot detect the underlying state corruption, leaving the mutants "alive."
+
+
+For example, when processing cart update requests, the backend accepts negative item quantities and malformed product identifiers directly into persistent storage without raising exceptions or triggering validation failures. Consequently, when PITest injected conditional boundary mutations or negated relational operators into these Java classes, the internal system state was altered without disrupting the execution path. Because the target application lacks backend guard rails, the generated test suites could not detect mutated logic, leaving every synthetic fault un-killed.
+
+\subsection{Assertion Depth and Step Definition Abstraction}
+A secondary bottleneck stems from the abstraction layer separating Gherkin scenario steps from underlying Java execution hooks. The continuous orchestration pipeline relied on AI-generated step definitions to execute generated feature files. While these step definitions successfully mapped Gherkin steps to web driver interactions and API endpoints, they suffered from shallow assertion logic.
+
+Most step definitions evaluated successful HTTP response codes or basic interface renders rather than asserting deep state changes within the MySQL database or internal session objects. When tests ran against mutated code, the step definitions validated that a page loaded or an endpoint returned a success status, effectively ignoring subtle logical corruptions introduced by PITest. This abstraction gap illustrates that high surface-level execution rates can easily mask weak semantic verification.
+
+\subsection{The Illusion of Test Safety}
+These findings highlight a significant vulnerability in relying exclusively on execution metrics such as test pass rates or compilation success. In typical continuous integration pipelines, an engineer observing high executable rates might assume robust test coverage. Our empirical results demonstrate that this assumption creates a false sense of security.
+
+Syntactically correct BDD scenarios that pass routine test runs may fail completely to detect underlying business logic mutations if neither the test assertions nor the application architecture enforce strict logic constraints. Researchers and practitioners evaluating LLM test generation must therefore look beyond execution success and evaluate semantic fault-catching power as the primary benchmark for test quality.
+
+\subsection{Implications for Automated Test Generation Benchmarks}
+The outcomes of this study point to essential guidelines for future research in AI-driven software testing:
+
+\begin{itemize}
+    \item \textbf{Target Selection Criteria:} Empirical evaluations must move away from simple or skeleton CRUD applications. Test generation tools require benchmarks with rich domain invariants, explicit validation logic, and complex state transitions to properly demonstrate fault detection capabilities.
+    \item \textbf{Pre-evaluation Logic Injection:} When evaluating legacy systems or simplified codebases, researchers should inject explicit validation constraints or synthetic logic checks prior to generating test scenarios.
+    \item \textbf{Deep State Assertions:} Prompt engineering frameworks must explicitly instruct language models to generate state-verifying assertions targeting database persistence and backend state rather than superficial UI elements.
+\end{itemize}

@@ -1,0 +1,66 @@
+\section{Methodology}
+\label{sec:methodology}
+
+To systematically evaluate the performance and fault-detection efficacy of LLM-generated BDD scripts, we implemented an automated, repeatable experimental framework. The architecture encompasses a target web-based application, a dataset of 100 User Stories (US), three distinct prompting strategies, and an automated continuous execution pipeline with a built-in quarantine mechanism. 
+
+
+\subsection{Target System Under Test Architecture}
+
+We selected an open-source Java MVC e-commerce platform as our target System Under Test (SUT). The application models a traditional online shopping cart, providing core functionality such as user authentication, product catalog browsing, cart management, and order checkout.
+
+The SUT technology stack includes:
+\begin{itemize}
+    \item \textbf{Backend Framework:} Java 8 with Spring MVC and Maven 3.6+ build management.
+    \item \textbf{Persistence Layer:} MySQL 8.0 relational database storing users, products, orders, and transactional state.
+    \item \textbf{Test Execution Framework:} Cucumber-JVM integrated with JUnit for running Gherkin feature files.
+    \item \textbf{Mutation Testing Engine:} PITest 1.4+ configured for byte-code level fault injection.
+\end{itemize}
+
+Structural profiling revealed that the application relies on lightweight Controller-Service-DAO layers. While this architecture provides full operational features for basic CRUD transactions, it lacks extensive input validation rules and state boundary checks at the service level.
+
+\subsection{Master Dataset Construction}
+
+To ensure consistent baseline conditions across all experimental runs, we constructed a standardized Master Dataset comprising 100 User Stories. We extracted these requirements directly from the target system's functional specification and database schema. 
+
+Each dataset entry follows a structured JSON format containing the following fields:
+\begin{itemize}
+    \item \textbf{Story Identifier:} Unique key mapping to target module components (e.g., \texttt{US\_01} to \texttt{US\_100}).
+    \item \textbf{User Story Statement:} Standard role-action-benefit template (\textit{"As a... I want to... So that..."}).
+    \item \textbf{Acceptance Criteria:} Explicit conditions defining expected UI behaviors, input validations, and database state transitions.
+    \item \textbf{Module Scope:} Functional categorization partitioning stories across core modules (Authentication, Product Catalog, Cart Management, Checkout, and Order History).
+\end{itemize}
+
+The 100 User Stories were organized into nine operational batches (\texttt{Batch01} through \texttt{Batch09}) to enable structured batch processing during test generation runs.
+
+\subsection{Prompt Engineering and Context Strategy Formulations}
+
+We evaluated test generation performance across three prompting strategies of increasing structural complexity:
+
+\begin{enumerate}
+    \item \textbf{Zero-Shot Baseline:} The model receives raw User Story statements and acceptance criteria without step definition contexts or execution examples. It generates Gherkin \texttt{.feature} files based entirely on pre-trained language patterns.
+    \item \textbf{Few-Shot Strategy:} The prompt includes fixed input-output examples demonstrating proper Gherkin syntax structure (\texttt{Given-When-Then}) and target module mappings.
+    \item \textbf{Few-Shot with Chain-of-Thought (CoT):} The prompt combines few-shot examples with explicit step-by-step reasoning instructions. The model must analyze pre-conditions, state changes, and post-conditions before generating the feature script. This approach aligns with reasoning-driven frameworks \cite{Li2025} which emphasize structured formalization.
+\end{enumerate}
+
+To minimize synthetic step failures caused by vocabulary divergence, we implemented a context injection engine. Before prompting the LLM (GPT-4o-mini), the engine injects three domain context artifacts into the system prompt:
+\begin{itemize}
+    \item \textbf{System Specification Document:} High-level overview of business rules and application flow.
+    \item \textbf{Feature Vocabulary Sheet:} Normalized terminology mapping Gherkin steps to concrete backend method signatures and step definition bindings.
+    \item \textbf{Database Schema Definition:} Structural table layout (\texttt{TableSchema.txt}) ensuring correct entity and attribute references.
+    \item \textbf{UI Routing} Structural screen flow (\texttt {UIMapping.txt}) ensuring correct references to web files.
+\end{itemize}
+
+\subsection{Two-Pass Continuous Quarantine Pipeline}
+
+Executing LLM-generated test scripts directly against an automated build pipeline often leads to cascading execution failures when individual test scenarios contain syntax errors or unmapped step definitions. To prevent broken scenarios from corrupting the entire suite evaluation, we engineered a Two-Pass Continuous Automation Pipeline with an automated quarantine engine.
+
+The orchestration pipeline executes across two consecutive passes:
+
+\paragraph{Pass 1: Compilation and Failure Detection.}
+The pipeline injects generated \texttt{.feature} files into the SUT test source tree and triggers Maven test execution. Upon completion, a parsing engine scans Maven build output logs and Cucumber reports. When execution errors occur—such as \texttt{StepDefinitionNotFound}, syntax compilation failures, or unexpected runtime exceptions—the orchestrator identifies the specific failing scenario line numbers.
+
+\paragraph{Automated Quarantine Mechanism.}
+The pipeline injects an \texttt{@ignore} annotation directly above each failing scenario in the corresponding \texttt{.feature} files. This isolates broken tests without modifying scenario logic or discarding valid test cases within the same file.
+
+\paragraph{Pass 2: Stable Suite Verification and Mutation Evaluation.}
+The pipeline re-executes the trimmed test suite. The remaining unannotated scenarios form the stable suite used to compute final execution pass rates and Executable Rate metrics. Immediately following Pass 2 execution, the orchestrator triggers PITest mutation testing on the stable suite to measure true fault-detection capabilities against backend Java bytecode.

@@ -1,0 +1,40 @@
+\section{Threats to Validity}
+\label{sec:threats}
+
+Evaluating automated test generation techniques using Large Language Models (LLMs) involves several methodological and structural threats to validity. In accordance with standard empirical software engineering practices, we categorize these threats into internal, external, construct, and conclusion validity, alongside the mitigation strategies applied during our evaluation.
+
+\subsection{Construct Validity}
+Construct validity addresses whether our evaluation metrics accurately reflect the theoretical constructs under investigation—namely, test suite reliability and bug-catching efficacy. 
+
+A principal threat in this dimension is the reliance on surface-level execution metrics. Prior studies frequently equate compilation success or assertion pass rates with test suite effectiveness. However, our empirical findings demonstrate a misalignment between execution pass rates and true fault-detection capability. While test generation across prompting strategies achieved variable execution pass rates, the resulting test suites produced a 0\% PITest mutation score. This discrepancy highlights that standard pass metrics measure syntactic alignment with the test runner rather than semantic verification of system behavior. 
+
+To mitigate this threat, we established a two-tiered evaluation model. Rather than treating test execution as the sole indicator of quality, we coupled Pass 1 and Pass 2 execution metrics with automated mutation analysis using PITest. Although the target system's architectural constraints ultimately prevented mutation killing, evaluating mutation coverage directly exposed the superficial nature of the generated step definitions \cite{Karpurapu2024}.
+
+\subsection{Internal Validity}
+Internal validity concerns internal experimental factors and uncontrolled variables that could influence the observed results.
+
+\begin{itemize}
+    \item \textbf{Model Non-Determinism and Drift:} Non-deterministic outputs from commercial LLMs pose a substantial threat to reproducibility. Temperature settings and underlying API updates can introduce variance across generation runs. To control for this, we fixed the decoding temperature parameter across all prompting strategies and pinned requests strictly to snapshot versions of GPT-4o-mini. Furthermore, every prompt request, system prompt configuration, and raw JSON response payload was systematically logged to maintain complete auditability.
+    
+    \item \textbf{Intermediary Translation Layer Fragility:} BDD feature files rely entirely on underlying Java step definitions and glue code to execute actions against the system under test. Errors occurring during test execution can stem either from faulty Gherkin scenario generation or from incomplete step definition implementations. To isolate these factors, we implemented a continuous two-pass orchestration pipeline. The pipeline automatically quarantined non-compiling and unmapped scenarios using automated annotation tags, ensuring that failure taxonomies isolated missing step definitions from genuine assertion failures.
+    
+    \item \textbf{Prompt Context Variability:} Differences in prompt structure across Zero-shot, Few-shot, and Chain-of-Thought techniques could introduce confounding bias. We mitigated this by enforcing a uniform template structure across all 27 experimental batch runs, holding the input ground-truth User Stories constant and varying only the contextual scaffolding provided to the model.
+\end{itemize}
+
+\subsection{External Validity}
+External validity examines the generalizability of our empirical findings to broader software engineering contexts, alternative target systems, and different LLM architectures.
+
+\begin{itemize}
+    \item \textbf{Target Application Architecture:} Our empirical evaluation was conducted on a single open-source Java Spring MVC e-commerce platform. The application operates primarily as an anemic CRUD system lacking strict backend validation rules, boundary checks, and explicit state invariants. Consequently, our quantitative mutation results reflect the specific architectural limitations of this application type and may not generalize to enterprise systems with rich domain logic or strict invariant validation layers \cite{Req2Road2026}, where state transitions are more rigid..
+    
+    \item \textbf{Dataset Scope and Domain Coverage:} The ground-truth dataset was restricted to 100 User Stories extracted from the target application's software requirements specification. While these stories cover primary user workflows—including user authentication, shopping cart management, and order processing—they do not encompass non-functional requirements or asynchronous reactive architectures.
+    
+    \item \textbf{Model Generalizability:} All experimental batches were executed using GPT-4o-mini. While this model represents a mainstream contemporary LLM used in software engineering tasks, performance dynamics may vary when applying alternative proprietary models or open-weights architectures.
+\end{itemize}
+
+\subsection{Conclusion Validity}
+Conclusion validity relates to the mathematical and statistical integrity of the inferences drawn from the experimental data.
+
+The primary threat to conclusion validity stems from statistical zero-variance limitations during mutation analysis. In our initial experimental design, we planned to perform non-parametric statistical testing, such as the Mann-Whitney U test and Binomial exact tests, against a predefined mutation score threshold. However, because PITest yielded a constant 0\% mutation score across all experimental batches, the variance across all prompt strategies was identically zero. Running rank-based or parametric hypothesis tests on arrays containing only zero values is mathematically invalid and yields undefined p-values.
+
+To address this limitation and preserve statistical validity, we adjusted our analytical framework. We restricted formal hypothesis testing to RQ1 execution metrics, applying Chi-Square tests of independence to evaluate differences in execution pass rates across prompt strategies. For RQ2 and RQ3, we replaced invalid statistical testing with qualitative failure taxonomy analysis and root-cause architectural profiling, ensuring that our conclusions remain statistically sound and grounded in empirical evidence.

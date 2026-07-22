@@ -1,0 +1,47 @@
+
+*{actor} must be replaced with : admin or customer or guest
+Core — Auth
+Given the {actor} is logged in
+Given the {actor} is not logged in
+When the {actor} logs in with username "{string}" and password "{string}"
+When the {actor} logs out
+When the {actor} submits the registration form with email "{string}", password "{string}", and confirmation "{string}"
+
+Core — Generic entity CRUD (covers Product, Order, Demand, Transaction — anywhere something is created/updated/removed by ID)
+Given a "{string}" with ID "{string}" exists
+Given a "{string}" with ID "{string}" does not exist
+When the {actor} creates a "{string}" with ID "{string}"
+When the {actor} updates the "{string}" with ID "{string}"
+When the {actor} removes the "{string}" with ID "{string}"
+Then the "{string}" with ID "{string}" should exist
+Then the "{string}" with ID "{string}" should not exist
+
+Core — Field/value assertions (covers stock quantity, price, order status, transaction status — anything with a named field and a value)
+Given the "{string}" with ID "{string}" has "{string}" of {int}
+When the {actor} sets the "{string}" of "{string}" with ID "{string}" to {int}
+Then the "{string}" with ID "{string}" should have "{string}" of {int}
+When the {actor} marks the "{string}" with ID "{string}" as "{string}"
+Then the "{string}" with ID "{string}" should have status "{string}"
+
+Core — Collections (covers Cart, Demand list — anything that holds N units of an item)
+Given the {actor}'s "{string}" contains {int} unit(s) of "{string}"
+Given the {actor}'s "{string}" is empty
+When the {actor} adds {int} unit(s) of "{string}" to their "{string}"
+When the {actor} removes "{string}" from their "{string}"
+When the {actor} updates the quantity of "{string}" in their "{string}" to {int}
+Then the {actor}'s "{string}" should contain {int} unit(s) of "{string}"
+Then the {actor}'s "{string}" should be empty
+
+Core — Payment/Transaction
+When the {actor} submits payment of {double} for "{string}" with ID "{string}"
+Then the transaction for "{string}" with ID "{string}" should be "{string}"
+
+Core — Communication (only genuinely bespoke shape, since it's a simple contact form)
+When the {actor} submits a message with name "{string}", email "{string}", and comment "{string}"
+
+Universal assertions (used everywhere, across every module)
+Then the {actor} should be redirected to the "{string}" page
+Then the system should display the message "{string}"
+Then the HTTP response code should be {int}
+
+

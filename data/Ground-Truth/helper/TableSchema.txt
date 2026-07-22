@@ -1,0 +1,129 @@
+=== TABLE: orders ===
+--- SCHEMA ---
++----------+---------------+------+-----+---------+-------+
+| Field    | Type          | Null | Key | Default | Extra |
++----------+---------------+------+-----+---------+-------+
+| orderid  | varchar(45)   | NO   | PRI | NULL    |       |
+| prodid   | varchar(45)   | NO   | PRI | NULL    |       |
+| quantity | int           | YES  |     | NULL    |       |
+| amount   | decimal(10,2) | YES  |     | NULL    |       |
+| shipped  | int           | NO   |     | 0       |       |
++----------+---------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++---------+-----------------+----------+-----------+---------+
+| orderid | prodid          | quantity | amount    | shipped |
++---------+-----------------+----------+-----------+---------+
+| TR10001 | P20230423082243 |        1 | 125999.00 |       0 |
++---------+-----------------+----------+-----------+---------+
+
+
+
+=== TABLE: product ===
+--- SCHEMA ---
++-----------+---------------+------+-----+---------+-------+
+| Field     | Type          | Null | Key | Default | Extra |
++-----------+---------------+------+-----+---------+-------+
+| pid       | varchar(45)   | NO   | PRI | NULL    |       |
+| pname     | varchar(100)  | YES  |     | NULL    |       |
+| ptype     | varchar(20)   | YES  |     | NULL    |       |
+| pinfo     | varchar(350)  | YES  |     | NULL    |       |
+| pprice    | decimal(12,2) | YES  |     | NULL    |       |
+| pquantity | int           | YES  |     | NULL    |       |
+| image     | longblob      | YES  |     | NULL    |       |
++-----------+---------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++-----------------+-------------------------------------------------------------------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+
+| pid             | pname                                                             | ptype  | pinfo                                                                                                                                                      | pprice    | pquantity |
++-----------------+-------------------------------------------------------------------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+
+| P20230423082243 | APPLE iPhone 13 Pro (Graphite, 512 GB)                            | mobile | 
+iPhone 13. boasts an advanced dual-camera system that allows you to click mesmerising pictures with immaculate clarity.                                  | 125999.00 |      1000 |
+| P20230423083830 | HP Intel Core i5 11th Gen                                         | laptop | Hp Laptop (8 GB/512 GB SSD/Windows 11 Home) 15s- fr4000TU Thin and Light Laptop  (15.6 Inch, Natural Silver, 1.69 Kg, With MS Office)                      |  40990.00 |      1000 |
+| P20230423084143 | LED Smart Google TV                                               | tv     | Mi X Pro 125 cm (50 inch) Ultra HD (4K) LED Smart Google TV with Dolby Vision IQ and 30W Dolby Atmos                                                       |  41999.00 |      1000 |
+| P20230423084144 | MOTOROLA G32 Mobile                                               | mobile | With a mind-blowing 16.51 cm (6.5) FHD+ Ultra-wide display and a refresh rate of 90 Hz, this phone makes it possible to multitask while being entertained. |  11999.00 |         1 |
+| P20230423084145 | realme NEO 80 cm (32 inch) HD Ready LED Smart Linux TV  (RMV2101) | tv     | Enjoy watching high-quality entertainment with immersive audio with the realme Smart TV Neo in your home.                                                  |  11999.00 |      1000 |
++-----------------+-------------------------------------------------------------------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+
+
+
+
+=== TABLE: transactions ===
+--- SCHEMA ---
++----------+---------------+------+-----+---------+-------+
+| Field    | Type          | Null | Key | Default | Extra |
++----------+---------------+------+-----+---------+-------+
+| transid  | varchar(45)   | NO   | PRI | NULL    |       |
+| username | varchar(60)   | YES  | MUL | NULL    |       |
+| time     | datetime      | YES  |     | NULL    |       |
+| amount   | decimal(10,2) | YES  |     | NULL    |       |
++----------+---------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++---------+-----------------+---------------------+-----------+
+| transid | username        | time                | amount    |
++---------+-----------------+---------------------+-----------+
+| TR10001 | guest@gmail.com | 2023-04-23 09:26:56 | 125999.00 |
++---------+-----------------+---------------------+-----------+
+
+
+
+=== TABLE: user ===
+--- SCHEMA ---
++----------+--------------+------+-----+---------+-------+
+| Field    | Type         | Null | Key | Default | Extra |
++----------+--------------+------+-----+---------+-------+
+| email    | varchar(60)  | NO   | PRI | NULL    |       |
+| name     | varchar(30)  | YES  |     | NULL    |       |
+| mobile   | bigint       | YES  |     | NULL    |       |
+| address  | varchar(250) | YES  |     | NULL    |       |
+| pincode  | int          | YES  |     | NULL    |       |
+| password | varchar(20)  | YES  |     | NULL    |       |
++----------+--------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++-----------------+------------+------------+----------------------------------+---------+----------+
+| email           | name       | mobile     | address                          | pincode | password |
++-----------------+------------+------------+----------------------------------+---------+----------+
+| admin@gmail.com | Admin User | 9876543459 | ABC Colony, Newtown, West Bengal |  786890 | admin    |
+| guest@gmail.com | Guest User | 9876543234 | K.P Road, Gaya, Bihar - India    |  879767 | guest    |
++-----------------+------------+------------+----------------------------------+---------+----------+
+
+
+
+=== TABLE: user_demand ===
+--- SCHEMA ---
++----------+-------------+------+-----+---------+-------+
+| Field    | Type        | Null | Key | Default | Extra |
++----------+-------------+------+-----+---------+-------+
+| username | varchar(60) | NO   | PRI | NULL    |       |
+| prodid   | varchar(45) | NO   | PRI | NULL    |       |
+| quantity | int         | YES  |     | NULL    |       |
++----------+-------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++-----------------+-----------------+----------+
+| username        | prodid          | quantity |
++-----------------+-----------------+----------+
+| guest@gmail.com | P20230423084144 |        3 |
++-----------------+-----------------+----------+
+
+
+
+=== TABLE: usercart ===
+--- SCHEMA ---
++----------+-------------+------+-----+---------+-------+
+| Field    | Type        | Null | Key | Default | Extra |
++----------+-------------+------+-----+---------+-------+
+| username | varchar(60) | YES  | MUL | NULL    |       |
+| prodid   | varchar(45) | YES  | MUL | NULL    |       |
+| quantity | int         | YES  |     | NULL    |       |
++----------+-------------+------+-----+---------+-------+
+
+--- DATA SAMPLE ---
++-----------------+-----------------+----------+
+| username        | prodid          | quantity |
++-----------------+-----------------+----------+
+| guest@gmail.com | P20230423082243 |        2 |
++-----------------+-----------------+----------+
+
+

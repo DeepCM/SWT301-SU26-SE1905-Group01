@@ -1,0 +1,90 @@
+Results :
+
+Failed tests:   Happy Path - Successful Login(User Authentication #1): expected:<[account dashboard]> but was:<[userHome]>
+  Happy Path - Successful account creation(User Registration #1): expected:<login> but was:<null>
+  Happy Path - User logs in with valid credentials(User Authentication #2): expected:<user[ h]ome> but was:<user[H]ome>
+  Negative Path - User tries to log in with an unregistered email(User Authentication #2)
+  Boundary Case - User leaves the password field empty(User Authentication #2)
+  Successful registration(User Registration #3)
+  Registration with empty fields(User Registration #3)
+  Successful login with valid credentials(User Authentication #3): expected:<[dashboard]> but was:<[userHome]>
+  Unsuccessful login with unregistered email(User Authentication #3)
+  Unsuccessful login with empty password(User Authentication #3)
+  Boundary Case - User logs out manually(User Authentication Session Management)
+  Accepting a strong password(User Authentication - Strong Password Policies): expected:<welcome> but was:<null>
+  Rejecting a weak password(User Authentication - Strong Password Policies)
+  Accepting a password at minimum length(User Authentication - Strong Password Policies): expected:<welcome> but was:<null>
+  Happy Path - Successful Registration(User Registration #4)
+  Boundary Case - Missing Password(User Registration #4)
+  Happy Path - Log in with valid credentials(User Authentication #4): expected:<[profile]> but was:<[login]>
+  Negative Path - Log in with incorrect password(User Authentication #4)
+  Boundary Case - Log in with empty login fields(User Authentication #4)
+  Successful registration(User Registration #5)
+  Registration with password mismatch(User Registration #5)
+  Registration with empty fields(User Registration #5)
+  Happy Path - Successful login(User Authentication #6): expected:<[dashboard]> but was:<[login]>
+  Negative Path - Invalid credentials(User Authentication #6)
+  Boundary Case - Empty fields(User Authentication #6)
+  Successful registration of a guest user(User Registration #6): expected:<welcome> but was:<null>
+  Registration with a malformed email address(User Registration #6): expected:<registration> but was:<null>
+  Registration with names that exceed the character limit(User Registration #6): expected:<registration> but was:<null>
+  Successful login(User Authentication #7): expected:<[account]> but was:<[login]>
+  Incorrect password(User Authentication #7)
+  Suspended account(User Authentication #7)
+  User successfully registers and receives a confirmation email(User Registration #7): expected:<confirmation> but was:<null>
+  User submits the registration form with an empty email field(User Registration #7)
+
+Tests in error: 
+  Happy Path(Edit Personal Details): The step 'the customer sets the "email" of "profile" with ID "123" to "valid.email@example.com"' and 2 other step(s) are undefined.(..)
+  Negative Path - Invalid Email Format(Edit Personal Details): The step 'the customer sets the "email" of "profile" with ID "123" to "invalid-email-format"' is undefined.(..)
+  Boundary Case - Required Fields Left Blank(Edit Personal Details): The step 'the customer sets the "email" of "profile" with ID "123" to ""' is undefined.(..)
+  Update user profile successfully(User Profile Management #1): Unknown entity type: user
+  Access user profile that does not exist(User Profile Management #1): Unknown entity type: user
+  Attempt to modify account without permission(User Profile Management #1): The step 'the admin does not have permission to modify accounts' and 1 other step(s) are undefined.(..)
+  Happy Path(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  Negative Path(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  Boundary Case(User Registration #2): The step 'I am on the registration page' is undefined.(..)
+  Happy Path(User Authentication - Update Personal Details): The step 'the customer is on my profile page' and 2 other step(s) are undefined.(..)
+  Negative Path(User Authentication - Update Personal Details): The step 'the customer is on my profile page' and 2 other step(s) are undefined.(..)
+  Boundary Case(User Authentication - Update Personal Details): The step 'the customer is on my profile page' and 2 other step(s) are undefined.(..)
+  Happy Path - Successful account deletion(User Account Deletion): The step 'the customer initiates the deletion process and confirms' is undefined.(..)
+  Negative Path - Attempt to delete a non-existent account(User Account Deletion): Unknown entity type: customer
+  Boundary Case - Cancel account deletion(User Account Deletion): The step 'the customer initiates the deletion process and cancels' is undefined.(..)
+  Registration with already registered email(User Registration #3): Unknown entity type: user
+  Happy Path - Update Profile Information(User Profile Management #2): The step 'the customer updates the "Profile" with ID "123" with name "John Doe", email "john.doe@example.com", and phone "1234567890"' and 2 other step(s) are undefined.(..)
+  Negative Path - Update Email to Existing Address(User Profile Management #2): Unknown entity type: Profile
+  Boundary Case - Required Fields Empty(User Profile Management #2): The step 'the customer updates the "Profile" with ID "123" with name "", email "", and phone ""' is undefined.(..)
+  Happy Path - Session remains active(User Authentication Session Management): The step 'the customer remains active' is undefined.(..)
+  Negative Path - Session expires due to inactivity(User Authentication Session Management): The step 'the customer remains idle for too long' is undefined.(..)
+  Negative Path - Email Already Registered(User Registration #4): Unknown entity type: user
+  Registration with already registered email(User Registration #5): Unknown entity type: user
+  Happy Path - User logs in with valid credentials(User Authentication #5): The step 'the customer is registered with email "user@example.com" and password "validPassword"' is undefined.(..)
+  Negative Path - User enters incorrect credentials(User Authentication #5): The step 'the customer is registered with email "user@example.com" and password "validPassword"' is undefined.(..)
+  Boundary Case - User leaves the password field empty(User Authentication #5): The step 'the customer is registered with email "user@example.com" and password "validPassword"' is undefined.(..)
+  Happy Path(User Profile Update #1): The step 'the customer updates the "Profile" with ID "123"' is undefined.(..)
+  Negative Path(User Profile Update #1): The step 'the customer updates the "Profile" with ID "123"' is undefined.(..)
+  Boundary Case(User Profile Update #1): The step 'the customer updates the "Profile" with ID "123"' is undefined.(..)
+  Registration with an existing email(User Registration #6): Unknown entity type: guest
+  Happy Path(User Profile Update #2): The step 'the customer updates the "profile" with ID "123" to include valid updates' is undefined.(..)
+  Negative Path(User Profile Update #2): The step 'the customer updates the "profile" with ID "123" to include blank required fields' is undefined.(..)
+  Boundary Case(User Profile Update #2): The step 'the customer updates the "profile" with ID "123" to include an invalid phone number format' is undefined.(..)
+  User receives an error message when trying to register with an existing email(User Registration #7): Unknown entity type: user
+
+Tests run: 72, Failures: 33, Errors: 34, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  24.432 s
+[[1;34mINFO[m] Finished at: 2026-07-12T03:57:35Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:2.12.4:test[m [1m(default-test)[m on project [36mshopping-cart[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /content/drive/MyDrive/SWT-SU26-SE1905-Group01-ExperimentOutput/Target-Project/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
